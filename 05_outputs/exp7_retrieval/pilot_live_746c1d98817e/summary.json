@@ -1,0 +1,25 @@
+{
+  "dry": false,
+  "batches": [
+    {
+      "gain": 0,
+      "loss": 0,
+      "passed": false,
+      "same": 0,
+      "calls": 4,
+      "strict_em": [
+        2,
+        2
+      ],
+      "practical_em": [
+        2,
+        2
+      ],
+      "numeric_correct": [
+        2,
+        2
+      ]
+    }
+  ],
+  "complete": true
+}

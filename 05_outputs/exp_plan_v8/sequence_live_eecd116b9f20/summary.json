@@ -1,0 +1,2979 @@
+{
+  "dry_run": false,
+  "exploratory": true,
+  "runs": [
+    "live_20261219T103130_3fe83161fa",
+    "live_20261219T142914_0a5e1f05c6",
+    "live_20261219T203921_24e69638a5",
+    "live_20261219T204022_9450587623"
+  ],
+  "grid": {
+    "R3_low": {
+      "source": "live_20261219T203921_24e69638a5",
+      "condition": "4_low",
+      "scores": {
+        "yun": {
+          "n": 66,
+          "dry_run": false,
+          "scores": {
+            "official_em": {
+              "correct": 38,
+              "n": 66,
+              "rate": 0.575758
+            },
+            "direct_em": {
+              "correct": 39,
+              "n": 66,
+              "rate": 0.590909
+            }
+          },
+          "context_changes": {},
+          "cost": {
+            "required_input_tokens": {
+              "n": 66,
+              "mean": 5119.242,
+              "median": 5486.0,
+              "p90": 8137,
+              "max": 8189
+            },
+            "sent_input_tokens": {
+              "n": 66,
+              "mean": 0,
+              "median": 0.0,
+              "p90": 0,
+              "max": 0
+            },
+            "standalone_input_tokens": {
+              "n": 66,
+              "mean": 5119.242,
+              "median": 5486.0,
+              "p90": 8137,
+              "max": 8189
+            },
+            "sent_output_tokens": {
+              "n": 66,
+              "mean": 0,
+              "median": 0.0,
+              "p90": 0,
+              "max": 0
+            },
+            "secondary_input_tokens": {
+              "n": 66,
+              "mean": 0,
+              "median": 0.0,
+              "p90": 0,
+              "max": 0
+            },
+            "secondary_output_tokens": {
+              "n": 66,
+              "mean": 0,
+              "median": 0.0,
+              "p90": 0,
+              "max": 0
+            },
+            "elapsed_per_question": {
+              "n": 66,
+              "mean": 0,
+              "median": 0.0,
+              "p90": 0,
+              "max": 0
+            },
+            "standalone_elapsed_sec": {
+              "n": 66,
+              "mean": 18.318,
+              "median": 15.664000000000001,
+              "p90": 34.328,
+              "max": 60.734
+            },
+            "actual_calls": {
+              "n": 66,
+              "mean": 0,
+              "median": 0.0,
+              "p90": 0,
+              "max": 0
+            },
+            "answer_tokens": {
+              "n": 66,
+              "mean": 56,
+              "median": 55.0,
+              "p90": 71,
+              "max": 79
+            },
+            "elapsed_per_call": {
+              "n": 0,
+              "mean": null,
+              "median": null,
+              "p90": null,
+              "max": null
+            },
+            "actual_call_count": 0,
+            "rules": {
+              "triggered": {},
+              "decisions": {},
+              "quote_repairs": 0
+            },
+            "rule_requests": {}
+          },
+          "table_tokens": {
+            "n": 180,
+            "mean": 1145.722,
+            "median": 1037.0,
+            "p90": 2258,
+            "max": 5745
+          },
+          "table_tokens_per_question": {
+            "n": 66,
+            "mean": 3124.697,
+            "median": 3289.0,
+            "p90": 6022,
+            "max": 7149
+          },
+          "table_l4_ratio_pct": 20.459,
+          "table_saving_pct": 79.541,
+          "input_tokens": {
+            "n": 66,
+            "mean": 5119.242,
+            "median": 5486.0,
+            "p90": 8137,
+            "max": 8189
+          },
+          "total_input_tokens": {
+            "n": 66,
+            "mean": 5119.242,
+            "median": 5486.0,
+            "p90": 8137,
+            "max": 8189
+          },
+          "output_tokens": {
+            "n": 66,
+            "mean": 616.985,
+            "median": 480.0,
+            "p90": 1191,
+            "max": 2278
+          },
+          "reasoning_tokens": {
+            "n": 66,
+            "mean": 560.985,
+            "median": 432.0,
+            "p90": 1134,
+            "max": 2233
+          },
+          "elapsed_sec": {
+            "n": 66,
+            "mean": 18.318,
+            "median": 15.664000000000001,
+            "p90": 34.328,
+            "max": 60.734
+          },
+          "overflow": 0,
+          "overflow_calls": 0,
+          "secondary_failures": 0,
+          "input_missing": 0,
+          "failures": 0,
+          "truncated": 0,
+          "truncated_calls": 0,
+          "failed_calls": 0,
+          "status_counts": {
+            "ok": 66
+          },
+          "paired": {
+            "4_low": {
+              "official_em": {
+                "gains": 0,
+                "losses": 0,
+                "gain_ids": [],
+                "loss_ids": []
+              },
+              "direct_em": {
+                "gains": 0,
+                "losses": 0,
+                "gain_ids": [],
+                "loss_ids": []
+              }
+            }
+          }
+        },
+        "icg": {
+          "n": 54,
+          "dry_run": false,
+          "scores": {
+            "strict_em": {
+              "correct": 30,
+              "n": 54,
+              "rate": 0.555556
+            },
+            "practical_em": {
+              "correct": 33,
+              "n": 54,
+              "rate": 0.611111
+            },
+            "caer": 0.25,
+            "caer_count": "10/40",
+            "caer_eligible_n": 40
+          },
+          "context_changes": {},
+          "cost": {
+            "required_input_tokens": {
+              "n": 54,
+              "mean": 7141.13,
+              "median": 7836.5,
+              "p90": 8174,
+              "max": 8192
+            },
+            "sent_input_tokens": {
+              "n": 54,
+              "mean": 0,
+              "median": 0.0,
+              "p90": 0,
+              "max": 0
+            },
+            "standalone_input_tokens": {
+              "n": 54,
+              "mean": 7141.13,
+              "median": 7836.5,
+              "p90": 8174,
+              "max": 8192
+            },
+            "sent_output_tokens": {
+              "n": 54,
+              "mean": 0,
+              "median": 0.0,
+              "p90": 0,
+              "max": 0
+            },
+            "secondary_input_tokens": {
+              "n": 54,
+              "mean": 0,
+              "median": 0.0,
+              "p90": 0,
+              "max": 0
+            },
+            "secondary_output_tokens": {
+              "n": 54,
+              "mean": 0,
+              "median": 0.0,
+              "p90": 0,
+              "max": 0
+            },
+            "elapsed_per_question": {
+              "n": 54,
+              "mean": 0,
+              "median": 0.0,
+              "p90": 0,
+              "max": 0
+            },
+            "standalone_elapsed_sec": {
+              "n": 54,
+              "mean": 41.247,
+              "median": 38.593999999999994,
+              "p90": 54.063,
+              "max": 84.282
+            },
+            "actual_calls": {
+              "n": 54,
+              "mean": 0,
+              "median": 0.0,
+              "p90": 0,
+              "max": 0
+            },
+            "answer_tokens": {
+              "n": 54,
+              "mean": 498.685,
+              "median": 506.5,
+              "p90": 671,
+              "max": 890
+            },
+            "elapsed_per_call": {
+              "n": 0,
+              "mean": null,
+              "median": null,
+              "p90": null,
+              "max": null
+            },
+            "actual_call_count": 0,
+            "rules": {
+              "triggered": {},
+              "decisions": {},
+              "quote_repairs": 0
+            },
+            "rule_requests": {}
+          },
+          "table_tokens": {
+            "n": 158,
+            "mean": 748.418,
+            "median": 518.0,
+            "p90": 1614,
+            "max": 4781
+          },
+          "table_tokens_per_question": {
+            "n": 54,
+            "mean": 2189.815,
+            "median": 1965.5,
+            "p90": 4559,
+            "max": 6707
+          },
+          "table_l4_ratio_pct": 19.782,
+          "table_saving_pct": 80.218,
+          "input_tokens": {
+            "n": 54,
+            "mean": 7141.13,
+            "median": 7836.5,
+            "p90": 8174,
+            "max": 8192
+          },
+          "total_input_tokens": {
+            "n": 54,
+            "mean": 7141.13,
+            "median": 7836.5,
+            "p90": 8174,
+            "max": 8192
+          },
+          "output_tokens": {
+            "n": 54,
+            "mean": 1495.685,
+            "median": 1367.5,
+            "p90": 1990,
+            "max": 3295
+          },
+          "reasoning_tokens": {
+            "n": 54,
+            "mean": 997,
+            "median": 849.0,
+            "p90": 1592,
+            "max": 2844
+          },
+          "elapsed_sec": {
+            "n": 54,
+            "mean": 41.247,
+            "median": 38.593999999999994,
+            "p90": 54.063,
+            "max": 84.282
+          },
+          "overflow": 0,
+          "overflow_calls": 0,
+          "secondary_failures": 0,
+          "input_missing": 0,
+          "failures": 0,
+          "truncated": 0,
+          "truncated_calls": 0,
+          "failed_calls": 0,
+          "status_counts": {
+            "ok": 54
+          },
+          "paired": {
+            "4_low": {
+              "strict_em": {
+                "gains": 0,
+                "losses": 0,
+                "gain_ids": [],
+                "loss_ids": []
+              },
+              "practical_em": {
+                "gains": 0,
+                "losses": 0,
+                "gain_ids": [],
+                "loss_ids": []
+              },
+              "common_numeric_caer": {
+                "n": 40,
+                "ids": [
+                  "PMID33169543_Q01",
+                  "PMID31531367_Q01",
+                  "PMID42194693_Q01",
+                  "PMID41585985_Q01",
+                  "PMID42591458_Q01",
+                  "PMID43017259_Q01",
+                  "PMID42646217_Q01",
+                  "PMID36339386_Q01",
+                  "PMID26941513_Q01",
+                  "PMID38863249_Q01",
+                  "PMID42464006_Q01",
+                  "PMID32545223_Q01",
+                  "PMID38812655_Q01",
+                  "PMID25475143_Q01",
+                  "PMID32342053_Q01",
+                  "PMID41555111_Q01",
+                  "PMID31849400_Q01",
+                  "PMID42081476_Q01",
+                  "PMID26869754_Q01",
+                  "PMID42412283_Q01",
+                  "PMID32764861_Q01",
+                  "PMID37602610_Q01",
+                  "PMID27486301_Q01",
+                  "PMID40212934_Q01",
+                  "PMID27239584_Q01",
+                  "PMID24212838_Q01",
+                  "PMID27418806_Q01",
+                  "PMID35468752_Q01",
+                  "PMID16780595_Q01",
+                  "PMID37882099_Q01",
+                  "PMID41362233_Q01",
+                  "PMID41334295_Q01",
+                  "PMID25999691_Q01",
+                  "PMID22815640_Q01",
+                  "PMID28299001_Q01",
+                  "PMID33262569_Q01",
+                  "PMID42718940_Q01",
+                  "PMID27239583_Q01",
+                  "PMID25135812_Q01",
+                  "PMID25630007_Q01"
+                ],
+                "baseline": {
+                  "errors": 10,
+                  "rate": 0.25
+                },
+                "current": {
+                  "errors": 10,
+                  "rate": 0.25
+                }
+              }
+            }
+          }
+        }
+      },
+      "paired": {
+        "R3_medium": {
+          "yun": {
+            "official_em": {
+              "gains": 3,
+              "losses": 1,
+              "gain_ids": [
+                "B_400",
+                "C_356",
+                "C_608"
+              ],
+              "loss_ids": [
+                "C_670"
+              ]
+            },
+            "direct_em": {
+              "gains": 3,
+              "losses": 1,
+              "gain_ids": [
+                "B_400",
+                "C_356",
+                "C_608"
+              ],
+              "loss_ids": [
+                "C_670"
+              ]
+            }
+          },
+          "icg": {
+            "strict_em": {
+              "gains": 3,
+              "losses": 1,
+              "gain_ids": [
+                "PMID33169543_Q01",
+                "PMID38863249_Q01",
+                "PMID41362233_Q01"
+              ],
+              "loss_ids": [
+                "PMID31849400_Q01"
+              ]
+            },
+            "practical_em": {
+              "gains": 3,
+              "losses": 1,
+              "gain_ids": [
+                "PMID33169543_Q01",
+                "PMID38863249_Q01",
+                "PMID41362233_Q01"
+              ],
+              "loss_ids": [
+                "PMID31849400_Q01"
+              ]
+            },
+            "common_numeric_caer": {
+              "n": 39,
+              "ids": [
+                "PMID33169543_Q01",
+                "PMID31531367_Q01",
+                "PMID42194693_Q01",
+                "PMID41585985_Q01",
+                "PMID42591458_Q01",
+                "PMID43017259_Q01",
+                "PMID42646217_Q01",
+                "PMID36339386_Q01",
+                "PMID26941513_Q01",
+                "PMID38863249_Q01",
+                "PMID42464006_Q01",
+                "PMID32545223_Q01",
+                "PMID38812655_Q01",
+                "PMID25475143_Q01",
+                "PMID32342053_Q01",
+                "PMID41555111_Q01",
+                "PMID31849400_Q01",
+                "PMID42081476_Q01",
+                "PMID26869754_Q01",
+                "PMID42412283_Q01",
+                "PMID32764861_Q01",
+                "PMID37602610_Q01",
+                "PMID27486301_Q01",
+                "PMID40212934_Q01",
+                "PMID27239584_Q01",
+                "PMID24212838_Q01",
+                "PMID27418806_Q01",
+                "PMID35468752_Q01",
+                "PMID16780595_Q01",
+                "PMID37882099_Q01",
+                "PMID41334295_Q01",
+                "PMID25999691_Q01",
+                "PMID22815640_Q01",
+                "PMID28299001_Q01",
+                "PMID33262569_Q01",
+                "PMID42718940_Q01",
+                "PMID27239583_Q01",
+                "PMID25135812_Q01",
+                "PMID25630007_Q01"
+              ],
+              "baseline": {
+                "errors": 11,
+                "rate": 0.28205128205128205
+              },
+              "current": {
+                "errors": 10,
+                "rate": 0.2564102564102564
+              }
+            }
+          }
+        },
+        "R4_low": {
+          "yun": {
+            "official_em": {
+              "gains": 1,
+              "losses": 1,
+              "gain_ids": [
+                "B_132"
+              ],
+              "loss_ids": [
+                "C_670"
+              ]
+            },
+            "direct_em": {
+              "gains": 1,
+              "losses": 1,
+              "gain_ids": [
+                "B_132"
+              ],
+              "loss_ids": [
+                "C_670"
+              ]
+            }
+          },
+          "icg": {
+            "strict_em": {
+              "gains": 4,
+              "losses": 0,
+              "gain_ids": [
+                "PMID33169543_Q01",
+                "PMID42646217_Q01",
+                "PMID38863249_Q01",
+                "PMID41362233_Q01"
+              ],
+              "loss_ids": []
+            },
+            "practical_em": {
+              "gains": 4,
+              "losses": 0,
+              "gain_ids": [
+                "PMID33169543_Q01",
+                "PMID42646217_Q01",
+                "PMID38863249_Q01",
+                "PMID41362233_Q01"
+              ],
+              "loss_ids": []
+            },
+            "common_numeric_caer": {
+              "n": 39,
+              "ids": [
+                "PMID33169543_Q01",
+                "PMID31531367_Q01",
+                "PMID42194693_Q01",
+                "PMID41585985_Q01",
+                "PMID42591458_Q01",
+                "PMID43017259_Q01",
+                "PMID42646217_Q01",
+                "PMID36339386_Q01",
+                "PMID26941513_Q01",
+                "PMID38863249_Q01",
+                "PMID42464006_Q01",
+                "PMID32545223_Q01",
+                "PMID38812655_Q01",
+                "PMID25475143_Q01",
+                "PMID32342053_Q01",
+                "PMID41555111_Q01",
+                "PMID31849400_Q01",
+                "PMID42081476_Q01",
+                "PMID26869754_Q01",
+                "PMID42412283_Q01",
+                "PMID32764861_Q01",
+                "PMID37602610_Q01",
+                "PMID27486301_Q01",
+                "PMID40212934_Q01",
+                "PMID27239584_Q01",
+                "PMID24212838_Q01",
+                "PMID27418806_Q01",
+                "PMID35468752_Q01",
+                "PMID16780595_Q01",
+                "PMID37882099_Q01",
+                "PMID41334295_Q01",
+                "PMID25999691_Q01",
+                "PMID22815640_Q01",
+                "PMID28299001_Q01",
+                "PMID33262569_Q01",
+                "PMID42718940_Q01",
+                "PMID27239583_Q01",
+                "PMID25135812_Q01",
+                "PMID25630007_Q01"
+              ],
+              "baseline": {
+                "errors": 13,
+                "rate": 0.3333333333333333
+              },
+              "current": {
+                "errors": 10,
+                "rate": 0.2564102564102564
+              }
+            }
+          }
+        },
+        "R4_medium": {
+          "yun": {
+            "official_em": {
+              "gains": 4,
+              "losses": 1,
+              "gain_ids": [
+                "B_132",
+                "B_400",
+                "C_356",
+                "C_608"
+              ],
+              "loss_ids": [
+                "C_670"
+              ]
+            },
+            "direct_em": {
+              "gains": 4,
+              "losses": 1,
+              "gain_ids": [
+                "B_132",
+                "B_400",
+                "C_356",
+                "C_608"
+              ],
+              "loss_ids": [
+                "C_670"
+              ]
+            }
+          },
+          "icg": {
+            "strict_em": {
+              "gains": 3,
+              "losses": 2,
+              "gain_ids": [
+                "PMID33169543_Q01",
+                "PMID38863249_Q01",
+                "PMID32545223_Q01"
+              ],
+              "loss_ids": [
+                "PMID31849400_Q01",
+                "PMID42081476_Q01"
+              ]
+            },
+            "practical_em": {
+              "gains": 2,
+              "losses": 1,
+              "gain_ids": [
+                "PMID33169543_Q01",
+                "PMID38863249_Q01"
+              ],
+              "loss_ids": [
+                "PMID31849400_Q01"
+              ]
+            },
+            "common_numeric_caer": {
+              "n": 38,
+              "ids": [
+                "PMID33169543_Q01",
+                "PMID31531367_Q01",
+                "PMID42194693_Q01",
+                "PMID41585985_Q01",
+                "PMID42591458_Q01",
+                "PMID43017259_Q01",
+                "PMID42646217_Q01",
+                "PMID36339386_Q01",
+                "PMID26941513_Q01",
+                "PMID38863249_Q01",
+                "PMID38812655_Q01",
+                "PMID25475143_Q01",
+                "PMID32342053_Q01",
+                "PMID41555111_Q01",
+                "PMID31849400_Q01",
+                "PMID42081476_Q01",
+                "PMID26869754_Q01",
+                "PMID42412283_Q01",
+                "PMID32764861_Q01",
+                "PMID37602610_Q01",
+                "PMID27486301_Q01",
+                "PMID40212934_Q01",
+                "PMID27239584_Q01",
+                "PMID24212838_Q01",
+                "PMID27418806_Q01",
+                "PMID35468752_Q01",
+                "PMID16780595_Q01",
+                "PMID37882099_Q01",
+                "PMID41362233_Q01",
+                "PMID41334295_Q01",
+                "PMID25999691_Q01",
+                "PMID22815640_Q01",
+                "PMID28299001_Q01",
+                "PMID33262569_Q01",
+                "PMID42718940_Q01",
+                "PMID27239583_Q01",
+                "PMID25135812_Q01",
+                "PMID25630007_Q01"
+              ],
+              "baseline": {
+                "errors": 9,
+                "rate": 0.23684210526315788
+              },
+              "current": {
+                "errors": 9,
+                "rate": 0.23684210526315788
+              }
+            }
+          }
+        }
+      }
+    },
+    "R3_medium": {
+      "source": "live_20261219T203921_24e69638a5",
+      "condition": "4_medium",
+      "scores": {
+        "yun": {
+          "n": 66,
+          "dry_run": false,
+          "scores": {
+            "official_em": {
+              "correct": 36,
+              "n": 66,
+              "rate": 0.545455
+            },
+            "direct_em": {
+              "correct": 37,
+              "n": 66,
+              "rate": 0.560606
+            }
+          },
+          "context_changes": {},
+          "cost": {
+            "required_input_tokens": {
+              "n": 66,
+              "mean": 5107.485,
+              "median": 5460.0,
+              "p90": 8155,
+              "max": 8190
+            },
+            "sent_input_tokens": {
+              "n": 66,
+              "mean": 0,
+              "median": 0.0,
+              "p90": 0,
+              "max": 0
+            },
+            "standalone_input_tokens": {
+              "n": 66,
+              "mean": 5107.485,
+              "median": 5460.0,
+              "p90": 8155,
+              "max": 8190
+            },
+            "sent_output_tokens": {
+              "n": 66,
+              "mean": 0,
+              "median": 0.0,
+              "p90": 0,
+              "max": 0
+            },
+            "secondary_input_tokens": {
+              "n": 66,
+              "mean": 0,
+              "median": 0.0,
+              "p90": 0,
+              "max": 0
+            },
+            "secondary_output_tokens": {
+              "n": 66,
+              "mean": 0,
+              "median": 0.0,
+              "p90": 0,
+              "max": 0
+            },
+            "elapsed_per_question": {
+              "n": 66,
+              "mean": 0,
+              "median": 0.0,
+              "p90": 0,
+              "max": 0
+            },
+            "standalone_elapsed_sec": {
+              "n": 66,
+              "mean": 21.891,
+              "median": 19.172,
+              "p90": 36.344,
+              "max": 78.093
+            },
+            "actual_calls": {
+              "n": 66,
+              "mean": 0,
+              "median": 0.0,
+              "p90": 0,
+              "max": 0
+            },
+            "answer_tokens": {
+              "n": 66,
+              "mean": 52.167,
+              "median": 50.0,
+              "p90": 66,
+              "max": 74
+            },
+            "elapsed_per_call": {
+              "n": 0,
+              "mean": null,
+              "median": null,
+              "p90": null,
+              "max": null
+            },
+            "actual_call_count": 0,
+            "rules": {
+              "triggered": {},
+              "decisions": {},
+              "quote_repairs": 0
+            },
+            "rule_requests": {}
+          },
+          "table_tokens": {
+            "n": 180,
+            "mean": 1145.528,
+            "median": 1037.0,
+            "p90": 2258,
+            "max": 5745
+          },
+          "table_tokens_per_question": {
+            "n": 66,
+            "mean": 3124.167,
+            "median": 3289.0,
+            "p90": 6040,
+            "max": 7149
+          },
+          "table_l4_ratio_pct": 20.461,
+          "table_saving_pct": 79.539,
+          "input_tokens": {
+            "n": 66,
+            "mean": 5107.485,
+            "median": 5460.0,
+            "p90": 8155,
+            "max": 8190
+          },
+          "total_input_tokens": {
+            "n": 66,
+            "mean": 5107.485,
+            "median": 5460.0,
+            "p90": 8155,
+            "max": 8190
+          },
+          "output_tokens": {
+            "n": 66,
+            "mean": 765.439,
+            "median": 711.5,
+            "p90": 1422,
+            "max": 2997
+          },
+          "reasoning_tokens": {
+            "n": 66,
+            "mean": 713.273,
+            "median": 653.5,
+            "p90": 1356,
+            "max": 2947
+          },
+          "elapsed_sec": {
+            "n": 66,
+            "mean": 21.891,
+            "median": 19.172,
+            "p90": 36.344,
+            "max": 78.093
+          },
+          "overflow": 0,
+          "overflow_calls": 0,
+          "secondary_failures": 0,
+          "input_missing": 0,
+          "failures": 0,
+          "truncated": 0,
+          "truncated_calls": 0,
+          "failed_calls": 0,
+          "status_counts": {
+            "ok": 66
+          },
+          "paired": {
+            "4_low": {
+              "official_em": {
+                "gains": 1,
+                "losses": 3,
+                "gain_ids": [
+                  "C_670"
+                ],
+                "loss_ids": [
+                  "B_400",
+                  "C_356",
+                  "C_608"
+                ]
+              },
+              "direct_em": {
+                "gains": 1,
+                "losses": 3,
+                "gain_ids": [
+                  "C_670"
+                ],
+                "loss_ids": [
+                  "B_400",
+                  "C_356",
+                  "C_608"
+                ]
+              }
+            }
+          }
+        },
+        "icg": {
+          "n": 54,
+          "dry_run": false,
+          "scores": {
+            "strict_em": {
+              "correct": 28,
+              "n": 54,
+              "rate": 0.518519
+            },
+            "practical_em": {
+              "correct": 31,
+              "n": 54,
+              "rate": 0.574074
+            },
+            "caer": 0.282051,
+            "caer_count": "11/39",
+            "caer_eligible_n": 39
+          },
+          "context_changes": {},
+          "cost": {
+            "required_input_tokens": {
+              "n": 54,
+              "mean": 7130.222,
+              "median": 7828.5,
+              "p90": 8173,
+              "max": 8189
+            },
+            "sent_input_tokens": {
+              "n": 54,
+              "mean": 0,
+              "median": 0.0,
+              "p90": 0,
+              "max": 0
+            },
+            "standalone_input_tokens": {
+              "n": 54,
+              "mean": 7130.222,
+              "median": 7828.5,
+              "p90": 8173,
+              "max": 8189
+            },
+            "sent_output_tokens": {
+              "n": 54,
+              "mean": 0,
+              "median": 0.0,
+              "p90": 0,
+              "max": 0
+            },
+            "secondary_input_tokens": {
+              "n": 54,
+              "mean": 0,
+              "median": 0.0,
+              "p90": 0,
+              "max": 0
+            },
+            "secondary_output_tokens": {
+              "n": 54,
+              "mean": 0,
+              "median": 0.0,
+              "p90": 0,
+              "max": 0
+            },
+            "elapsed_per_question": {
+              "n": 54,
+              "mean": 0,
+              "median": 0.0,
+              "p90": 0,
+              "max": 0
+            },
+            "standalone_elapsed_sec": {
+              "n": 54,
+              "mean": 51.992,
+              "median": 47.82,
+              "p90": 72.359,
+              "max": 105.406
+            },
+            "actual_calls": {
+              "n": 54,
+              "mean": 0,
+              "median": 0.0,
+              "p90": 0,
+              "max": 0
+            },
+            "answer_tokens": {
+              "n": 54,
+              "mean": 629.741,
+              "median": 637.5,
+              "p90": 792,
+              "max": 876
+            },
+            "elapsed_per_call": {
+              "n": 0,
+              "mean": null,
+              "median": null,
+              "p90": null,
+              "max": null
+            },
+            "actual_call_count": 0,
+            "rules": {
+              "triggered": {},
+              "decisions": {},
+              "quote_repairs": 0
+            },
+            "rule_requests": {}
+          },
+          "table_tokens": {
+            "n": 159,
+            "mean": 745.981,
+            "median": 510,
+            "p90": 1614,
+            "max": 4781
+          },
+          "table_tokens_per_question": {
+            "n": 54,
+            "mean": 2196.5,
+            "median": 1965.5,
+            "p90": 4664,
+            "max": 6707
+          },
+          "table_l4_ratio_pct": 19.779,
+          "table_saving_pct": 80.221,
+          "input_tokens": {
+            "n": 54,
+            "mean": 7130.222,
+            "median": 7828.5,
+            "p90": 8173,
+            "max": 8189
+          },
+          "total_input_tokens": {
+            "n": 54,
+            "mean": 7130.222,
+            "median": 7828.5,
+            "p90": 8173,
+            "max": 8189
+          },
+          "output_tokens": {
+            "n": 54,
+            "mean": 1939.519,
+            "median": 1760.0,
+            "p90": 2759,
+            "max": 4096
+          },
+          "reasoning_tokens": {
+            "n": 54,
+            "mean": 1309.778,
+            "median": 1114.5,
+            "p90": 2188,
+            "max": 3780
+          },
+          "elapsed_sec": {
+            "n": 54,
+            "mean": 51.992,
+            "median": 47.82,
+            "p90": 72.359,
+            "max": 105.406
+          },
+          "overflow": 0,
+          "overflow_calls": 0,
+          "secondary_failures": 0,
+          "input_missing": 0,
+          "failures": 2,
+          "truncated": 2,
+          "truncated_calls": 2,
+          "failed_calls": 2,
+          "status_counts": {
+            "ok": 52,
+            "truncated": 2
+          },
+          "paired": {
+            "4_low": {
+              "strict_em": {
+                "gains": 1,
+                "losses": 3,
+                "gain_ids": [
+                  "PMID31849400_Q01"
+                ],
+                "loss_ids": [
+                  "PMID33169543_Q01",
+                  "PMID38863249_Q01",
+                  "PMID41362233_Q01"
+                ]
+              },
+              "practical_em": {
+                "gains": 1,
+                "losses": 3,
+                "gain_ids": [
+                  "PMID31849400_Q01"
+                ],
+                "loss_ids": [
+                  "PMID33169543_Q01",
+                  "PMID38863249_Q01",
+                  "PMID41362233_Q01"
+                ]
+              },
+              "common_numeric_caer": {
+                "n": 39,
+                "ids": [
+                  "PMID33169543_Q01",
+                  "PMID31531367_Q01",
+                  "PMID42194693_Q01",
+                  "PMID41585985_Q01",
+                  "PMID42591458_Q01",
+                  "PMID43017259_Q01",
+                  "PMID42646217_Q01",
+                  "PMID36339386_Q01",
+                  "PMID26941513_Q01",
+                  "PMID38863249_Q01",
+                  "PMID42464006_Q01",
+                  "PMID32545223_Q01",
+                  "PMID38812655_Q01",
+                  "PMID25475143_Q01",
+                  "PMID32342053_Q01",
+                  "PMID41555111_Q01",
+                  "PMID31849400_Q01",
+                  "PMID42081476_Q01",
+                  "PMID26869754_Q01",
+                  "PMID42412283_Q01",
+                  "PMID32764861_Q01",
+                  "PMID37602610_Q01",
+                  "PMID27486301_Q01",
+                  "PMID40212934_Q01",
+                  "PMID27239584_Q01",
+                  "PMID24212838_Q01",
+                  "PMID27418806_Q01",
+                  "PMID35468752_Q01",
+                  "PMID16780595_Q01",
+                  "PMID37882099_Q01",
+                  "PMID41334295_Q01",
+                  "PMID25999691_Q01",
+                  "PMID22815640_Q01",
+                  "PMID28299001_Q01",
+                  "PMID33262569_Q01",
+                  "PMID42718940_Q01",
+                  "PMID27239583_Q01",
+                  "PMID25135812_Q01",
+                  "PMID25630007_Q01"
+                ],
+                "baseline": {
+                  "errors": 10,
+                  "rate": 0.2564102564102564
+                },
+                "current": {
+                  "errors": 11,
+                  "rate": 0.28205128205128205
+                }
+              }
+            }
+          }
+        }
+      },
+      "paired": {
+        "R3_low": {
+          "yun": {
+            "official_em": {
+              "gains": 1,
+              "losses": 3,
+              "gain_ids": [
+                "C_670"
+              ],
+              "loss_ids": [
+                "B_400",
+                "C_356",
+                "C_608"
+              ]
+            },
+            "direct_em": {
+              "gains": 1,
+              "losses": 3,
+              "gain_ids": [
+                "C_670"
+              ],
+              "loss_ids": [
+                "B_400",
+                "C_356",
+                "C_608"
+              ]
+            }
+          },
+          "icg": {
+            "strict_em": {
+              "gains": 1,
+              "losses": 3,
+              "gain_ids": [
+                "PMID31849400_Q01"
+              ],
+              "loss_ids": [
+                "PMID33169543_Q01",
+                "PMID38863249_Q01",
+                "PMID41362233_Q01"
+              ]
+            },
+            "practical_em": {
+              "gains": 1,
+              "losses": 3,
+              "gain_ids": [
+                "PMID31849400_Q01"
+              ],
+              "loss_ids": [
+                "PMID33169543_Q01",
+                "PMID38863249_Q01",
+                "PMID41362233_Q01"
+              ]
+            },
+            "common_numeric_caer": {
+              "n": 39,
+              "ids": [
+                "PMID33169543_Q01",
+                "PMID31531367_Q01",
+                "PMID42194693_Q01",
+                "PMID41585985_Q01",
+                "PMID42591458_Q01",
+                "PMID43017259_Q01",
+                "PMID42646217_Q01",
+                "PMID36339386_Q01",
+                "PMID26941513_Q01",
+                "PMID38863249_Q01",
+                "PMID42464006_Q01",
+                "PMID32545223_Q01",
+                "PMID38812655_Q01",
+                "PMID25475143_Q01",
+                "PMID32342053_Q01",
+                "PMID41555111_Q01",
+                "PMID31849400_Q01",
+                "PMID42081476_Q01",
+                "PMID26869754_Q01",
+                "PMID42412283_Q01",
+                "PMID32764861_Q01",
+                "PMID37602610_Q01",
+                "PMID27486301_Q01",
+                "PMID40212934_Q01",
+                "PMID27239584_Q01",
+                "PMID24212838_Q01",
+                "PMID27418806_Q01",
+                "PMID35468752_Q01",
+                "PMID16780595_Q01",
+                "PMID37882099_Q01",
+                "PMID41334295_Q01",
+                "PMID25999691_Q01",
+                "PMID22815640_Q01",
+                "PMID28299001_Q01",
+                "PMID33262569_Q01",
+                "PMID42718940_Q01",
+                "PMID27239583_Q01",
+                "PMID25135812_Q01",
+                "PMID25630007_Q01"
+              ],
+              "baseline": {
+                "errors": 10,
+                "rate": 0.2564102564102564
+              },
+              "current": {
+                "errors": 11,
+                "rate": 0.28205128205128205
+              }
+            }
+          }
+        },
+        "R4_low": {
+          "yun": {
+            "official_em": {
+              "gains": 1,
+              "losses": 3,
+              "gain_ids": [
+                "B_132"
+              ],
+              "loss_ids": [
+                "B_400",
+                "C_356",
+                "C_608"
+              ]
+            },
+            "direct_em": {
+              "gains": 1,
+              "losses": 3,
+              "gain_ids": [
+                "B_132"
+              ],
+              "loss_ids": [
+                "B_400",
+                "C_356",
+                "C_608"
+              ]
+            }
+          },
+          "icg": {
+            "strict_em": {
+              "gains": 2,
+              "losses": 0,
+              "gain_ids": [
+                "PMID42646217_Q01",
+                "PMID31849400_Q01"
+              ],
+              "loss_ids": []
+            },
+            "practical_em": {
+              "gains": 2,
+              "losses": 0,
+              "gain_ids": [
+                "PMID42646217_Q01",
+                "PMID31849400_Q01"
+              ],
+              "loss_ids": []
+            },
+            "common_numeric_caer": {
+              "n": 39,
+              "ids": [
+                "PMID33169543_Q01",
+                "PMID31531367_Q01",
+                "PMID42194693_Q01",
+                "PMID41585985_Q01",
+                "PMID42591458_Q01",
+                "PMID43017259_Q01",
+                "PMID42646217_Q01",
+                "PMID36339386_Q01",
+                "PMID26941513_Q01",
+                "PMID38863249_Q01",
+                "PMID42464006_Q01",
+                "PMID32545223_Q01",
+                "PMID38812655_Q01",
+                "PMID25475143_Q01",
+                "PMID32342053_Q01",
+                "PMID41555111_Q01",
+                "PMID31849400_Q01",
+                "PMID42081476_Q01",
+                "PMID26869754_Q01",
+                "PMID42412283_Q01",
+                "PMID32764861_Q01",
+                "PMID37602610_Q01",
+                "PMID27486301_Q01",
+                "PMID40212934_Q01",
+                "PMID27239584_Q01",
+                "PMID24212838_Q01",
+                "PMID27418806_Q01",
+                "PMID35468752_Q01",
+                "PMID16780595_Q01",
+                "PMID37882099_Q01",
+                "PMID41334295_Q01",
+                "PMID25999691_Q01",
+                "PMID22815640_Q01",
+                "PMID28299001_Q01",
+                "PMID33262569_Q01",
+                "PMID42718940_Q01",
+                "PMID27239583_Q01",
+                "PMID25135812_Q01",
+                "PMID25630007_Q01"
+              ],
+              "baseline": {
+                "errors": 13,
+                "rate": 0.3333333333333333
+              },
+              "current": {
+                "errors": 11,
+                "rate": 0.28205128205128205
+              }
+            }
+          }
+        },
+        "R4_medium": {
+          "yun": {
+            "official_em": {
+              "gains": 1,
+              "losses": 0,
+              "gain_ids": [
+                "B_132"
+              ],
+              "loss_ids": []
+            },
+            "direct_em": {
+              "gains": 1,
+              "losses": 0,
+              "gain_ids": [
+                "B_132"
+              ],
+              "loss_ids": []
+            }
+          },
+          "icg": {
+            "strict_em": {
+              "gains": 1,
+              "losses": 2,
+              "gain_ids": [
+                "PMID32545223_Q01"
+              ],
+              "loss_ids": [
+                "PMID42081476_Q01",
+                "PMID41362233_Q01"
+              ]
+            },
+            "practical_em": {
+              "gains": 0,
+              "losses": 1,
+              "gain_ids": [],
+              "loss_ids": [
+                "PMID41362233_Q01"
+              ]
+            },
+            "common_numeric_caer": {
+              "n": 37,
+              "ids": [
+                "PMID33169543_Q01",
+                "PMID31531367_Q01",
+                "PMID42194693_Q01",
+                "PMID41585985_Q01",
+                "PMID42591458_Q01",
+                "PMID43017259_Q01",
+                "PMID42646217_Q01",
+                "PMID36339386_Q01",
+                "PMID26941513_Q01",
+                "PMID38863249_Q01",
+                "PMID38812655_Q01",
+                "PMID25475143_Q01",
+                "PMID32342053_Q01",
+                "PMID41555111_Q01",
+                "PMID31849400_Q01",
+                "PMID42081476_Q01",
+                "PMID26869754_Q01",
+                "PMID42412283_Q01",
+                "PMID32764861_Q01",
+                "PMID37602610_Q01",
+                "PMID27486301_Q01",
+                "PMID40212934_Q01",
+                "PMID27239584_Q01",
+                "PMID24212838_Q01",
+                "PMID27418806_Q01",
+                "PMID35468752_Q01",
+                "PMID16780595_Q01",
+                "PMID37882099_Q01",
+                "PMID41334295_Q01",
+                "PMID25999691_Q01",
+                "PMID22815640_Q01",
+                "PMID28299001_Q01",
+                "PMID33262569_Q01",
+                "PMID42718940_Q01",
+                "PMID27239583_Q01",
+                "PMID25135812_Q01",
+                "PMID25630007_Q01"
+              ],
+              "baseline": {
+                "errors": 9,
+                "rate": 0.24324324324324326
+              },
+              "current": {
+                "errors": 10,
+                "rate": 0.2702702702702703
+              }
+            }
+          }
+        }
+      }
+    },
+    "R4_low": {
+      "source": "live_20261219T204022_9450587623",
+      "condition": "4_cross_R4_low",
+      "scores": {
+        "yun": {
+          "n": 66,
+          "dry_run": false,
+          "scores": {
+            "official_em": {
+              "correct": 38,
+              "n": 66,
+              "rate": 0.575758
+            },
+            "direct_em": {
+              "correct": 39,
+              "n": 66,
+              "rate": 0.590909
+            }
+          },
+          "context_changes": {},
+          "cost": {
+            "required_input_tokens": {
+              "n": 66,
+              "mean": 5127.045,
+              "median": 5486.0,
+              "p90": 8136,
+              "max": 8183
+            },
+            "sent_input_tokens": {
+              "n": 66,
+              "mean": 5127.045,
+              "median": 5486.0,
+              "p90": 8136,
+              "max": 8183
+            },
+            "standalone_input_tokens": {
+              "n": 66,
+              "mean": 5127.045,
+              "median": 5486.0,
+              "p90": 8136,
+              "max": 8183
+            },
+            "sent_output_tokens": {
+              "n": 66,
+              "mean": 589.5,
+              "median": 485.5,
+              "p90": 1083,
+              "max": 1785
+            },
+            "secondary_input_tokens": {
+              "n": 66,
+              "mean": 0,
+              "median": 0.0,
+              "p90": 0,
+              "max": 0
+            },
+            "secondary_output_tokens": {
+              "n": 66,
+              "mean": 0,
+              "median": 0.0,
+              "p90": 0,
+              "max": 0
+            },
+            "elapsed_per_question": {
+              "n": 66,
+              "mean": 18.83,
+              "median": 16.82,
+              "p90": 33.782,
+              "max": 52.141
+            },
+            "standalone_elapsed_sec": {
+              "n": 66,
+              "mean": 18.83,
+              "median": 16.82,
+              "p90": 33.782,
+              "max": 52.141
+            },
+            "actual_calls": {
+              "n": 66,
+              "mean": 1,
+              "median": 1.0,
+              "p90": 1,
+              "max": 1
+            },
+            "answer_tokens": {
+              "n": 66,
+              "mean": 56.167,
+              "median": 55.0,
+              "p90": 71,
+              "max": 79
+            },
+            "elapsed_per_call": {
+              "n": 66,
+              "mean": 18.83,
+              "median": 16.82,
+              "p90": 33.782,
+              "max": 52.141
+            },
+            "actual_call_count": 66,
+            "rules": {
+              "triggered": {},
+              "decisions": {},
+              "quote_repairs": 0
+            },
+            "rule_requests": {}
+          },
+          "table_tokens": {
+            "n": 180,
+            "mean": 1140.15,
+            "median": 1055.5,
+            "p90": 2258,
+            "max": 5745
+          },
+          "table_tokens_per_question": {
+            "n": 66,
+            "mean": 3109.5,
+            "median": 3289.0,
+            "p90": 6153,
+            "max": 7008
+          },
+          "table_l4_ratio_pct": 20.468,
+          "table_saving_pct": 79.532,
+          "input_tokens": {
+            "n": 66,
+            "mean": 5127.045,
+            "median": 5486.0,
+            "p90": 8136,
+            "max": 8183
+          },
+          "total_input_tokens": {
+            "n": 66,
+            "mean": 5127.045,
+            "median": 5486.0,
+            "p90": 8136,
+            "max": 8183
+          },
+          "output_tokens": {
+            "n": 66,
+            "mean": 589.5,
+            "median": 485.5,
+            "p90": 1083,
+            "max": 1785
+          },
+          "reasoning_tokens": {
+            "n": 66,
+            "mean": 533.333,
+            "median": 439.5,
+            "p90": 1018,
+            "max": 1730
+          },
+          "elapsed_sec": {
+            "n": 66,
+            "mean": 18.83,
+            "median": 16.82,
+            "p90": 33.782,
+            "max": 52.141
+          },
+          "overflow": 0,
+          "overflow_calls": 0,
+          "secondary_failures": 0,
+          "input_missing": 0,
+          "failures": 0,
+          "truncated": 0,
+          "truncated_calls": 0,
+          "failed_calls": 0,
+          "status_counts": {
+            "ok": 66
+          },
+          "paired": {
+            "4_low": {
+              "official_em": {
+                "gains": 1,
+                "losses": 1,
+                "gain_ids": [
+                  "C_670"
+                ],
+                "loss_ids": [
+                  "B_132"
+                ]
+              },
+              "direct_em": {
+                "gains": 1,
+                "losses": 1,
+                "gain_ids": [
+                  "C_670"
+                ],
+                "loss_ids": [
+                  "B_132"
+                ]
+              }
+            }
+          }
+        },
+        "icg": {
+          "n": 54,
+          "dry_run": false,
+          "scores": {
+            "strict_em": {
+              "correct": 26,
+              "n": 54,
+              "rate": 0.481481
+            },
+            "practical_em": {
+              "correct": 29,
+              "n": 54,
+              "rate": 0.537037
+            },
+            "caer": 0.333333,
+            "caer_count": "13/39",
+            "caer_eligible_n": 39
+          },
+          "context_changes": {},
+          "cost": {
+            "required_input_tokens": {
+              "n": 54,
+              "mean": 7149.667,
+              "median": 7892.0,
+              "p90": 8180,
+              "max": 8192
+            },
+            "sent_input_tokens": {
+              "n": 54,
+              "mean": 7149.667,
+              "median": 7892.0,
+              "p90": 8180,
+              "max": 8192
+            },
+            "standalone_input_tokens": {
+              "n": 54,
+              "mean": 7149.667,
+              "median": 7892.0,
+              "p90": 8180,
+              "max": 8192
+            },
+            "sent_output_tokens": {
+              "n": 54,
+              "mean": 1513.426,
+              "median": 1392.0,
+              "p90": 2277,
+              "max": 3295
+            },
+            "secondary_input_tokens": {
+              "n": 54,
+              "mean": 0,
+              "median": 0.0,
+              "p90": 0,
+              "max": 0
+            },
+            "secondary_output_tokens": {
+              "n": 54,
+              "mean": 0,
+              "median": 0.0,
+              "p90": 0,
+              "max": 0
+            },
+            "elapsed_per_question": {
+              "n": 54,
+              "mean": 44.594,
+              "median": 41.516,
+              "p90": 65.219,
+              "max": 90.25
+            },
+            "standalone_elapsed_sec": {
+              "n": 54,
+              "mean": 44.594,
+              "median": 41.516,
+              "p90": 65.219,
+              "max": 90.25
+            },
+            "actual_calls": {
+              "n": 54,
+              "mean": 1,
+              "median": 1.0,
+              "p90": 1,
+              "max": 1
+            },
+            "answer_tokens": {
+              "n": 54,
+              "mean": 502.926,
+              "median": 506.5,
+              "p90": 713,
+              "max": 890
+            },
+            "elapsed_per_call": {
+              "n": 54,
+              "mean": 44.594,
+              "median": 41.516,
+              "p90": 65.219,
+              "max": 90.25
+            },
+            "actual_call_count": 54,
+            "rules": {
+              "triggered": {},
+              "decisions": {},
+              "quote_repairs": 0
+            },
+            "rule_requests": {}
+          },
+          "table_tokens": {
+            "n": 150,
+            "mean": 762.787,
+            "median": 495.5,
+            "p90": 2026,
+            "max": 4781
+          },
+          "table_tokens_per_question": {
+            "n": 54,
+            "mean": 2118.852,
+            "median": 1777.5,
+            "p90": 4636,
+            "max": 6707
+          },
+          "table_l4_ratio_pct": 19.575,
+          "table_saving_pct": 80.425,
+          "input_tokens": {
+            "n": 54,
+            "mean": 7149.667,
+            "median": 7892.0,
+            "p90": 8180,
+            "max": 8192
+          },
+          "total_input_tokens": {
+            "n": 54,
+            "mean": 7149.667,
+            "median": 7892.0,
+            "p90": 8180,
+            "max": 8192
+          },
+          "output_tokens": {
+            "n": 54,
+            "mean": 1513.426,
+            "median": 1392.0,
+            "p90": 2277,
+            "max": 3295
+          },
+          "reasoning_tokens": {
+            "n": 54,
+            "mean": 1010.5,
+            "median": 816.5,
+            "p90": 1933,
+            "max": 2844
+          },
+          "elapsed_sec": {
+            "n": 54,
+            "mean": 44.594,
+            "median": 41.516,
+            "p90": 65.219,
+            "max": 90.25
+          },
+          "overflow": 0,
+          "overflow_calls": 0,
+          "secondary_failures": 0,
+          "input_missing": 0,
+          "failures": 0,
+          "truncated": 0,
+          "truncated_calls": 0,
+          "failed_calls": 0,
+          "status_counts": {
+            "ok": 54
+          },
+          "paired": {
+            "4_low": {
+              "strict_em": {
+                "gains": 0,
+                "losses": 4,
+                "gain_ids": [],
+                "loss_ids": [
+                  "PMID33169543_Q01",
+                  "PMID42646217_Q01",
+                  "PMID38863249_Q01",
+                  "PMID41362233_Q01"
+                ]
+              },
+              "practical_em": {
+                "gains": 0,
+                "losses": 4,
+                "gain_ids": [],
+                "loss_ids": [
+                  "PMID33169543_Q01",
+                  "PMID42646217_Q01",
+                  "PMID38863249_Q01",
+                  "PMID41362233_Q01"
+                ]
+              },
+              "common_numeric_caer": {
+                "n": 39,
+                "ids": [
+                  "PMID33169543_Q01",
+                  "PMID31531367_Q01",
+                  "PMID42194693_Q01",
+                  "PMID41585985_Q01",
+                  "PMID42591458_Q01",
+                  "PMID43017259_Q01",
+                  "PMID42646217_Q01",
+                  "PMID36339386_Q01",
+                  "PMID26941513_Q01",
+                  "PMID38863249_Q01",
+                  "PMID42464006_Q01",
+                  "PMID32545223_Q01",
+                  "PMID38812655_Q01",
+                  "PMID25475143_Q01",
+                  "PMID32342053_Q01",
+                  "PMID41555111_Q01",
+                  "PMID31849400_Q01",
+                  "PMID42081476_Q01",
+                  "PMID26869754_Q01",
+                  "PMID42412283_Q01",
+                  "PMID32764861_Q01",
+                  "PMID37602610_Q01",
+                  "PMID27486301_Q01",
+                  "PMID40212934_Q01",
+                  "PMID27239584_Q01",
+                  "PMID24212838_Q01",
+                  "PMID27418806_Q01",
+                  "PMID35468752_Q01",
+                  "PMID16780595_Q01",
+                  "PMID37882099_Q01",
+                  "PMID41334295_Q01",
+                  "PMID25999691_Q01",
+                  "PMID22815640_Q01",
+                  "PMID28299001_Q01",
+                  "PMID33262569_Q01",
+                  "PMID42718940_Q01",
+                  "PMID27239583_Q01",
+                  "PMID25135812_Q01",
+                  "PMID25630007_Q01"
+                ],
+                "baseline": {
+                  "errors": 10,
+                  "rate": 0.2564102564102564
+                },
+                "current": {
+                  "errors": 13,
+                  "rate": 0.3333333333333333
+                }
+              }
+            }
+          }
+        }
+      },
+      "paired": {
+        "R3_low": {
+          "yun": {
+            "official_em": {
+              "gains": 1,
+              "losses": 1,
+              "gain_ids": [
+                "C_670"
+              ],
+              "loss_ids": [
+                "B_132"
+              ]
+            },
+            "direct_em": {
+              "gains": 1,
+              "losses": 1,
+              "gain_ids": [
+                "C_670"
+              ],
+              "loss_ids": [
+                "B_132"
+              ]
+            }
+          },
+          "icg": {
+            "strict_em": {
+              "gains": 0,
+              "losses": 4,
+              "gain_ids": [],
+              "loss_ids": [
+                "PMID33169543_Q01",
+                "PMID42646217_Q01",
+                "PMID38863249_Q01",
+                "PMID41362233_Q01"
+              ]
+            },
+            "practical_em": {
+              "gains": 0,
+              "losses": 4,
+              "gain_ids": [],
+              "loss_ids": [
+                "PMID33169543_Q01",
+                "PMID42646217_Q01",
+                "PMID38863249_Q01",
+                "PMID41362233_Q01"
+              ]
+            },
+            "common_numeric_caer": {
+              "n": 39,
+              "ids": [
+                "PMID33169543_Q01",
+                "PMID31531367_Q01",
+                "PMID42194693_Q01",
+                "PMID41585985_Q01",
+                "PMID42591458_Q01",
+                "PMID43017259_Q01",
+                "PMID42646217_Q01",
+                "PMID36339386_Q01",
+                "PMID26941513_Q01",
+                "PMID38863249_Q01",
+                "PMID42464006_Q01",
+                "PMID32545223_Q01",
+                "PMID38812655_Q01",
+                "PMID25475143_Q01",
+                "PMID32342053_Q01",
+                "PMID41555111_Q01",
+                "PMID31849400_Q01",
+                "PMID42081476_Q01",
+                "PMID26869754_Q01",
+                "PMID42412283_Q01",
+                "PMID32764861_Q01",
+                "PMID37602610_Q01",
+                "PMID27486301_Q01",
+                "PMID40212934_Q01",
+                "PMID27239584_Q01",
+                "PMID24212838_Q01",
+                "PMID27418806_Q01",
+                "PMID35468752_Q01",
+                "PMID16780595_Q01",
+                "PMID37882099_Q01",
+                "PMID41334295_Q01",
+                "PMID25999691_Q01",
+                "PMID22815640_Q01",
+                "PMID28299001_Q01",
+                "PMID33262569_Q01",
+                "PMID42718940_Q01",
+                "PMID27239583_Q01",
+                "PMID25135812_Q01",
+                "PMID25630007_Q01"
+              ],
+              "baseline": {
+                "errors": 10,
+                "rate": 0.2564102564102564
+              },
+              "current": {
+                "errors": 13,
+                "rate": 0.3333333333333333
+              }
+            }
+          }
+        },
+        "R3_medium": {
+          "yun": {
+            "official_em": {
+              "gains": 3,
+              "losses": 1,
+              "gain_ids": [
+                "B_400",
+                "C_356",
+                "C_608"
+              ],
+              "loss_ids": [
+                "B_132"
+              ]
+            },
+            "direct_em": {
+              "gains": 3,
+              "losses": 1,
+              "gain_ids": [
+                "B_400",
+                "C_356",
+                "C_608"
+              ],
+              "loss_ids": [
+                "B_132"
+              ]
+            }
+          },
+          "icg": {
+            "strict_em": {
+              "gains": 0,
+              "losses": 2,
+              "gain_ids": [],
+              "loss_ids": [
+                "PMID42646217_Q01",
+                "PMID31849400_Q01"
+              ]
+            },
+            "practical_em": {
+              "gains": 0,
+              "losses": 2,
+              "gain_ids": [],
+              "loss_ids": [
+                "PMID42646217_Q01",
+                "PMID31849400_Q01"
+              ]
+            },
+            "common_numeric_caer": {
+              "n": 39,
+              "ids": [
+                "PMID33169543_Q01",
+                "PMID31531367_Q01",
+                "PMID42194693_Q01",
+                "PMID41585985_Q01",
+                "PMID42591458_Q01",
+                "PMID43017259_Q01",
+                "PMID42646217_Q01",
+                "PMID36339386_Q01",
+                "PMID26941513_Q01",
+                "PMID38863249_Q01",
+                "PMID42464006_Q01",
+                "PMID32545223_Q01",
+                "PMID38812655_Q01",
+                "PMID25475143_Q01",
+                "PMID32342053_Q01",
+                "PMID41555111_Q01",
+                "PMID31849400_Q01",
+                "PMID42081476_Q01",
+                "PMID26869754_Q01",
+                "PMID42412283_Q01",
+                "PMID32764861_Q01",
+                "PMID37602610_Q01",
+                "PMID27486301_Q01",
+                "PMID40212934_Q01",
+                "PMID27239584_Q01",
+                "PMID24212838_Q01",
+                "PMID27418806_Q01",
+                "PMID35468752_Q01",
+                "PMID16780595_Q01",
+                "PMID37882099_Q01",
+                "PMID41334295_Q01",
+                "PMID25999691_Q01",
+                "PMID22815640_Q01",
+                "PMID28299001_Q01",
+                "PMID33262569_Q01",
+                "PMID42718940_Q01",
+                "PMID27239583_Q01",
+                "PMID25135812_Q01",
+                "PMID25630007_Q01"
+              ],
+              "baseline": {
+                "errors": 11,
+                "rate": 0.28205128205128205
+              },
+              "current": {
+                "errors": 13,
+                "rate": 0.3333333333333333
+              }
+            }
+          }
+        },
+        "R4_medium": {
+          "yun": {
+            "official_em": {
+              "gains": 3,
+              "losses": 0,
+              "gain_ids": [
+                "B_400",
+                "C_356",
+                "C_608"
+              ],
+              "loss_ids": []
+            },
+            "direct_em": {
+              "gains": 3,
+              "losses": 0,
+              "gain_ids": [
+                "B_400",
+                "C_356",
+                "C_608"
+              ],
+              "loss_ids": []
+            }
+          },
+          "icg": {
+            "strict_em": {
+              "gains": 1,
+              "losses": 4,
+              "gain_ids": [
+                "PMID32545223_Q01"
+              ],
+              "loss_ids": [
+                "PMID42646217_Q01",
+                "PMID31849400_Q01",
+                "PMID42081476_Q01",
+                "PMID41362233_Q01"
+              ]
+            },
+            "practical_em": {
+              "gains": 0,
+              "losses": 3,
+              "gain_ids": [],
+              "loss_ids": [
+                "PMID42646217_Q01",
+                "PMID31849400_Q01",
+                "PMID41362233_Q01"
+              ]
+            },
+            "common_numeric_caer": {
+              "n": 37,
+              "ids": [
+                "PMID33169543_Q01",
+                "PMID31531367_Q01",
+                "PMID42194693_Q01",
+                "PMID41585985_Q01",
+                "PMID42591458_Q01",
+                "PMID43017259_Q01",
+                "PMID42646217_Q01",
+                "PMID36339386_Q01",
+                "PMID26941513_Q01",
+                "PMID38863249_Q01",
+                "PMID38812655_Q01",
+                "PMID25475143_Q01",
+                "PMID32342053_Q01",
+                "PMID41555111_Q01",
+                "PMID31849400_Q01",
+                "PMID42081476_Q01",
+                "PMID26869754_Q01",
+                "PMID42412283_Q01",
+                "PMID32764861_Q01",
+                "PMID37602610_Q01",
+                "PMID27486301_Q01",
+                "PMID40212934_Q01",
+                "PMID27239584_Q01",
+                "PMID24212838_Q01",
+                "PMID27418806_Q01",
+                "PMID35468752_Q01",
+                "PMID16780595_Q01",
+                "PMID37882099_Q01",
+                "PMID41334295_Q01",
+                "PMID25999691_Q01",
+                "PMID22815640_Q01",
+                "PMID28299001_Q01",
+                "PMID33262569_Q01",
+                "PMID42718940_Q01",
+                "PMID27239583_Q01",
+                "PMID25135812_Q01",
+                "PMID25630007_Q01"
+              ],
+              "baseline": {
+                "errors": 9,
+                "rate": 0.24324324324324326
+              },
+              "current": {
+                "errors": 12,
+                "rate": 0.32432432432432434
+              }
+            }
+          }
+        }
+      }
+    },
+    "R4_medium": {
+      "source": "live_20261219T204022_9450587623",
+      "condition": "4_cross_R4_medium",
+      "scores": {
+        "yun": {
+          "n": 66,
+          "dry_run": false,
+          "scores": {
+            "official_em": {
+              "correct": 35,
+              "n": 66,
+              "rate": 0.530303
+            },
+            "direct_em": {
+              "correct": 36,
+              "n": 66,
+              "rate": 0.545455
+            }
+          },
+          "context_changes": {},
+          "cost": {
+            "required_input_tokens": {
+              "n": 66,
+              "mean": 5103.106,
+              "median": 5460.0,
+              "p90": 8132,
+              "max": 8189
+            },
+            "sent_input_tokens": {
+              "n": 66,
+              "mean": 5103.106,
+              "median": 5460.0,
+              "p90": 8132,
+              "max": 8189
+            },
+            "standalone_input_tokens": {
+              "n": 66,
+              "mean": 5103.106,
+              "median": 5460.0,
+              "p90": 8132,
+              "max": 8189
+            },
+            "sent_output_tokens": {
+              "n": 66,
+              "mean": 748.833,
+              "median": 711.5,
+              "p90": 1422,
+              "max": 2497
+            },
+            "secondary_input_tokens": {
+              "n": 66,
+              "mean": 0,
+              "median": 0.0,
+              "p90": 0,
+              "max": 0
+            },
+            "secondary_output_tokens": {
+              "n": 66,
+              "mean": 0,
+              "median": 0.0,
+              "p90": 0,
+              "max": 0
+            },
+            "elapsed_per_question": {
+              "n": 66,
+              "mean": 22.984,
+              "median": 20.867,
+              "p90": 38.829,
+              "max": 70.922
+            },
+            "standalone_elapsed_sec": {
+              "n": 66,
+              "mean": 22.984,
+              "median": 20.867,
+              "p90": 38.829,
+              "max": 70.922
+            },
+            "actual_calls": {
+              "n": 66,
+              "mean": 1,
+              "median": 1.0,
+              "p90": 1,
+              "max": 1
+            },
+            "answer_tokens": {
+              "n": 66,
+              "mean": 52.076,
+              "median": 50.0,
+              "p90": 66,
+              "max": 74
+            },
+            "elapsed_per_call": {
+              "n": 66,
+              "mean": 22.984,
+              "median": 20.867,
+              "p90": 38.829,
+              "max": 70.922
+            },
+            "actual_call_count": 66,
+            "rules": {
+              "triggered": {},
+              "decisions": {},
+              "quote_repairs": 0
+            },
+            "rule_requests": {}
+          },
+          "table_tokens": {
+            "n": 181,
+            "mean": 1137.077,
+            "median": 1037,
+            "p90": 2258,
+            "max": 5745
+          },
+          "table_tokens_per_question": {
+            "n": 66,
+            "mean": 3118.348,
+            "median": 3289.0,
+            "p90": 6373,
+            "max": 7079
+          },
+          "table_l4_ratio_pct": 20.468,
+          "table_saving_pct": 79.532,
+          "input_tokens": {
+            "n": 66,
+            "mean": 5103.106,
+            "median": 5460.0,
+            "p90": 8132,
+            "max": 8189
+          },
+          "total_input_tokens": {
+            "n": 66,
+            "mean": 5103.106,
+            "median": 5460.0,
+            "p90": 8132,
+            "max": 8189
+          },
+          "output_tokens": {
+            "n": 66,
+            "mean": 748.833,
+            "median": 711.5,
+            "p90": 1422,
+            "max": 2497
+          },
+          "reasoning_tokens": {
+            "n": 66,
+            "mean": 696.758,
+            "median": 653.5,
+            "p90": 1356,
+            "max": 2451
+          },
+          "elapsed_sec": {
+            "n": 66,
+            "mean": 22.984,
+            "median": 20.867,
+            "p90": 38.829,
+            "max": 70.922
+          },
+          "overflow": 0,
+          "overflow_calls": 0,
+          "secondary_failures": 0,
+          "input_missing": 0,
+          "failures": 0,
+          "truncated": 0,
+          "truncated_calls": 0,
+          "failed_calls": 0,
+          "status_counts": {
+            "ok": 66
+          },
+          "paired": {
+            "4_medium": {
+              "official_em": {
+                "gains": 0,
+                "losses": 1,
+                "gain_ids": [],
+                "loss_ids": [
+                  "B_132"
+                ]
+              },
+              "direct_em": {
+                "gains": 0,
+                "losses": 1,
+                "gain_ids": [],
+                "loss_ids": [
+                  "B_132"
+                ]
+              }
+            }
+          }
+        },
+        "icg": {
+          "n": 54,
+          "dry_run": false,
+          "scores": {
+            "strict_em": {
+              "correct": 29,
+              "n": 54,
+              "rate": 0.537037
+            },
+            "practical_em": {
+              "correct": 32,
+              "n": 54,
+              "rate": 0.592593
+            },
+            "caer": 0.236842,
+            "caer_count": "9/38",
+            "caer_eligible_n": 38
+          },
+          "context_changes": {},
+          "cost": {
+            "required_input_tokens": {
+              "n": 54,
+              "mean": 7135.389,
+              "median": 7866.0,
+              "p90": 8179,
+              "max": 8187
+            },
+            "sent_input_tokens": {
+              "n": 54,
+              "mean": 7135.389,
+              "median": 7866.0,
+              "p90": 8179,
+              "max": 8187
+            },
+            "standalone_input_tokens": {
+              "n": 54,
+              "mean": 7135.389,
+              "median": 7866.0,
+              "p90": 8179,
+              "max": 8187
+            },
+            "sent_output_tokens": {
+              "n": 54,
+              "mean": 1983.259,
+              "median": 1780.0,
+              "p90": 2896,
+              "max": 4096
+            },
+            "secondary_input_tokens": {
+              "n": 54,
+              "mean": 0,
+              "median": 0.0,
+              "p90": 0,
+              "max": 0
+            },
+            "secondary_output_tokens": {
+              "n": 54,
+              "mean": 0,
+              "median": 0.0,
+              "p90": 0,
+              "max": 0
+            },
+            "elapsed_per_question": {
+              "n": 54,
+              "mean": 54.42,
+              "median": 48.907,
+              "p90": 80.532,
+              "max": 112.828
+            },
+            "standalone_elapsed_sec": {
+              "n": 54,
+              "mean": 54.42,
+              "median": 48.907,
+              "p90": 80.532,
+              "max": 112.828
+            },
+            "actual_calls": {
+              "n": 54,
+              "mean": 1,
+              "median": 1.0,
+              "p90": 1,
+              "max": 1
+            },
+            "answer_tokens": {
+              "n": 54,
+              "mean": 634.481,
+              "median": 626.5,
+              "p90": 786,
+              "max": 936
+            },
+            "elapsed_per_call": {
+              "n": 54,
+              "mean": 54.42,
+              "median": 48.907,
+              "p90": 80.532,
+              "max": 112.828
+            },
+            "actual_call_count": 54,
+            "rules": {
+              "triggered": {},
+              "decisions": {},
+              "quote_repairs": 0
+            },
+            "rule_requests": {}
+          },
+          "table_tokens": {
+            "n": 150,
+            "mean": 764.38,
+            "median": 495.5,
+            "p90": 2026,
+            "max": 4781
+          },
+          "table_tokens_per_question": {
+            "n": 54,
+            "mean": 2123.278,
+            "median": 1821.0,
+            "p90": 4636,
+            "max": 6707
+          },
+          "table_l4_ratio_pct": 19.566,
+          "table_saving_pct": 80.434,
+          "input_tokens": {
+            "n": 54,
+            "mean": 7135.389,
+            "median": 7866.0,
+            "p90": 8179,
+            "max": 8187
+          },
+          "total_input_tokens": {
+            "n": 54,
+            "mean": 7135.389,
+            "median": 7866.0,
+            "p90": 8179,
+            "max": 8187
+          },
+          "output_tokens": {
+            "n": 54,
+            "mean": 1983.259,
+            "median": 1780.0,
+            "p90": 2896,
+            "max": 4096
+          },
+          "reasoning_tokens": {
+            "n": 54,
+            "mean": 1348.778,
+            "median": 1098.0,
+            "p90": 2298,
+            "max": 3780
+          },
+          "elapsed_sec": {
+            "n": 54,
+            "mean": 54.42,
+            "median": 48.907,
+            "p90": 80.532,
+            "max": 112.828
+          },
+          "overflow": 0,
+          "overflow_calls": 0,
+          "secondary_failures": 0,
+          "input_missing": 0,
+          "failures": 2,
+          "truncated": 2,
+          "truncated_calls": 2,
+          "failed_calls": 2,
+          "status_counts": {
+            "ok": 52,
+            "truncated": 2
+          },
+          "paired": {
+            "4_medium": {
+              "strict_em": {
+                "gains": 2,
+                "losses": 1,
+                "gain_ids": [
+                  "PMID42081476_Q01",
+                  "PMID41362233_Q01"
+                ],
+                "loss_ids": [
+                  "PMID32545223_Q01"
+                ]
+              },
+              "practical_em": {
+                "gains": 1,
+                "losses": 0,
+                "gain_ids": [
+                  "PMID41362233_Q01"
+                ],
+                "loss_ids": []
+              },
+              "common_numeric_caer": {
+                "n": 37,
+                "ids": [
+                  "PMID33169543_Q01",
+                  "PMID31531367_Q01",
+                  "PMID42194693_Q01",
+                  "PMID41585985_Q01",
+                  "PMID42591458_Q01",
+                  "PMID43017259_Q01",
+                  "PMID42646217_Q01",
+                  "PMID36339386_Q01",
+                  "PMID26941513_Q01",
+                  "PMID38863249_Q01",
+                  "PMID38812655_Q01",
+                  "PMID25475143_Q01",
+                  "PMID32342053_Q01",
+                  "PMID41555111_Q01",
+                  "PMID31849400_Q01",
+                  "PMID42081476_Q01",
+                  "PMID26869754_Q01",
+                  "PMID42412283_Q01",
+                  "PMID32764861_Q01",
+                  "PMID37602610_Q01",
+                  "PMID27486301_Q01",
+                  "PMID40212934_Q01",
+                  "PMID27239584_Q01",
+                  "PMID24212838_Q01",
+                  "PMID27418806_Q01",
+                  "PMID35468752_Q01",
+                  "PMID16780595_Q01",
+                  "PMID37882099_Q01",
+                  "PMID41334295_Q01",
+                  "PMID25999691_Q01",
+                  "PMID22815640_Q01",
+                  "PMID28299001_Q01",
+                  "PMID33262569_Q01",
+                  "PMID42718940_Q01",
+                  "PMID27239583_Q01",
+                  "PMID25135812_Q01",
+                  "PMID25630007_Q01"
+                ],
+                "baseline": {
+                  "errors": 10,
+                  "rate": 0.2702702702702703
+                },
+                "current": {
+                  "errors": 9,
+                  "rate": 0.24324324324324326
+                }
+              }
+            }
+          }
+        }
+      },
+      "paired": {
+        "R3_low": {
+          "yun": {
+            "official_em": {
+              "gains": 1,
+              "losses": 4,
+              "gain_ids": [
+                "C_670"
+              ],
+              "loss_ids": [
+                "B_132",
+                "B_400",
+                "C_356",
+                "C_608"
+              ]
+            },
+            "direct_em": {
+              "gains": 1,
+              "losses": 4,
+              "gain_ids": [
+                "C_670"
+              ],
+              "loss_ids": [
+                "B_132",
+                "B_400",
+                "C_356",
+                "C_608"
+              ]
+            }
+          },
+          "icg": {
+            "strict_em": {
+              "gains": 2,
+              "losses": 3,
+              "gain_ids": [
+                "PMID31849400_Q01",
+                "PMID42081476_Q01"
+              ],
+              "loss_ids": [
+                "PMID33169543_Q01",
+                "PMID38863249_Q01",
+                "PMID32545223_Q01"
+              ]
+            },
+            "practical_em": {
+              "gains": 1,
+              "losses": 2,
+              "gain_ids": [
+                "PMID31849400_Q01"
+              ],
+              "loss_ids": [
+                "PMID33169543_Q01",
+                "PMID38863249_Q01"
+              ]
+            },
+            "common_numeric_caer": {
+              "n": 38,
+              "ids": [
+                "PMID33169543_Q01",
+                "PMID31531367_Q01",
+                "PMID42194693_Q01",
+                "PMID41585985_Q01",
+                "PMID42591458_Q01",
+                "PMID43017259_Q01",
+                "PMID42646217_Q01",
+                "PMID36339386_Q01",
+                "PMID26941513_Q01",
+                "PMID38863249_Q01",
+                "PMID38812655_Q01",
+                "PMID25475143_Q01",
+                "PMID32342053_Q01",
+                "PMID41555111_Q01",
+                "PMID31849400_Q01",
+                "PMID42081476_Q01",
+                "PMID26869754_Q01",
+                "PMID42412283_Q01",
+                "PMID32764861_Q01",
+                "PMID37602610_Q01",
+                "PMID27486301_Q01",
+                "PMID40212934_Q01",
+                "PMID27239584_Q01",
+                "PMID24212838_Q01",
+                "PMID27418806_Q01",
+                "PMID35468752_Q01",
+                "PMID16780595_Q01",
+                "PMID37882099_Q01",
+                "PMID41362233_Q01",
+                "PMID41334295_Q01",
+                "PMID25999691_Q01",
+                "PMID22815640_Q01",
+                "PMID28299001_Q01",
+                "PMID33262569_Q01",
+                "PMID42718940_Q01",
+                "PMID27239583_Q01",
+                "PMID25135812_Q01",
+                "PMID25630007_Q01"
+              ],
+              "baseline": {
+                "errors": 9,
+                "rate": 0.23684210526315788
+              },
+              "current": {
+                "errors": 9,
+                "rate": 0.23684210526315788
+              }
+            }
+          }
+        },
+        "R3_medium": {
+          "yun": {
+            "official_em": {
+              "gains": 0,
+              "losses": 1,
+              "gain_ids": [],
+              "loss_ids": [
+                "B_132"
+              ]
+            },
+            "direct_em": {
+              "gains": 0,
+              "losses": 1,
+              "gain_ids": [],
+              "loss_ids": [
+                "B_132"
+              ]
+            }
+          },
+          "icg": {
+            "strict_em": {
+              "gains": 2,
+              "losses": 1,
+              "gain_ids": [
+                "PMID42081476_Q01",
+                "PMID41362233_Q01"
+              ],
+              "loss_ids": [
+                "PMID32545223_Q01"
+              ]
+            },
+            "practical_em": {
+              "gains": 1,
+              "losses": 0,
+              "gain_ids": [
+                "PMID41362233_Q01"
+              ],
+              "loss_ids": []
+            },
+            "common_numeric_caer": {
+              "n": 37,
+              "ids": [
+                "PMID33169543_Q01",
+                "PMID31531367_Q01",
+                "PMID42194693_Q01",
+                "PMID41585985_Q01",
+                "PMID42591458_Q01",
+                "PMID43017259_Q01",
+                "PMID42646217_Q01",
+                "PMID36339386_Q01",
+                "PMID26941513_Q01",
+                "PMID38863249_Q01",
+                "PMID38812655_Q01",
+                "PMID25475143_Q01",
+                "PMID32342053_Q01",
+                "PMID41555111_Q01",
+                "PMID31849400_Q01",
+                "PMID42081476_Q01",
+                "PMID26869754_Q01",
+                "PMID42412283_Q01",
+                "PMID32764861_Q01",
+                "PMID37602610_Q01",
+                "PMID27486301_Q01",
+                "PMID40212934_Q01",
+                "PMID27239584_Q01",
+                "PMID24212838_Q01",
+                "PMID27418806_Q01",
+                "PMID35468752_Q01",
+                "PMID16780595_Q01",
+                "PMID37882099_Q01",
+                "PMID41334295_Q01",
+                "PMID25999691_Q01",
+                "PMID22815640_Q01",
+                "PMID28299001_Q01",
+                "PMID33262569_Q01",
+                "PMID42718940_Q01",
+                "PMID27239583_Q01",
+                "PMID25135812_Q01",
+                "PMID25630007_Q01"
+              ],
+              "baseline": {
+                "errors": 10,
+                "rate": 0.2702702702702703
+              },
+              "current": {
+                "errors": 9,
+                "rate": 0.24324324324324326
+              }
+            }
+          }
+        },
+        "R4_low": {
+          "yun": {
+            "official_em": {
+              "gains": 0,
+              "losses": 3,
+              "gain_ids": [],
+              "loss_ids": [
+                "B_400",
+                "C_356",
+                "C_608"
+              ]
+            },
+            "direct_em": {
+              "gains": 0,
+              "losses": 3,
+              "gain_ids": [],
+              "loss_ids": [
+                "B_400",
+                "C_356",
+                "C_608"
+              ]
+            }
+          },
+          "icg": {
+            "strict_em": {
+              "gains": 4,
+              "losses": 1,
+              "gain_ids": [
+                "PMID42646217_Q01",
+                "PMID31849400_Q01",
+                "PMID42081476_Q01",
+                "PMID41362233_Q01"
+              ],
+              "loss_ids": [
+                "PMID32545223_Q01"
+              ]
+            },
+            "practical_em": {
+              "gains": 3,
+              "losses": 0,
+              "gain_ids": [
+                "PMID42646217_Q01",
+                "PMID31849400_Q01",
+                "PMID41362233_Q01"
+              ],
+              "loss_ids": []
+            },
+            "common_numeric_caer": {
+              "n": 37,
+              "ids": [
+                "PMID33169543_Q01",
+                "PMID31531367_Q01",
+                "PMID42194693_Q01",
+                "PMID41585985_Q01",
+                "PMID42591458_Q01",
+                "PMID43017259_Q01",
+                "PMID42646217_Q01",
+                "PMID36339386_Q01",
+                "PMID26941513_Q01",
+                "PMID38863249_Q01",
+                "PMID38812655_Q01",
+                "PMID25475143_Q01",
+                "PMID32342053_Q01",
+                "PMID41555111_Q01",
+                "PMID31849400_Q01",
+                "PMID42081476_Q01",
+                "PMID26869754_Q01",
+                "PMID42412283_Q01",
+                "PMID32764861_Q01",
+                "PMID37602610_Q01",
+                "PMID27486301_Q01",
+                "PMID40212934_Q01",
+                "PMID27239584_Q01",
+                "PMID24212838_Q01",
+                "PMID27418806_Q01",
+                "PMID35468752_Q01",
+                "PMID16780595_Q01",
+                "PMID37882099_Q01",
+                "PMID41334295_Q01",
+                "PMID25999691_Q01",
+                "PMID22815640_Q01",
+                "PMID28299001_Q01",
+                "PMID33262569_Q01",
+                "PMID42718940_Q01",
+                "PMID27239583_Q01",
+                "PMID25135812_Q01",
+                "PMID25630007_Q01"
+              ],
+              "baseline": {
+                "errors": 12,
+                "rate": 0.32432432432432434
+              },
+              "current": {
+                "errors": 9,
+                "rate": 0.24324324324324326
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "budget": 8192,
+  "ranking": [
+    "R3_low",
+    "R4_medium",
+    "R3_medium",
+    "R4_low"
+  ]
+}

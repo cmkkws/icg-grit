@@ -1,0 +1,55 @@
+﻿question_id,design,review,dev44,dev35,strict0,strict2,caer0,caer2,numeric,swap,mix,shared_design_ok,shared_pred,actual_overlap_review,decision
+PMID33169543_Q01,split_mouth,보류,0,0,1,1,False,False,1,False,False,True,True,unclear,low_score_or_margin
+PMID26903314_Q01,split_mouth,보류,0,0,0,0,False,False,0,False,False,True,True,yes,no_verified_unit_evidence
+PMID31531367_Q01,split_mouth,재심 미대상,1,1,1,1,False,False,1,False,False,True,True,yes,low_score_or_margin
+PMID42194693_Q01,split_mouth,유지,1,1,1,1,False,False,1,False,False,True,True,unclear,low_score_or_margin
+PMID41585985_Q01,split_mouth,수정 제안,1,0,1,1,False,False,1,False,False,True,True,unclear,unchanged
+PMID42591458_Q01,split_mouth,재심 미대상,1,1,1,1,False,False,1,False,False,True,True,yes,no_verified_unit_evidence
+PMID43017259_Q01,split_mouth,재심 미대상,1,1,0,1,True,False,1,False,False,True,True,yes,changed
+PMID42646217_Q01,split_mouth,재심 미대상,1,1,1,1,False,False,1,False,False,True,True,unclear,unchanged
+PMID29390529_Q01,split_mouth,보류,0,0,0,0,False,False,0,False,False,True,True,unclear,no_verified_unit_evidence
+PMID36339386_Q01,split_mouth,재심 미대상,1,1,1,1,False,False,1,False,False,True,True,unclear,no_verified_unit_evidence
+PMID27994310_Q01,split_mouth,유지,1,1,0,0,False,False,0,False,False,True,True,unclear,low_score_or_margin
+PMID26941513_Q01,parallel_dentistry,보류,0,0,1,1,False,False,1,False,False,True,False,no,no_verified_unit_evidence
+PMID38863249_Q01,parallel_dentistry,보류,0,0,1,1,False,False,1,False,False,True,False,no,unchanged
+PMID42464006_Q01,split_mouth,유지,1,1,0,0,False,False,0,False,False,True,True,yes,no_verified_unit_evidence
+PMID32545223_Q01,split_mouth,유지,1,1,1,1,False,False,1,False,False,True,True,unclear,no_verified_unit_evidence
+PMID30692744_Q01,split_mouth,보류,0,0,0,0,False,False,0,False,False,True,True,unclear,low_score_or_margin
+PMID38812655_Q01,split_mouth,보류,0,0,0,0,True,True,1,False,False,True,True,unclear,no_verified_unit_evidence
+PMID30962853_Q01,split_mouth,유지,1,1,0,0,False,False,0,False,False,True,True,unclear,unchanged
+PMID25475143_Q01,split_mouth,재심 미대상,1,1,1,1,False,False,1,False,False,True,True,yes,low_score_or_margin
+PMID32040462_Q01,split_mouth,재심 미대상,1,1,0,0,False,False,0,False,False,True,True,unclear,low_score_or_margin
+PMID30131624_Q01,split_mouth,유지,1,1,0,0,False,False,0,False,False,True,True,unclear,unchanged
+PMID32342053_Q01,split_mouth,재심 미대상,1,1,1,1,False,False,1,False,False,True,True,unclear,no_verified_unit_evidence
+PMID41555111_Q01,split_mouth,유지,1,1,1,1,False,False,1,False,False,True,True,yes,unchanged
+PMID32994868_Q01,split_mouth,유지,1,1,0,0,False,False,0,False,False,True,True,unclear,low_score_or_margin
+PMID29657529_Q01,split_mouth,유지,1,1,0,0,False,False,0,False,False,True,True,unclear,no_verified_unit_evidence
+PMID31849400_Q01,split_mouth,보류,0,0,0,0,True,True,1,False,False,True,True,unclear,low_score_or_margin
+PMID42081476_Q01,parallel_dentistry,유지,1,1,0,0,True,True,1,False,False,True,False,no,no_verified_unit_evidence
+PMID37605193_Q01,parallel_dentistry,재심 미대상,1,1,0,0,False,False,0,False,False,True,False,no,no_verified_unit_evidence
+PMID28815191_Q01,paired_eye,유지,1,1,0,0,False,False,0,False,False,True,True,yes,no_verified_unit_evidence
+PMID26869754_Q01,paired_eye,유지,1,1,1,1,False,False,1,False,False,True,True,unclear,no_verified_unit_evidence
+PMID42412283_Q01,paired_eye,수정 제안,1,0,1,1,False,False,1,False,False,True,True,unclear,unchanged
+PMID32764861_Q01,paired_eye,재심 미대상,1,1,1,1,False,False,1,False,False,True,True,yes,low_score_or_margin
+PMID37602610_Q01,paired_eye,재심 미대상,1,1,1,1,False,False,1,False,False,True,True,yes,low_score_or_margin
+PMID27486301_Q01,paired_eye,유지,1,1,1,1,False,False,1,False,False,True,True,unclear,no_verified_unit_evidence
+PMID40212934_Q01,paired_eye,수정 제안,1,0,0,0,True,True,1,False,False,True,True,yes,low_score_or_margin
+PMID27239584_Q01,paired_eye,보류,0,0,0,0,True,True,1,False,False,True,True,unclear,unchanged
+PMID24212838_Q01,parallel_ophthalmology,수정 제안,1,0,1,1,False,False,1,False,False,True,False,unclear,no_verified_unit_evidence
+PMID37615697_Q01,parallel_ophthalmology,수정 제안,1,0,0,0,False,False,0,False,False,True,False,no,low_score_or_margin
+PMID27418806_Q01,paired_eye,재심 미대상,1,1,0,0,True,True,1,False,False,True,True,yes,no_verified_unit_evidence
+PMID35468752_Q01,paired_eye,재심 미대상,1,1,1,1,False,False,1,False,False,True,True,yes,low_score_or_margin
+PMID25276652_Q01,paired_eye,재심 미대상,1,1,0,0,False,False,0,False,False,True,True,yes,low_score_or_margin
+PMID16780595_Q01,paired_eye,유지,1,1,1,1,False,False,1,False,False,True,True,unclear,low_score_or_margin
+PMID37882099_Q01,paired_eye,재심 미대상,1,1,1,1,False,False,1,False,False,True,True,partial,low_score_or_margin
+PMID41362233_Q01,paired_eye,수정 제안,1,0,1,1,False,False,1,False,False,False,False,no,low_score_or_margin
+PMID41334295_Q01,paired_eye,수정 제안,1,0,1,1,False,False,1,False,False,True,True,unclear,low_score_or_margin
+PMID25999691_Q01,paired_eye,수정 제안,1,0,1,1,False,False,1,False,False,False,False,no,no_verified_unit_evidence
+PMID22815640_Q01,paired_eye,유지,1,1,0,0,True,True,1,False,False,True,True,yes,low_score_or_margin
+PMID28299001_Q01,paired_eye,재심 미대상,1,1,1,1,False,False,1,False,False,True,True,unclear,low_score_or_margin
+PMID33262569_Q01,paired_eye,재심 미대상,1,1,1,1,False,False,1,False,False,True,True,yes,low_score_or_margin
+PMID42718940_Q01,parallel_ophthalmology,수정 제안,1,0,0,0,True,True,1,False,False,True,False,no,no_verified_unit_evidence
+PMID27239583_Q01,paired_eye,보류,0,0,1,1,False,False,1,False,False,True,True,yes,no_verified_unit_evidence
+PMID25135812_Q01,paired_eye,재심 미대상,1,1,1,1,False,False,1,False,False,True,True,yes,no_verified_unit_evidence
+PMID25630007_Q01,paired_eye,재심 미대상,1,1,1,1,False,False,1,False,False,True,True,yes,no_verified_unit_evidence
+PMID41462965_Q01,parallel_ophthalmology,유지,1,1,0,0,False,False,0,False,False,True,False,no,low_score_or_margin

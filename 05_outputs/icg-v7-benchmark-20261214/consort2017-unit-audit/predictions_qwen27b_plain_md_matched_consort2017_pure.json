@@ -1,0 +1,1854 @@
+{
+  "metadata": {
+    "protocol_version": 2,
+    "task": "consort2017_aggregation_unit_audit",
+    "condition": "consort2017_pure",
+    "model_profile": "qwen27b",
+    "model_path_resolved": "C:\\Users\\cmkkws\\Desktop\\data_auto\\.local\\models\\Qwen3.8-27B-UD-IQ4_XS.gguf",
+    "model_name": "Qwen3.8-27B-UD-IQ4_XS.gguf",
+    "model_size_bytes": 14352911264,
+    "split": "dev_54",
+    "input_format": "plain_md_matched",
+    "slot_ctx_size": 6144,
+    "options": {
+      "temperature": 0.0,
+      "seed": 42,
+      "max_tokens": 768,
+      "stream": false,
+      "chat_template_kwargs": {
+        "enable_thinking": true
+      },
+      "reasoning_effort": "low"
+    },
+    "schema_sha256": "2e180e778621357eb9295713393c56dc3774619a3dbc07408692272d9b2b6734",
+    "ordered_question_ids": [
+      "PMID33169543_Q01",
+      "PMID26903314_Q01",
+      "PMID31531367_Q01",
+      "PMID42194693_Q01",
+      "PMID41585985_Q01",
+      "PMID42591458_Q01",
+      "PMID43017259_Q01",
+      "PMID42646217_Q01",
+      "PMID29390529_Q01",
+      "PMID36339386_Q01",
+      "PMID27994310_Q01",
+      "PMID26941513_Q01",
+      "PMID38863249_Q01",
+      "PMID42464006_Q01",
+      "PMID32545223_Q01",
+      "PMID30692744_Q01",
+      "PMID38812655_Q01",
+      "PMID30962853_Q01",
+      "PMID25475143_Q01",
+      "PMID32040462_Q01",
+      "PMID30131624_Q01",
+      "PMID32342053_Q01",
+      "PMID41555111_Q01",
+      "PMID32994868_Q01",
+      "PMID29657529_Q01",
+      "PMID31849400_Q01",
+      "PMID42081476_Q01",
+      "PMID37605193_Q01",
+      "PMID28815191_Q01",
+      "PMID26869754_Q01",
+      "PMID42412283_Q01",
+      "PMID32764861_Q01",
+      "PMID37602610_Q01",
+      "PMID27486301_Q01",
+      "PMID40212934_Q01",
+      "PMID27239584_Q01",
+      "PMID24212838_Q01",
+      "PMID37615697_Q01",
+      "PMID27418806_Q01",
+      "PMID35468752_Q01",
+      "PMID25276652_Q01",
+      "PMID16780595_Q01",
+      "PMID37882099_Q01",
+      "PMID41362233_Q01",
+      "PMID41334295_Q01",
+      "PMID25999691_Q01",
+      "PMID22815640_Q01",
+      "PMID28299001_Q01",
+      "PMID33262569_Q01",
+      "PMID42718940_Q01",
+      "PMID27239583_Q01",
+      "PMID25135812_Q01",
+      "PMID25630007_Q01",
+      "PMID41462965_Q01"
+    ],
+    "rendered_messages_sha256": "9f5a25d8c8425deae54d3c5aa6e60fb674d33f51731ab802d71e11552358a708",
+    "gold_snapshot_sha256": "02ec3faf288aad4e20146593cf72c2072afbb128bc92914f741b56a2a022cb61"
+  },
+  "updated_at_utc": "2026-12-16T15:37:16.856092+00:00",
+  "records": {
+    "PMID33169543_Q01": {
+      "ok": true,
+      "transport_ok": true,
+      "transient": false,
+      "error": null,
+      "validation_errors": [],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "patient",
+        "consort_12a_patient_level_analysis": true,
+        "consort_12a_accounts_for_within_person_correlation": true,
+        "consort_13a_16_denominator_entity": "patient",
+        "clustering_entity": "none",
+        "evidence_quote": "In a split-mouth design, five test membranes (e-PTFE) with a dual-layer configuration and five control membranes (d-PTFE) were bonded on the buccal surfaces of posterior teeth of each subject.",
+        "aggregation_unit": "patient",
+        "boundary_ambiguity": false,
+        "boundary_note": "Five membranes per arm per subject could suggest membrane-level analysis, but the Wilcoxon matched-pairs signed rank test confirms patient-level paired analysis."
+      },
+      "usage": {
+        "completion_tokens": 575,
+        "prompt_tokens": 3997,
+        "total_tokens": 4572,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "real_prompt_tokens": 3997,
+      "cl100k_prompt_tokens": 3819,
+      "elapsed_sec": 17.06
+    },
+    "PMID26903314_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:359>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "patient",
+        "consort_12a_patient_level_analysis": true,
+        "consort_12a_accounts_for_within_person_correlation": true,
+        "consort_13a_16_denominator_entity": "subject",
+        "clustering_entity": "image_stack_within_subject",
+        "evidence_quote": "The mean %kill from image stacks derived from the control or experimental disks of each subject was employed for all subsequent analyses, with \"subject\" as the statistical unit.",
+        "aggregation_unit": "patient",
+        "boundary_ambiguity": true,
+        "boundary_note": "The source reports 8 image stacks per subject per arm (256 total per arm), and the carry-across check uses 'image stack' as the statistical unit. However, the primary between-arm comparison explicitly uses the subject-level mean of 8 image stacks as the unit of analysis (n=32 per arm), making the patient the correct aggregation unit for the primary outcome."
+      },
+      "usage": {
+        "completion_tokens": 656,
+        "prompt_tokens": 3430,
+        "total_tokens": 4086,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3430,
+      "cl100k_prompt_tokens": 3060,
+      "elapsed_sec": 18.39
+    },
+    "PMID31531367_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:evidence_quote:358>320",
+        "STRING_TOO_LONG:boundary_note:461>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "patient",
+        "consort_12a_patient_level_analysis": false,
+        "consort_12a_accounts_for_within_person_correlation": true,
+        "consort_13a_16_denominator_entity": "site",
+        "clustering_entity": "patient",
+        "evidence_quote": "Ten subjects were recruited and completed the study. Descriptive statistics (e.g., means, standard deviations, median, and interquartile ranges) were computed for each group. The primary outcome was to evaluate the difference in alveolar bone height and width changes between groups. The Wilcoxon signed-rank test was used to assess statistical significance.",
+        "aggregation_unit": "site",
+        "boundary_ambiguity": true,
+        "boundary_note": "The randomization unit is the patient (each patient receives both CFT and OFT at different extraction sites on the same arch), but the outcome is measured and reported at the site level. The Wilcoxon signed-rank test (a paired test) accounts for within-person correlation, confirming the analysis unit is the site with patient as the clustering entity. The reported denominators (n=10 per arm) reflect 10 sites per arm from 10 patients, not 10 patients per arm."
+      },
+      "usage": {
+        "completion_tokens": 676,
+        "prompt_tokens": 2828,
+        "total_tokens": 3504,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 2828,
+      "cl100k_prompt_tokens": 2625,
+      "elapsed_sec": 18.45
+    },
+    "PMID42194693_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:533>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "quadrant",
+        "consort_12a_patient_level_analysis": false,
+        "consort_12a_accounts_for_within_person_correlation": false,
+        "consort_13a_16_denominator_entity": "quadrant",
+        "clustering_entity": "participant",
+        "evidence_quote": "In each participant, three quadrants were used to administer the different LLLT treatment regimens, with the fourth quadrant designated as the placebo.",
+        "aggregation_unit": "quadrant",
+        "boundary_ambiguity": true,
+        "boundary_note": "Randomization unit is the quadrant (split-mouth design), and the reported denominators and SEMs are computed at the quadrant level. However, quadrants are nested within participants, creating a clustering structure. The source does not report whether the statistical analysis (ANOVA/post-hoc) accounted for within-participant correlation, which is a critical methodological concern under CONSORT 12a and Cochrane Handbook Ch. 23. The sample size (number of participants or quadrants) is not explicitly stated in the provided excerpt."
+      },
+      "usage": {
+        "completion_tokens": 644,
+        "prompt_tokens": 3419,
+        "total_tokens": 4063,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3419,
+      "cl100k_prompt_tokens": 3049,
+      "elapsed_sec": 18.08
+    },
+    "PMID41585985_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:484>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "patient",
+        "consort_12a_patient_level_analysis": true,
+        "consort_12a_accounts_for_within_person_correlation": false,
+        "consort_13a_16_denominator_entity": "patients",
+        "clustering_entity": "patient",
+        "evidence_quote": "Healing scores rated excellent in 4 patients in Site I and 3 patients in Site II, whereas healing score rated very good in 26 patients in Site I and 27 patients in Site II at postoperative day 14",
+        "aggregation_unit": "site",
+        "boundary_ambiguity": true,
+        "boundary_note": "The source reports denominators as 'patients' (n=30 per arm) and uses a one-way ANOVA (F-test) rather than a paired test, creating tension between the within-person split-mouth design (randomization unit = patient, paired sites) and the analysis approach that treats sites as independent observations. The unit of analysis is the extraction site (tooth site), but the reported denominator entity is 'patients' and the statistical method does not account for within-person correlation."
+      },
+      "usage": {
+        "completion_tokens": 690,
+        "prompt_tokens": 3301,
+        "total_tokens": 3991,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3301,
+      "cl100k_prompt_tokens": 2923,
+      "elapsed_sec": 19.22
+    },
+    "PMID42591458_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:294>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_split_mouth",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "patient",
+        "consort_12a_patient_level_analysis": true,
+        "consort_12a_accounts_for_within_person_correlation": true,
+        "consort_13a_16_denominator_entity": "patient",
+        "clustering_entity": "patient",
+        "evidence_quote": "The primary endpoint, 12-month marginal bone loss (MBL), was analyzed using a paired t-test at α = 0.05. Linear mixed-effects models were fitted for secondary outcomes, incorporating fixed effects for group, time, and their interaction, with a random intercept for each patient.",
+        "aggregation_unit": "patient",
+        "boundary_ambiguity": false,
+        "boundary_note": "The reported denominators (n=12 per arm) refer to patients, not sites (24 total). The paired t-test and the F(1,11) degrees of freedom confirm the analysis unit is the patient, consistent with the split-mouth design. No tension exists between randomization unit, denominator, and analysis unit."
+      },
+      "usage": {
+        "completion_tokens": 669,
+        "prompt_tokens": 3779,
+        "total_tokens": 4448,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3779,
+      "cl100k_prompt_tokens": 3503,
+      "elapsed_sec": 18.74
+    },
+    "PMID43017259_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:266>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "site",
+        "consort_12a_patient_level_analysis": false,
+        "consort_12a_accounts_for_within_person_correlation": true,
+        "consort_13a_16_denominator_entity": "implants",
+        "clustering_entity": "patient",
+        "evidence_quote": "The model incorporated treatment group (UV photofunctionalization vs. control), time (baseline, three weeks, and four weeks), and the treatment × time interaction as fixed effects, with the individual patient specified as a random effect to adjust for within-patient correlation.",
+        "aggregation_unit": "site",
+        "boundary_ambiguity": false,
+        "boundary_note": "The randomization unit is the implant site, the reported denominator is '10 implants per group', and the analysis unit is the implant site with patient-level clustering accounted for via a random effect in the mixed model. All three are consistent at the site level."
+      },
+      "usage": {
+        "completion_tokens": 648,
+        "prompt_tokens": 3845,
+        "total_tokens": 4493,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3845,
+      "cl100k_prompt_tokens": 3580,
+      "elapsed_sec": 18.47
+    },
+    "PMID42646217_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:459>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_split_mouth",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "patient",
+        "consort_12a_patient_level_analysis": false,
+        "consort_12a_accounts_for_within_person_correlation": true,
+        "consort_13a_16_denominator_entity": "implant",
+        "clustering_entity": "patient",
+        "evidence_quote": "Values are presented as mean ± SD at the implant level (Ozone, n = 53; Control, n = 53).",
+        "aggregation_unit": "site",
+        "boundary_ambiguity": true,
+        "boundary_note": "Randomization unit is the patient (split-mouth side), sample size calculation treats patient as independent unit, but the primary analysis and reported denominators (n=53 per arm) are at the implant level with patient as clustering entity. The source explicitly labels the primary analysis as 'implant-level analysis, n = 106 implants' with a patient random intercept, creating tension between the randomization unit (patient) and the analysis unit (implant)."
+      },
+      "usage": {
+        "completion_tokens": 623,
+        "prompt_tokens": 3494,
+        "total_tokens": 4117,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3494,
+      "cl100k_prompt_tokens": 3192,
+      "elapsed_sec": 17.55
+    },
+    "PMID29390529_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:264>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "site",
+        "consort_12a_patient_level_analysis": false,
+        "consort_12a_accounts_for_within_person_correlation": true,
+        "consort_13a_16_denominator_entity": "site",
+        "clustering_entity": "participant",
+        "evidence_quote": "In a split-mouth design, the 2 half-mouths of each participant were randomly assigned to Er:YAG laser or SRP",
+        "aggregation_unit": "site",
+        "boundary_ambiguity": true,
+        "boundary_note": "Randomization unit is half-mouth (participant level), but the outcome is reported at the site level. The statistical analysis uses paired t-tests at the participant level, creating tension between the site-level denominator and the participant-level analysis unit."
+      },
+      "usage": {
+        "completion_tokens": 575,
+        "prompt_tokens": 3998,
+        "total_tokens": 4573,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3998,
+      "cl100k_prompt_tokens": 3793,
+      "elapsed_sec": 16.72
+    },
+    "PMID36339386_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:384>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_split_mouth",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "site",
+        "consort_12a_patient_level_analysis": false,
+        "consort_12a_accounts_for_within_person_correlation": false,
+        "consort_13a_16_denominator_entity": "patients",
+        "clustering_entity": "patient",
+        "evidence_quote": "A total of 30 sites, two sites in each patient, were randomly divided into two groups. Group A received conventional OFD, and Group B received laser-assisted OFD.",
+        "aggregation_unit": "site",
+        "boundary_ambiguity": true,
+        "boundary_note": "Randomization unit is the site (30 sites, 2 per patient), but the reported denominator (n=15) is labeled 'Total number of patients' and the analysis uses an independent-sample t-test (df=14) that ignores within-person correlation. The true unit of analysis is the site, yet the denominator wording and statistical method both misrepresent it as patient-level independent observations."
+      },
+      "usage": {
+        "completion_tokens": 659,
+        "prompt_tokens": 2661,
+        "total_tokens": 3320,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 2661,
+      "cl100k_prompt_tokens": 2382,
+      "elapsed_sec": 17.94
+    },
+    "PMID27994310_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:473>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "tooth",
+        "consort_12a_patient_level_analysis": false,
+        "consort_12a_accounts_for_within_person_correlation": true,
+        "consort_13a_16_denominator_entity": "restorations",
+        "clustering_entity": "patient",
+        "evidence_quote": "at 12-month time period, 37 restorations were evaluated in each group",
+        "aggregation_unit": "tooth",
+        "boundary_ambiguity": true,
+        "boundary_note": "Randomization unit is the tooth (which tooth receives which liner), the reported denominator is 'restorations' (n=37 per arm at 12 months), and McNemar's test is applied at the paired restoration level. The unit of analysis is the restoration (tooth), not the patient, despite the within-person clustering. The source does not report the specific count of grade A restorations for retention at 12 months in the text; Table 3 (image-only) is the only source of these values."
+      },
+      "usage": {
+        "completion_tokens": 675,
+        "prompt_tokens": 3948,
+        "total_tokens": 4623,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3948,
+      "cl100k_prompt_tokens": 3730,
+      "elapsed_sec": 19.36
+    },
+    "PMID26941513_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:311>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "parallel_patient_level_adjusted",
+        "consort_3a_paired_within_person": false,
+        "consort_8a_randomization_unit": "patient",
+        "consort_12a_patient_level_analysis": true,
+        "consort_12a_accounts_for_within_person_correlation": false,
+        "consort_13a_16_denominator_entity": "patient",
+        "clustering_entity": null,
+        "evidence_quote": "The mean GI scores were 0.45 ± 0.174 for probiotic, 1.03 ± 0.142 for control, and 0.40 ± 0.124 for chlorhexidine as cited in Table 2.",
+        "aggregation_unit": "patient",
+        "boundary_ambiguity": false,
+        "boundary_note": "The gingival index (Loe and Silness) is scored per tooth and averaged to a patient-level composite score. The statistical analysis (independent t-test, ANOVA) operates at the patient level with n=15 per group. No clustering or multi-level modeling is reported. The unit of analysis is unambiguously the patient."
+      },
+      "usage": {
+        "completion_tokens": 669,
+        "prompt_tokens": 4005,
+        "total_tokens": 4674,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 4005,
+      "cl100k_prompt_tokens": 3799,
+      "elapsed_sec": 19.09
+    },
+    "PMID38863249_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:617>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "parallel_patient_level_adjusted",
+        "consort_3a_paired_within_person": false,
+        "consort_8a_randomization_unit": "patient",
+        "consort_12a_patient_level_analysis": true,
+        "consort_12a_accounts_for_within_person_correlation": true,
+        "consort_13a_16_denominator_entity": "index teeth (sites)",
+        "clustering_entity": "tooth",
+        "evidence_quote": "The individual participant was the unit of analysis. The primary outcome parameter was the mean change of GR at the index teeth between the baseline and 36 months.",
+        "aggregation_unit": "patient",
+        "boundary_ambiguity": true,
+        "boundary_note": "The statistical methods section explicitly states 'The individual participant was the unit of analysis,' yet Table 2 reports the primary outcome (mean change of GR at index teeth) with denominators of n=90 (MT) and n=94 (PT), which correspond to the number of index teeth (sites), not the 42/45 participants who completed the study. The Mann-Whitney U test was applied to these site-level values without any stated adjustment for within-person clustering (e.g., GEE, mixed model, or cluster-robust SE), creating tension between the declared unit of analysis (patient) and the reported denominator entity (tooth/site)."
+      },
+      "usage": {
+        "completion_tokens": 714,
+        "prompt_tokens": 3182,
+        "total_tokens": 3896,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3182,
+      "cl100k_prompt_tokens": 2784,
+      "elapsed_sec": 19.97
+    },
+    "PMID42464006_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:250>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "site",
+        "consort_12a_patient_level_analysis": false,
+        "consort_12a_accounts_for_within_person_correlation": true,
+        "consort_13a_16_denominator_entity": "mandibular side",
+        "clustering_entity": "patient",
+        "evidence_quote": "All analyses were performed at the mandibular side level, with each patient contributing paired observations (guided and contralateral non-guided side).",
+        "aggregation_unit": "site",
+        "boundary_ambiguity": false,
+        "boundary_note": "The randomization unit, analysis unit, and reported denominator are all consistently the mandibular side (n=15 per arm). The Wilcoxon signed-rank test confirms paired analysis accounting for within-person correlation. No tension exists between units."
+      },
+      "usage": {
+        "completion_tokens": 584,
+        "prompt_tokens": 3510,
+        "total_tokens": 4094,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3510,
+      "cl100k_prompt_tokens": 3260,
+      "elapsed_sec": 16.78
+    },
+    "PMID32545223_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:465>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_split_mouth",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "quadrant",
+        "consort_12a_patient_level_analysis": false,
+        "consort_12a_accounts_for_within_person_correlation": true,
+        "consort_13a_16_denominator_entity": "site",
+        "clustering_entity": "site nested within tooth nested within jaw nested within subject",
+        "evidence_quote": "A multilevel regression model including nested random effects (sites/teeth/jaws, and subject effects) was used to compare the baseline characteristics.",
+        "aggregation_unit": "site",
+        "boundary_ambiguity": true,
+        "boundary_note": "Randomization unit is quadrant (CONSORT 8a), but the analysis unit for mean PPD is the site (periodontal site), with clustering accounted for via multilevel regression. The reported denominator in Table 2 is site count (nb), not patient count. The mean PPD values (mm ± SD) per arm at 6-months for molar furcations are NOT reported in the provided source; only a mean ratio (MR = 0.993, 95% CI 0.914–1.079, p = 0.871) from multilevel regression is given in Table 4."
+      },
+      "usage": {
+        "completion_tokens": 680,
+        "prompt_tokens": 3423,
+        "total_tokens": 4103,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3423,
+      "cl100k_prompt_tokens": 3081,
+      "elapsed_sec": 18.95
+    },
+    "PMID30692744_Q01": {
+      "ok": true,
+      "transport_ok": true,
+      "transient": false,
+      "error": null,
+      "validation_errors": [],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "site",
+        "consort_12a_patient_level_analysis": false,
+        "consort_12a_accounts_for_within_person_correlation": false,
+        "consort_13a_16_denominator_entity": "site",
+        "clustering_entity": "patient",
+        "evidence_quote": "one half of the surgical site which was assigned to the test group by coin toss",
+        "aggregation_unit": "site",
+        "boundary_ambiguity": true,
+        "boundary_note": "Randomization unit is the side (site) within each patient; the Mann-Whitney U-test was applied without accounting for within-person correlation, creating tension between the paired design and the statistical method used."
+      },
+      "usage": {
+        "completion_tokens": 561,
+        "prompt_tokens": 3984,
+        "total_tokens": 4545,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3984,
+      "cl100k_prompt_tokens": 3777,
+      "elapsed_sec": 16.34
+    },
+    "PMID38812655_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:341>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "tooth",
+        "consort_12a_patient_level_analysis": false,
+        "consort_12a_accounts_for_within_person_correlation": false,
+        "consort_13a_16_denominator_entity": "tooth",
+        "clustering_entity": "patient",
+        "evidence_quote": "patients allowing at least 2 symmetrical same-group teeth (incisor or premolar) in the same mandible for NSPT and NSPT + LBT were selected",
+        "aggregation_unit": "tooth",
+        "boundary_ambiguity": true,
+        "boundary_note": "Split-mouth design randomizes at the tooth level within each patient, but the table reports n=15 (patients) per arm and uses independent Student's t-test for intergroup comparison, ignoring the within-patient correlation between the paired teeth. The denominator entity (n=15) reflects patients, while the true unit of analysis is the tooth."
+      },
+      "usage": {
+        "completion_tokens": 610,
+        "prompt_tokens": 3700,
+        "total_tokens": 4310,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3700,
+      "cl100k_prompt_tokens": 3416,
+      "elapsed_sec": 17.58
+    },
+    "PMID30962853_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:504>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "site",
+        "consort_12a_patient_level_analysis": false,
+        "consort_12a_accounts_for_within_person_correlation": false,
+        "consort_13a_16_denominator_entity": "implant site",
+        "clustering_entity": "patient",
+        "evidence_quote": "A randomised clinical trial with the split-mouth design was conducted on nine patients with bilaterally missing lower posterior tooth. All patients received one dental implant on each side with PRF.",
+        "aggregation_unit": "site",
+        "boundary_ambiguity": true,
+        "boundary_note": "The split-mouth design randomizes at the site level (which side receives laser), but the reported means (67.24 ± 1.79 and 66.9 ± 2.57) are computed across 9 sites per arm without any stated adjustment for within-patient correlation. The denominator entity is the implant site, not the patient, yet the statistical test (Student t-test) treats observations as independent, creating tension between the true unit of analysis (site) and the unit of randomization (site) versus the clustering unit (patient)."
+      },
+      "usage": {
+        "completion_tokens": 656,
+        "prompt_tokens": 3761,
+        "total_tokens": 4417,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3761,
+      "cl100k_prompt_tokens": 3539,
+      "elapsed_sec": 18.67
+    },
+    "PMID25475143_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:342>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "site",
+        "consort_12a_patient_level_analysis": true,
+        "consort_12a_accounts_for_within_person_correlation": true,
+        "consort_13a_16_denominator_entity": "patients",
+        "clustering_entity": "patient",
+        "evidence_quote": "individual site data were grouped and converted as means of each subject, according to the treatment group. Subsequently, means, medians, and standard deviations for the variables CEJ-BC, CEJ-BD, and defect angle were calculated for both groups (ie, EMD and OFD) using patient as the unit of analysis.",
+        "aggregation_unit": "patient",
+        "boundary_ambiguity": true,
+        "boundary_note": "Randomization was at the site level (defect), but analysis was explicitly at the patient level after averaging site data within each subject. The reported denominator is N=10 patients, while 43 defects (18 OFD, 25 EMD) were the raw measurement units. This creates tension between the randomization unit (site) and the analysis unit (patient)."
+      },
+      "usage": {
+        "completion_tokens": 647,
+        "prompt_tokens": 3665,
+        "total_tokens": 4312,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3665,
+      "cl100k_prompt_tokens": 3381,
+      "elapsed_sec": 18.39
+    },
+    "PMID32040462_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:302>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "patient",
+        "consort_12a_patient_level_analysis": false,
+        "consort_12a_accounts_for_within_person_correlation": true,
+        "consort_13a_16_denominator_entity": "extraction site (socket)",
+        "clustering_entity": "patient",
+        "evidence_quote": "This split-mouth study included 30 patients... The sockets treated with HA represented study group. The sockets where HA was not applied served as a control group",
+        "aggregation_unit": "site",
+        "boundary_ambiguity": true,
+        "boundary_note": "Randomization unit is the patient (each patient assigned one site to HA, one to control), but the outcome WCR is measured and reported at the extraction site level. The ANOVA for repeated measures accounts for within-person correlation, confirming site-level analysis with patient as clustering entity."
+      },
+      "usage": {
+        "completion_tokens": 593,
+        "prompt_tokens": 4023,
+        "total_tokens": 4616,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 4023,
+      "cl100k_prompt_tokens": 3749,
+      "elapsed_sec": 17.12
+    },
+    "PMID30131624_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:359>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "site",
+        "consort_12a_patient_level_analysis": false,
+        "consort_12a_accounts_for_within_person_correlation": false,
+        "consort_13a_16_denominator_entity": "sites",
+        "clustering_entity": "patient",
+        "evidence_quote": "A total of 18 patients with 36 sites were treated for the clinically controlled, split-mouth study, of which 3 patients were lost during follow-up. A total of 30 sites were examined from baseline to 3 months and 6 months.",
+        "aggregation_unit": "site",
+        "boundary_ambiguity": true,
+        "boundary_note": "Split-mouth design with site-level randomization and site-level analysis using unpaired t-test between arms, ignoring within-patient correlation (clustering by patient). The reported denominator is 'sites' (n=30 total, ~15 per arm), not patients (n=15). The unpaired t-test in Table 8 treats sites as independent, violating the paired within-person structure."
+      },
+      "usage": {
+        "completion_tokens": 676,
+        "prompt_tokens": 3970,
+        "total_tokens": 4646,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3970,
+      "cl100k_prompt_tokens": 3792,
+      "elapsed_sec": 19.14
+    },
+    "PMID32342053_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:398>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "quadrant",
+        "consort_12a_patient_level_analysis": true,
+        "consort_12a_accounts_for_within_person_correlation": true,
+        "consort_13a_16_denominator_entity": "patient",
+        "clustering_entity": "patient",
+        "evidence_quote": "all 44 brackets were included in statistical analysis. Due to the normal distribution of data, shown by Kolmogorov-Smirnov test (P=0.020), paired t-test was used to analyze the difference in the SBS between the study groups.",
+        "aggregation_unit": "tooth",
+        "boundary_ambiguity": true,
+        "boundary_note": "The table title reports N=22 (patients) while the text states 44 brackets were included in analysis. The paired t-test operates on 22 pairs (patient-level), but the descriptive statistics (mean, SD, range) are computed over 44 individual tooth-level measurements. The unit of analysis for the descriptive statistics is the tooth, while the inferential test uses the patient as the unit of analysis."
+      },
+      "usage": {
+        "completion_tokens": 686,
+        "prompt_tokens": 3773,
+        "total_tokens": 4459,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3773,
+      "cl100k_prompt_tokens": 3588,
+      "elapsed_sec": 19.34
+    },
+    "PMID41555111_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:288>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "site",
+        "consort_12a_patient_level_analysis": false,
+        "consort_12a_accounts_for_within_person_correlation": true,
+        "consort_13a_16_denominator_entity": "site",
+        "clustering_entity": "patient",
+        "evidence_quote": "The PBM group consisted of 37 sites, and the control group included the corresponding 37 contralateral sites.",
+        "aggregation_unit": "site",
+        "boundary_ambiguity": true,
+        "boundary_note": "The source explicitly states '37 sites' as the denominator entity and uses two-way/repeated-measures ANOVA (accounting for within-person correlation), but the abstract reports '37 patients' participated, creating tension between the patient-level framing and the site-level analysis unit."
+      },
+      "usage": {
+        "completion_tokens": 583,
+        "prompt_tokens": 3776,
+        "total_tokens": 4359,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3776,
+      "cl100k_prompt_tokens": 3487,
+      "elapsed_sec": 16.91
+    },
+    "PMID32994868_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:583>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "patient",
+        "consort_12a_patient_level_analysis": true,
+        "consort_12a_accounts_for_within_person_correlation": true,
+        "consort_13a_16_denominator_entity": "extraction (surgical procedure)",
+        "clustering_entity": "patient",
+        "evidence_quote": "The total average time for surgeries was 21.76 (SD±7.68) minutes. Table 1 shows how, in each of the parts the surgery consists of, the time used by Op2 was always slightly longer than by Op1.",
+        "aggregation_unit": "tooth",
+        "boundary_ambiguity": true,
+        "boundary_note": "The randomization unit is the patient (split-mouth), and the statistical test (median test for paired data) is applied at the patient level comparing the two extractions. However, the reported denominators (n=50 per arm) and the phrasing 'total average time for surgeries' with SD±7.68 suggest the summary statistics are computed at the extraction (tooth) level (n=100 total, 50 per operator), not at the patient level. The unit of analysis for the reported mean/SD is therefore the individual extraction (tooth), while the inferential test accounts for pairing at the patient level."
+      },
+      "usage": {
+        "completion_tokens": 734,
+        "prompt_tokens": 4017,
+        "total_tokens": 4751,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 4017,
+      "cl100k_prompt_tokens": 3790,
+      "elapsed_sec": 20.78
+    },
+    "PMID29657529_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:evidence_quote:365>320",
+        "STRING_TOO_LONG:boundary_note:604>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_split_mouth",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "patient",
+        "consort_12a_patient_level_analysis": false,
+        "consort_12a_accounts_for_within_person_correlation": false,
+        "consort_13a_16_denominator_entity": "patients",
+        "clustering_entity": "patient",
+        "evidence_quote": "A randomized, split-mouth, and single-blind study was conducted on 32 patients requiring lower third molars extractions... Every patient underwent surgical removal of both lower third molars. The first extraction included a placebo (electrodes placement with turned-off device) treatment following the surgery, while the second had the ENF used next to the avulsion",
+        "aggregation_unit": "site",
+        "boundary_ambiguity": true,
+        "boundary_note": "The design is split-mouth (each patient receives both ENF and device-off on contralateral sides), making the natural unit of analysis the extraction site (side). However, the statistical analysis used Wilcoxon-Mann-Whitney (a test for independent samples) without accounting for within-person correlation, and the reported denominators reference 'patients' (n=24 after 8 dropouts). This creates tension: the randomization and measurement occur at the site level, but the analysis treats observations as independent at the patient level, violating the unit-of-analysis principle for within-person designs."
+      },
+      "usage": {
+        "completion_tokens": 732,
+        "prompt_tokens": 3947,
+        "total_tokens": 4679,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3947,
+      "cl100k_prompt_tokens": 3726,
+      "elapsed_sec": 20.41
+    },
+    "PMID31849400_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:525>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "quadrant",
+        "consort_12a_patient_level_analysis": true,
+        "consort_12a_accounts_for_within_person_correlation": true,
+        "consort_13a_16_denominator_entity": "patient",
+        "clustering_entity": "patient",
+        "evidence_quote": "Two quadrants were randomly chosen by coin flip: in one of the quadrants, only SRP was conducted (control side), and on the test side, SRP was followed by a single subgingival application of 0.8% HA",
+        "aggregation_unit": "patient",
+        "boundary_ambiguity": true,
+        "boundary_note": "Randomization unit is the quadrant, but the between-arm comparison uses a paired t-test at the patient level. The reported means (4.3 mm, 4.2 mm) are patient-level summaries of quadrant-level measurements, creating tension between the randomization unit (quadrant) and the analysis unit (patient). The sample size n=16 refers to patients, not quadrants (n=32). The intraclass correlation coefficient was calculated, acknowledging the clustering, but the primary inferential test (paired t-test) operates at the patient level."
+      },
+      "usage": {
+        "completion_tokens": 709,
+        "prompt_tokens": 3372,
+        "total_tokens": 4081,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3372,
+      "cl100k_prompt_tokens": 3156,
+      "elapsed_sec": 19.89
+    },
+    "PMID42081476_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:433>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "parallel_patient_level_adjusted",
+        "consort_3a_paired_within_person": false,
+        "consort_8a_randomization_unit": "patient",
+        "consort_12a_patient_level_analysis": true,
+        "consort_12a_accounts_for_within_person_correlation": false,
+        "consort_13a_16_denominator_entity": "patients",
+        "clustering_entity": null,
+        "evidence_quote": "The unit of analysis was the change in total PAR score (T0-T2).",
+        "aggregation_unit": "patient",
+        "boundary_ambiguity": false,
+        "boundary_note": "The source explicitly states 'The unit of analysis was the change in total PAR score (T0-T2)' in the sample size estimation section. PAR is a patient-level composite score (one score per patient), the design is parallel-group with patients randomized to DAOG or COG, and no within-person pairing or sub-unit (tooth/quadrant) analysis is described. No tension exists between randomization unit, denominator wording, and analysis unit."
+      },
+      "usage": {
+        "completion_tokens": 648,
+        "prompt_tokens": 2952,
+        "total_tokens": 3600,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 2952,
+      "cl100k_prompt_tokens": 2612,
+      "elapsed_sec": 18.0
+    },
+    "PMID37605193_Q01": {
+      "ok": true,
+      "transport_ok": true,
+      "transient": false,
+      "error": null,
+      "validation_errors": [],
+      "parsed": {
+        "consort_1a_3a_design": "parallel_patient_level_adjusted",
+        "consort_3a_paired_within_person": false,
+        "consort_8a_randomization_unit": "patient",
+        "consort_12a_patient_level_analysis": true,
+        "consort_12a_accounts_for_within_person_correlation": false,
+        "consort_13a_16_denominator_entity": "patient",
+        "clustering_entity": null,
+        "evidence_quote": "The single patient was set as a test unit.",
+        "aggregation_unit": "patient",
+        "boundary_ambiguity": false,
+        "boundary_note": "No tension: randomization unit, analysis unit, and reported denominators all align at the patient level."
+      },
+      "usage": {
+        "completion_tokens": 530,
+        "prompt_tokens": 3641,
+        "total_tokens": 4171,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3641,
+      "cl100k_prompt_tokens": 3247,
+      "elapsed_sec": 15.41
+    },
+    "PMID28815191_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:439>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "eye",
+        "consort_12a_patient_level_analysis": false,
+        "consort_12a_accounts_for_within_person_correlation": true,
+        "consort_13a_16_denominator_entity": "eye",
+        "clustering_entity": "participant",
+        "evidence_quote": "Data was analysed using paired t-tests of means comparing quantitative outcomes in experimental (rubbed) and control eyes, pre and post rubbing.",
+        "aggregation_unit": "eye",
+        "boundary_ambiguity": false,
+        "boundary_note": "The randomization unit is the eye (one eye per participant randomised to rubbing), the analysis uses paired t-tests at the eye level, and the reported denominator entity is the eye. All three align consistently at the eye level, so no boundary ambiguity exists. However, the actual TFBUT mean and SD values at post-rubbing are not present in the supplied source excerpt; only the difference (1.4 s decrease) is mentioned in the Discussion."
+      },
+      "usage": {
+        "completion_tokens": 619,
+        "prompt_tokens": 3473,
+        "total_tokens": 4092,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3473,
+      "cl100k_prompt_tokens": 3241,
+      "elapsed_sec": 17.38
+    },
+    "PMID26869754_Q01": {
+      "ok": true,
+      "transport_ok": true,
+      "transient": false,
+      "error": null,
+      "validation_errors": [],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "eye",
+        "consort_12a_patient_level_analysis": false,
+        "consort_12a_accounts_for_within_person_correlation": true,
+        "consort_13a_16_denominator_entity": "eyes",
+        "clustering_entity": "patient",
+        "evidence_quote": "A total of 20 eligible patients were randomized to receive 2% hydroxypropylmethylcellulose (HPMC) in one eye and 1% hyaluronic acid in fellow eye.",
+        "aggregation_unit": "eye",
+        "boundary_ambiguity": false,
+        "boundary_note": "Randomization unit is the eye; reported denominators are in eyes (n=20 per group); paired t-test accounts for within-person correlation. All three align at the eye level."
+      },
+      "usage": {
+        "completion_tokens": 580,
+        "prompt_tokens": 3609,
+        "total_tokens": 4189,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3609,
+      "cl100k_prompt_tokens": 3383,
+      "elapsed_sec": 16.48
+    },
+    "PMID42412283_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:335>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "patient",
+        "consort_12a_patient_level_analysis": true,
+        "consort_12a_accounts_for_within_person_correlation": true,
+        "consort_13a_16_denominator_entity": "eye",
+        "clustering_entity": "patient",
+        "evidence_quote": "Paired epithelial thickness measurements (balafilcon A and senofilcon A lenses in fellow eyes of the same patient) were compared for each corneal zone and at each time point",
+        "aggregation_unit": "eye",
+        "boundary_ambiguity": true,
+        "boundary_note": "Randomization unit is the patient (which eye receives which lens is randomized at the patient level), but the reported denominator and the unit of analysis are the eye (60 eyes, 30 per arm). The Wilcoxon signed-rank test accounts for within-person correlation, making the eye the effective unit of analysis for the reported statistics."
+      },
+      "usage": {
+        "completion_tokens": 650,
+        "prompt_tokens": 3349,
+        "total_tokens": 3999,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3349,
+      "cl100k_prompt_tokens": 3039,
+      "elapsed_sec": 18.28
+    },
+    "PMID32764861_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:264>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "eye",
+        "consort_12a_patient_level_analysis": false,
+        "consort_12a_accounts_for_within_person_correlation": true,
+        "consort_13a_16_denominator_entity": "eye",
+        "clustering_entity": "subject",
+        "evidence_quote": "Figure 1 shows the mean change in CMT over time and by group. There was no statistically significant difference in this change by group (p = 0.37), but there was a statistically significant difference with time - the change in CMT was significantly higher at 30 days postoperative (p = 0.048).",
+        "aggregation_unit": "eye",
+        "boundary_ambiguity": false,
+        "boundary_note": "Randomization unit is the eye (contralateral), the reported denominator in Table 2 is 'eyes', and the analysis uses a between-eyes repeated-measures ANOVA accounting for within-subject correlation. All three align at the eye level, so no boundary ambiguity exists."
+      },
+      "usage": {
+        "completion_tokens": 629,
+        "prompt_tokens": 3651,
+        "total_tokens": 4280,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3651,
+      "cl100k_prompt_tokens": 3445,
+      "elapsed_sec": 17.89
+    },
+    "PMID37602610_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:347>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "patient",
+        "consort_12a_patient_level_analysis": false,
+        "consort_12a_accounts_for_within_person_correlation": false,
+        "consort_13a_16_denominator_entity": "eyes",
+        "clustering_entity": "patient",
+        "evidence_quote": "We used the Mann-Whitney test to compare CXL + PRK eyes with PRK eyes and the Wilcoxon test to compare the same patient before and after surgery.",
+        "aggregation_unit": "eye",
+        "boundary_ambiguity": true,
+        "boundary_note": "Randomization unit is the patient (16 patients), but the analysis treats eyes as independent observations (Mann-Whitney between 16 CXL+PRK eyes vs 16 PRK eyes) without accounting for within-person correlation. The reported denominators are in eyes. This constitutes a unit-of-analysis issue per Cochrane Handbook Ch. 23 and Lesaffre et al. (2009)."
+      },
+      "usage": {
+        "completion_tokens": 666,
+        "prompt_tokens": 2969,
+        "total_tokens": 3635,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 2969,
+      "cl100k_prompt_tokens": 2748,
+      "elapsed_sec": 18.39
+    },
+    "PMID27486301_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:317>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "eye",
+        "consort_12a_patient_level_analysis": false,
+        "consort_12a_accounts_for_within_person_correlation": true,
+        "consort_13a_16_denominator_entity": "eye",
+        "clustering_entity": "subject",
+        "evidence_quote": "Randomization of eyes ensured that a near-equal number of eyes receiving an injection (13) and topical drops (12) were the second eye treated.",
+        "aggregation_unit": "eye",
+        "boundary_ambiguity": true,
+        "boundary_note": "Randomization unit is the eye; reported denominators are in eyes (13 vs 12); analysis uses repeated measures ANOVA at the eye level with subject as clustering entity. The abstract references '25 subjects' but the per-arm denominators are eye-level counts, creating tension between subject-level and eye-level framing."
+      },
+      "usage": {
+        "completion_tokens": 641,
+        "prompt_tokens": 3976,
+        "total_tokens": 4617,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3976,
+      "cl100k_prompt_tokens": 3794,
+      "elapsed_sec": 18.34
+    },
+    "PMID40212934_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:398>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "patient",
+        "consort_12a_patient_level_analysis": false,
+        "consort_12a_accounts_for_within_person_correlation": true,
+        "consort_13a_16_denominator_entity": "eye",
+        "clustering_entity": "patient",
+        "evidence_quote": "The mean annualized growth rate was then determined for all eyes in each group (treated vs. sham).",
+        "aggregation_unit": "eye",
+        "boundary_ambiguity": true,
+        "boundary_note": "Randomization unit is the patient (randomized to injection frequency arm), but the analysis unit is the eye (paired t-test comparing treated vs. untreated eyes). The denominator entity in Table 2 is the eye (13 treated eyes, 13 untreated eyes from 13 patients). The paired t-test accounts for within-person correlation, but the reported mean/SD are computed at the eye level, not the patient level."
+      },
+      "usage": {
+        "completion_tokens": 650,
+        "prompt_tokens": 3368,
+        "total_tokens": 4018,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3368,
+      "cl100k_prompt_tokens": 2894,
+      "elapsed_sec": 18.2
+    },
+    "PMID27239584_Q01": {
+      "ok": true,
+      "transport_ok": true,
+      "transient": false,
+      "error": null,
+      "validation_errors": [],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "eye",
+        "consort_12a_patient_level_analysis": false,
+        "consort_12a_accounts_for_within_person_correlation": true,
+        "consort_13a_16_denominator_entity": "eye",
+        "clustering_entity": "patient",
+        "evidence_quote": "In this double-masked contralateral clinical trial, 32 patients (64 eyes) who were candidates for bilateral PRK surgery between January and April 2011 were included.",
+        "aggregation_unit": "eye",
+        "boundary_ambiguity": false,
+        "boundary_note": "The Wilcoxon signed-rank test confirms paired eye-level analysis; the denominator is 64 eyes (32 patients × 2 eyes). No tension between randomization unit, denominator, and analysis unit."
+      },
+      "usage": {
+        "completion_tokens": 584,
+        "prompt_tokens": 3681,
+        "total_tokens": 4265,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3681,
+      "cl100k_prompt_tokens": 3491,
+      "elapsed_sec": 16.83
+    },
+    "PMID24212838_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:531>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "parallel_patient_level_adjusted",
+        "consort_3a_paired_within_person": false,
+        "consort_8a_randomization_unit": "patient",
+        "consort_12a_patient_level_analysis": true,
+        "consort_12a_accounts_for_within_person_correlation": false,
+        "consort_13a_16_denominator_entity": "patients",
+        "clustering_entity": null,
+        "evidence_quote": "A prospective, randomized, single-blind, multicenter, parallel group, interventional study was conducted between March 2009 and September 2010",
+        "aggregation_unit": "patient",
+        "boundary_ambiguity": false,
+        "boundary_note": "The table presents pre-treatment and post-treatment columns within each parallel group, which could superficially resemble a within-person paired design, but the CONSORT 1a/3a description explicitly states 'parallel group' design with patients randomized to one of three drug groups. The pre/post columns represent repeated measures within the same parallel group, not a crossover or split-unit allocation. The statistical analysis used one-way ANOVA (between-group), not a paired test, confirming the analysis unit is the patient."
+      },
+      "usage": {
+        "completion_tokens": 634,
+        "prompt_tokens": 3504,
+        "total_tokens": 4138,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3504,
+      "cl100k_prompt_tokens": 3164,
+      "elapsed_sec": 17.92
+    },
+    "PMID37615697_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:304>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "parallel_patient_level_adjusted",
+        "consort_3a_paired_within_person": false,
+        "consort_8a_randomization_unit": "patient",
+        "consort_12a_patient_level_analysis": true,
+        "consort_12a_accounts_for_within_person_correlation": false,
+        "consort_13a_16_denominator_entity": "patients",
+        "clustering_entity": null,
+        "evidence_quote": "Only the IOP values measured in the study eye were evaluated for efficacy. In each patient, both eyes received the study medication.",
+        "aggregation_unit": "patient",
+        "boundary_ambiguity": true,
+        "boundary_note": "Randomization unit is patient; both eyes receive treatment; efficacy analysis uses only the study eye (one per patient). The reported denominators are in patients (n=160, n=198), and the statistical model is at the patient level. The eye is a sub-unit of the patient, not an independent unit of analysis."
+      },
+      "usage": {
+        "completion_tokens": 595,
+        "prompt_tokens": 3985,
+        "total_tokens": 4580,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3985,
+      "cl100k_prompt_tokens": 3799,
+      "elapsed_sec": 17.12
+    },
+    "PMID27418806_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:286>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "patient",
+        "consort_12a_patient_level_analysis": false,
+        "consort_12a_accounts_for_within_person_correlation": false,
+        "consort_13a_16_denominator_entity": "eyelid",
+        "clustering_entity": "patient",
+        "evidence_quote": "Scar appearance was assessed for each eye separately on a 6-point scale by erythema (0= no erythema, 1= mild erythema, 2= mild-to-moderate erythema, 3= moderate erythema, 4= moderate-to-severe erythema, and 5= severe erythema)",
+        "aggregation_unit": "eye",
+        "boundary_ambiguity": true,
+        "boundary_note": "Randomization unit is the patient (side randomized), but the reported denominator in Table 2 is the eyelid (n=20 per arm at week 14, consistent with 10 patients × 2 eyelids). The analysis compares paired eyelids within patients without explicit adjustment for within-person correlation."
+      },
+      "usage": {
+        "completion_tokens": 640,
+        "prompt_tokens": 3288,
+        "total_tokens": 3928,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3288,
+      "cl100k_prompt_tokens": 3120,
+      "elapsed_sec": 17.86
+    },
+    "PMID35468752_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:279>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "eye",
+        "consort_12a_patient_level_analysis": false,
+        "consort_12a_accounts_for_within_person_correlation": true,
+        "consort_13a_16_denominator_entity": "eye",
+        "clustering_entity": "patient",
+        "evidence_quote": "This prospective, randomized, double-blind, contralateral eye study included 60 eyes of 30 patients with myopia or myopic astigmatism requiring femtosecond LASIK (FemtoLASIK) treatment. For each patient, one eye was randomized to undergo Contoura treatment, and the other underwent Custom-Q abaltion.",
+        "aggregation_unit": "eye",
+        "boundary_ambiguity": false,
+        "boundary_note": "The mixed ANOVA model accounts for within-patient correlation, confirming the eye as the unit of analysis with patient as the clustering entity. No tension between randomization unit (eye), denominator (30 eyes per arm), and analysis unit (eye-level observations in mixed model)."
+      },
+      "usage": {
+        "completion_tokens": 628,
+        "prompt_tokens": 3615,
+        "total_tokens": 4243,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3615,
+      "cl100k_prompt_tokens": 3369,
+      "elapsed_sec": 17.77
+    },
+    "PMID25276652_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:505>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "patient",
+        "consort_12a_patient_level_analysis": false,
+        "consort_12a_accounts_for_within_person_correlation": false,
+        "consort_13a_16_denominator_entity": "eyelid",
+        "clustering_entity": "patient",
+        "evidence_quote": "They were asked whether the eyelids had an outcome they would consider in their own practice as \"good and comparable between right and left sides\"; \"good, but not comparable between right and left side\"; and \"poor on one or on both sides\" and to grade each eyelid separately (Table 2).",
+        "aggregation_unit": "eye",
+        "boundary_ambiguity": true,
+        "boundary_note": "The randomization unit is the patient (side assignment alternated), but the outcome is graded per eyelid and the reported comparison is between eyelids across arms. Table 2 is image-only, so the exact count of eyelids graded aesthetically good per arm and the denominator (n=22 eyelids per arm) cannot be extracted from the provided text. The source states 'No statistical difference in aesthetic outcome was found between eyelids' but does not specify whether within-person correlation was accounted for."
+      },
+      "usage": {
+        "completion_tokens": 671,
+        "prompt_tokens": 3964,
+        "total_tokens": 4635,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3964,
+      "cl100k_prompt_tokens": 3808,
+      "elapsed_sec": 19.02
+    },
+    "PMID16780595_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:546>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "eye",
+        "consort_12a_patient_level_analysis": false,
+        "consort_12a_accounts_for_within_person_correlation": false,
+        "consort_13a_16_denominator_entity": "eye",
+        "clustering_entity": "patient",
+        "evidence_quote": "One eye was randomized for intervention with the 2-mirror gonioscope and the other underwent the 4-mirror after baseline measurements. t-tests were used to examine differences between interventions and between the measurement methods.",
+        "aggregation_unit": "eye",
+        "boundary_ambiguity": true,
+        "boundary_note": "Randomization unit is the eye; reported denominators are eyes (198 eyes of 99 patients); however, the two-sample t-test comparing Goldmann vs Sussman treats eyes as independent, ignoring the within-patient pairing (each patient contributes one eye to each arm). The paired t-test for change from baseline is correctly at the eye level, but the between-arm comparison does not account for the patient-level clustering, creating tension between the true unit of analysis (eye) and the appropriate statistical unit (patient-level paired comparison)."
+      },
+      "usage": {
+        "completion_tokens": 692,
+        "prompt_tokens": 3376,
+        "total_tokens": 4068,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3376,
+      "cl100k_prompt_tokens": 3055,
+      "elapsed_sec": 19.16
+    },
+    "PMID37882099_Q01": {
+      "ok": true,
+      "transport_ok": true,
+      "transient": false,
+      "error": null,
+      "validation_errors": [],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "eye",
+        "consort_12a_patient_level_analysis": false,
+        "consort_12a_accounts_for_within_person_correlation": true,
+        "consort_13a_16_denominator_entity": "eye",
+        "clustering_entity": "patient",
+        "evidence_quote": "One eye was randomly selected to be implanted with the CNA0T0 IOL; the fellow eye received the XY1 IOL.",
+        "aggregation_unit": "eye",
+        "boundary_ambiguity": false,
+        "boundary_note": "Randomization unit (eye), reported denominator (eye), and analysis unit (eye, with paired t-test accounting for within-person correlation) are all consistent at the eye level. No tension between units."
+      },
+      "usage": {
+        "completion_tokens": 567,
+        "prompt_tokens": 3811,
+        "total_tokens": 4378,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3811,
+      "cl100k_prompt_tokens": 3584,
+      "elapsed_sec": 16.28
+    },
+    "PMID41362233_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:552>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "parallel_patient_level_adjusted",
+        "consort_3a_paired_within_person": false,
+        "consort_8a_randomization_unit": "patient",
+        "consort_12a_patient_level_analysis": true,
+        "consort_12a_accounts_for_within_person_correlation": false,
+        "consort_13a_16_denominator_entity": "patients",
+        "clustering_entity": null,
+        "evidence_quote": "Analysis based on full analysis set consisting of all patients to whom study treatment (secukinumab or placebo) had been assigned. Following the intent-to-treat principle, patients were analyzed according to the treatment to which they have been assigned.",
+        "aggregation_unit": "patient",
+        "boundary_ambiguity": false,
+        "boundary_note": "The primary endpoint incorporates eye-level measurements (proptosis in the study eye, fellow-eye condition) and a patient-level composite score (CAS), but the overall response is a single binary outcome per patient. The denominator is explicitly 'patients' and the analysis uses a 2-group chi-square test at the patient level. No within-person correlation adjustment is needed or applied because each patient contributes exactly one binary outcome. The eye-level components are nested within the patient-level composite, not analyzed as separate units."
+      },
+      "usage": {
+        "completion_tokens": 687,
+        "prompt_tokens": 3444,
+        "total_tokens": 4131,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3444,
+      "cl100k_prompt_tokens": 3219,
+      "elapsed_sec": 19.39
+    },
+    "PMID41334295_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:336>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "eye",
+        "consort_12a_patient_level_analysis": false,
+        "consort_12a_accounts_for_within_person_correlation": true,
+        "consort_13a_16_denominator_entity": "premature infants (n=21)",
+        "clustering_entity": "patient (infant)",
+        "evidence_quote": "In 5 (23.8%) premature infants, a reduction of the avascular zone area was observed in eyes treated with fasudil drop compared to the other eye (GEE, P = 0.808).",
+        "aggregation_unit": "eye",
+        "boundary_ambiguity": true,
+        "boundary_note": "Randomization unit is the eye, but the reported denominator counts infants (21), not eyes (42). The GEE analysis accounts for within-subject correlation, confirming the eye as the analytical unit with patient-level clustering. The outcome is binary (reduction present/absent), not a continuous measurement, so no mean or SD is reported."
+      },
+      "usage": {
+        "completion_tokens": 629,
+        "prompt_tokens": 3779,
+        "total_tokens": 4408,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3779,
+      "cl100k_prompt_tokens": 3539,
+      "elapsed_sec": 17.88
+    },
+    "PMID25999691_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:512>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "parallel_patient_level_adjusted",
+        "consort_3a_paired_within_person": false,
+        "consort_8a_randomization_unit": "patient",
+        "consort_12a_patient_level_analysis": false,
+        "consort_12a_accounts_for_within_person_correlation": false,
+        "consort_13a_16_denominator_entity": "eye",
+        "clustering_entity": "patient",
+        "evidence_quote": "Among nonsurgical fellow eyes, the proportion of culture-negative lid margins increased from 10.7% (3/28) at baseline to 53.6% (15/28) with besifloxacin treatment (P<0.001) but decreased from 6.6% (2/30) at baseline to 0% (0/31) with moxifloxacin treatment (P=0.14)",
+        "aggregation_unit": "eye",
+        "boundary_ambiguity": true,
+        "boundary_note": "Randomization is at the patient level (CONSORT 8a), but the reported denominator and analysis unit are eyes (CONSORT 12a/13a). The Pearson chi-square test was applied to eye-level proportions without adjustment for within-patient correlation (two eyes per patient), constituting a unit-of-analysis issue per Cochrane Handbook Ch. 23 and Lesaffre et al. (2009). The denominator entity (eye) differs from the randomization entity (patient), creating tension between the unit of allocation and the unit of analysis."
+      },
+      "usage": {
+        "completion_tokens": 756,
+        "prompt_tokens": 3734,
+        "total_tokens": 4490,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3734,
+      "cl100k_prompt_tokens": 3542,
+      "elapsed_sec": 21.19
+    },
+    "PMID22815640_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:293>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "patient",
+        "consort_12a_patient_level_analysis": false,
+        "consort_12a_accounts_for_within_person_correlation": false,
+        "consort_13a_16_denominator_entity": "eye",
+        "clustering_entity": "patient",
+        "evidence_quote": "Sixty eyes of 30 myopic patients were prospectively recruited to a randomized fellow eye study. Patients underwent conventional alcohol-assisted PRK in one eye (control group) and ASLA-modified transepithelial PRK in the other (30 eyes in each treatment arm).",
+        "aggregation_unit": "eye",
+        "boundary_ambiguity": true,
+        "boundary_note": "Randomization unit is the patient (CONSORT 8a), but the reported denominator and analysis unit are eyes (30 per arm). The source does not state whether the statistical test (P=0.07) accounted for within-person correlation, creating tension between the randomization unit and the analysis unit."
+      },
+      "usage": {
+        "completion_tokens": 663,
+        "prompt_tokens": 3986,
+        "total_tokens": 4649,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3986,
+      "cl100k_prompt_tokens": 3794,
+      "elapsed_sec": 18.81
+    },
+    "PMID28299001_Q01": {
+      "ok": true,
+      "transport_ok": true,
+      "transient": false,
+      "error": null,
+      "validation_errors": [],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "eye",
+        "consort_12a_patient_level_analysis": false,
+        "consort_12a_accounts_for_within_person_correlation": true,
+        "consort_13a_16_denominator_entity": "eyes",
+        "clustering_entity": "patient",
+        "evidence_quote": "Mean UDVA was 0.014 ± 0.031 LogMAR in the fluorometholone group and 0.009 ± 0.022 LogMAR in the loteprednol group 3 months postoperatively.",
+        "aggregation_unit": "eye",
+        "boundary_ambiguity": false,
+        "boundary_note": "The randomization unit, analysis unit, and reported denominator are all consistently at the eye level. The paired t-test accounts for within-person correlation. No tension between units."
+      },
+      "usage": {
+        "completion_tokens": 632,
+        "prompt_tokens": 3994,
+        "total_tokens": 4626,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3994,
+      "cl100k_prompt_tokens": 3798,
+      "elapsed_sec": 18.12
+    },
+    "PMID33262569_Q01": {
+      "ok": true,
+      "transport_ok": true,
+      "transient": false,
+      "error": null,
+      "validation_errors": [],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "eye",
+        "consort_12a_patient_level_analysis": false,
+        "consort_12a_accounts_for_within_person_correlation": true,
+        "consort_13a_16_denominator_entity": "eye",
+        "clustering_entity": "subject",
+        "evidence_quote": "Overall, 42 eyes of 21 subjects were included in this analysis. Each subject underwent KDB-phaco in one eye and iStent-phaco in the fellow eye determined by randomization of the procedure in the first eye and the alternate procedure in the fellow eye.",
+        "aggregation_unit": "eye",
+        "boundary_ambiguity": false,
+        "boundary_note": "Randomization unit (eye), reported denominator (eye), and analysis unit (eye with paired t-tests accounting for within-subject correlation) are all consistent at the eye level. No tension between units."
+      },
+      "usage": {
+        "completion_tokens": 637,
+        "prompt_tokens": 3566,
+        "total_tokens": 4203,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3566,
+      "cl100k_prompt_tokens": 3302,
+      "elapsed_sec": 17.98
+    },
+    "PMID42718940_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:342>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "parallel_patient_level_adjusted",
+        "consort_3a_paired_within_person": false,
+        "consort_8a_randomization_unit": "patient",
+        "consort_12a_patient_level_analysis": true,
+        "consort_12a_accounts_for_within_person_correlation": false,
+        "consort_13a_16_denominator_entity": "patient",
+        "clustering_entity": "none",
+        "evidence_quote": "Only 1 eye per patient was selected as the study eye.",
+        "aggregation_unit": "patient",
+        "boundary_ambiguity": false,
+        "boundary_note": "The outcome is measured in the 'study eye' but only one eye per patient is selected, creating a 1:1 correspondence between patient and eye. The denominators (N=106, N=104, N=105) are patient counts. No within-person correlation adjustment is needed or reported because there is no clustering of multiple eyes within a patient in the analysis."
+      },
+      "usage": {
+        "completion_tokens": 634,
+        "prompt_tokens": 3841,
+        "total_tokens": 4475,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3841,
+      "cl100k_prompt_tokens": 3565,
+      "elapsed_sec": 18.2
+    },
+    "PMID27239583_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:311>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "eye",
+        "consort_12a_patient_level_analysis": false,
+        "consort_12a_accounts_for_within_person_correlation": false,
+        "consort_13a_16_denominator_entity": "eye",
+        "clustering_entity": "patient",
+        "evidence_quote": "Sixth-month post-operative BCVA was 0.002 ± 0.005 LogMAR in the study group and 0.008 ± 0.003 in the control group (P = 0.176, independent samples T-test).",
+        "aggregation_unit": "eye",
+        "boundary_ambiguity": true,
+        "boundary_note": "Randomization unit is the eye; reported denominator is 50 eyes (25 patients); between-group analysis used an independent samples T-test treating eyes as independent, ignoring within-patient clustering. The unit of analysis is the eye, but the analysis is statistically invalid for a paired within-person design."
+      },
+      "usage": {
+        "completion_tokens": 620,
+        "prompt_tokens": 3516,
+        "total_tokens": 4136,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3516,
+      "cl100k_prompt_tokens": 3214,
+      "elapsed_sec": 17.53
+    },
+    "PMID25135812_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:458>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "eye",
+        "consort_12a_patient_level_analysis": false,
+        "consort_12a_accounts_for_within_person_correlation": false,
+        "consort_13a_16_denominator_entity": "eyes",
+        "clustering_entity": "patient",
+        "evidence_quote": "at 6 months after injection the mean values were 19 ± 6.2 and 20 ± 5.2 mmHg in groups A and B, respectively",
+        "aggregation_unit": "eye",
+        "boundary_ambiguity": true,
+        "boundary_note": "Randomization unit is the eye (which eye receives which dose), reported denominators are in eyes (13 eyes in group A, 14 eyes in group B for IOP rise), and analysis is at the eye level. However, the Wilcoxon rank-sum test was used for between-group comparison without accounting for within-patient correlation (each patient contributes one eye to each group), creating a unit-of-analysis tension between the paired design and the statistical method employed."
+      },
+      "usage": {
+        "completion_tokens": 631,
+        "prompt_tokens": 4022,
+        "total_tokens": 4653,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 4022,
+      "cl100k_prompt_tokens": 3770,
+      "elapsed_sec": 17.98
+    },
+    "PMID25630007_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:255>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "within_person_paired_eye",
+        "consort_3a_paired_within_person": true,
+        "consort_8a_randomization_unit": "eye",
+        "consort_12a_patient_level_analysis": false,
+        "consort_12a_accounts_for_within_person_correlation": false,
+        "consort_13a_16_denominator_entity": "eyes",
+        "clustering_entity": "patient",
+        "evidence_quote": "Contralateral eyes in each patient were subject to random allocation through which, PRK surgery was carried out on one eye, and LASEK was carried out for the other eye of same patient",
+        "aggregation_unit": "eye",
+        "boundary_ambiguity": true,
+        "boundary_note": "Within-person paired design (28 patients, 56 eyes) with eye-level randomization and eye-level denominator, but chi-squared test used without accounting for within-patient correlation — a unit-of-analysis error per Cochrane Handbook Ch. 23 and CONSORT 12a."
+      },
+      "usage": {
+        "completion_tokens": 643,
+        "prompt_tokens": 4042,
+        "total_tokens": 4685,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 4042,
+      "cl100k_prompt_tokens": 3835,
+      "elapsed_sec": 18.34
+    },
+    "PMID41462965_Q01": {
+      "ok": false,
+      "transport_ok": true,
+      "transient": false,
+      "error": "schema_validation_failed",
+      "validation_errors": [
+        "STRING_TOO_LONG:boundary_note:578>240"
+      ],
+      "parsed": {
+        "consort_1a_3a_design": "parallel_patient_level_adjusted",
+        "consort_3a_paired_within_person": false,
+        "consort_8a_randomization_unit": "patient",
+        "consort_12a_patient_level_analysis": true,
+        "consort_12a_accounts_for_within_person_correlation": true,
+        "consort_13a_16_denominator_entity": "participant",
+        "clustering_entity": "eye",
+        "evidence_quote": "Linear mixed model analysis was conducted to compare the two groups and changes over time.",
+        "aggregation_unit": "patient",
+        "boundary_ambiguity": true,
+        "boundary_note": "The MGS score is a sum across 15 glands of the lower lid (range 0-45), and inclusion criteria reference 'both eyes', suggesting bilateral measurement. However, the reported denominators (n=10 per arm) and the use of linear mixed models (which can accommodate within-person correlation from bilateral data) indicate the analysis unit is the participant. The source does not explicitly state whether the reported MGS score is per-eye, averaged across both eyes, or from a single eye, creating ambiguity between the measurement unit (eye/gland) and the analysis unit (participant)."
+      },
+      "usage": {
+        "completion_tokens": 677,
+        "prompt_tokens": 3708,
+        "total_tokens": 4385,
+        "prompt_tokens_details": {
+          "cached_tokens": 536
+        }
+      },
+      "real_prompt_tokens": 3708,
+      "cl100k_prompt_tokens": 3437,
+      "elapsed_sec": 19.05
+    }
+  }
+}

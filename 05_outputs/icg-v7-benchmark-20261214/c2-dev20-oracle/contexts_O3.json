@@ -1,0 +1,851 @@
+{
+  "cohort": "c2_dev_54_20",
+  "oracle_condition": "O3",
+  "mode": "coord_row",
+  "tokenizer_backend": "tiktoken:cl100k_base",
+  "contexts": {
+    "PMID24212838_Q01": {
+      "mode": "coord_row",
+      "oracle_condition": "O3",
+      "comparison_scope": "c2_oracle_O3",
+      "tokenizer_backend": "tiktoken:cl100k_base",
+      "pmid": "24212838",
+      "pmcid": "PMC3798551",
+      "total_budget": 4096,
+      "actual_context_tokens": 441,
+      "actual_combined_prompt_tokens": 1244,
+      "chunks_selected": 4,
+      "delivered_blocks": [
+        {
+          "block_id": "title",
+          "modality": "text",
+          "short_ids": [],
+          "text": "[Title | PMIDPMC3798551] PMCPMC3798551 (Abstract + Results)"
+        },
+        {
+          "block_id": "c_33",
+          "modality": "table",
+          "short_ids": [
+            "t2"
+          ],
+          "text": "[t2] Table 2: Clinical data prior to and three months after treatment with a fixed combination of travoprost 0.004%/timolol 0.5%, bimatoprost 0.03%/timolol 0.5% or latanoprost 0.005%/timolol 0.5% in naïve patients; n = 33. r0: [0,0](th) | [0,1](th cs=3) Travatan/Timolol | [0,4](th cs=3) Bimatoprost/Timolol | [0,7](th cs=3) Latanoprost/Timolol r2: [2,0] Schirmer | [2,1] 8.95±0.21 | [2,2] 7.18±0.73 | [2,3] 0.00 | [2,4] 12.45±3.85 | [2,5]"
+        },
+        {
+          "block_id": "c_10",
+          "modality": "text",
+          "short_ids": [
+            "p13",
+            "p14",
+            "p15"
+          ],
+          "text": "[p15] The participants were allocated to each treatment group following the sequence of a randomization table. The randomization table was generated using software (Stata, version 11, College Station, Texas, USA) and a block size of three."
+        },
+        {
+          "block_id": "c_3",
+          "modality": "text",
+          "short_ids": [
+            "p3"
+          ],
+          "text": "[Body > Abstract > METHODS: | p3]\n[p3] A prospective, multicenter, randomized, parallel group, single-blind clinical trial was performed in 33 patients with ocular hypertension or open angle glaucoma who had not been previously treated. The ocular surface was evaluated prior to and three months after treatment, with a daily drop instillation of one of the three medications. The main outcome measurements included the tear film break-up time, Schirmer's test, Lissamine green staining, the Ocular Surface Disease Index questionnaire, impression cytology using HE and PAS and immunocytochemistry for interleukin-6 and HLA-DR. Ensaiosclinicos.gov.br: UTN - U1111-1129-2872"
+        }
+      ],
+      "context_text": "[Title | PMIDPMC3798551] PMCPMC3798551 (Abstract + Results)\n\n[t2] Table 2: Clinical data prior to and three months after treatment with a fixed combination of travoprost 0.004%/timolol 0.5%, bimatoprost 0.03%/timolol 0.5% or latanoprost 0.005%/timolol 0.5% in naïve patients; n = 33. r0: [0,0](th) | [0,1](th cs=3) Travatan/Timolol | [0,4](th cs=3) Bimatoprost/Timolol | [0,7](th cs=3) Latanoprost/Timolol r2: [2,0] Schirmer | [2,1] 8.95±0.21 | [2,2] 7.18±0.73 | [2,3] 0.00 | [2,4] 12.45±3.85 | [2,5]\n\n[p15] The participants were allocated to each treatment group following the sequence of a randomization table. The randomization table was generated using software (Stata, version 11, College Station, Texas, USA) and a block size of three.\n\n[Body > Abstract > METHODS: | p3]\n[p3] A prospective, multicenter, randomized, parallel group, single-blind clinical trial was performed in 33 patients with ocular hypertension or open angle glaucoma who had not been previously treated. The ocular surface was evaluated prior to and three months after treatment, with a daily drop instillation of one of the three medications. The main outcome measurements included the tear film break-up time, Schirmer's test, Lissamine green staining, the Ocular Surface Disease Index questionnaire, impression cytology using HE and PAS and immunocytochemistry for interleukin-6 and HLA-DR. Ensaiosclinicos.gov.br: UTN - U1111-1129-2872",
+      "context_sha256": "20c565e694c09e3e48db2a61e9891ebc174565326b6dd58c160b34dd8fb07b2d"
+    },
+    "PMID25276652_Q01": {
+      "mode": "coord_row",
+      "oracle_condition": "O3",
+      "comparison_scope": "c2_oracle_O3",
+      "tokenizer_backend": "tiktoken:cl100k_base",
+      "pmid": "25276652",
+      "pmcid": "PMC4179364",
+      "total_budget": 4096,
+      "actual_context_tokens": 317,
+      "actual_combined_prompt_tokens": 1119,
+      "chunks_selected": 4,
+      "delivered_blocks": [
+        {
+          "block_id": "title",
+          "modality": "text",
+          "short_ids": [],
+          "text": "[Title | PMIDPMC4179364] PMCPMC4179364 (Abstract + Results)"
+        },
+        {
+          "block_id": "c_19",
+          "modality": "text",
+          "short_ids": [
+            "p21"
+          ],
+          "text": "However, in the remaining 20 (91%) patients, photographs taken at six months after surgery were available. The panelists found fellow eyelids to be comparable in 18 of 22 cases (82%) and rated the results as \"good and comparable\"."
+        },
+        {
+          "block_id": "c_18",
+          "modality": "text",
+          "short_ids": [
+            "p20"
+          ],
+          "text": "[p20] Anonymous questionnaires were completed by 20 (91%) patients. Of these 20 patients, 19 respondents were female and one was a male. The records, however, indicate that these patients were satisfied with the outcome and presented no abnormal findings and no symptoms at three months after surgery. Of the 19 female respondents, 15 women (79%) expressed satisfaction from the procedures and found both sides comparable."
+        },
+        {
+          "block_id": "c_2",
+          "modality": "text",
+          "short_ids": [
+            "p2"
+          ],
+          "text": "[Body > Abstract > Methods | p2]\n[p2] A randomized, prospective, single-blinded study was designed using the fellow eye as an internal control. 22 patients undergoing upper blepharoplasty procedure requiring greater than 5 mm of skin resection and with no history of ophthalmologic disease, dry eye, or previous eyelid surgery were selected. Upper blepharoplasty was performed with skin-only removal on one side, and combined skin-muscle removal on the other side. Patients were evaluated until six months after surgery except for two patients who were lost to follow-up after three months. Sluggish eyelid closure, lagophthalmos, dry eye and aesthetic result were outcome measures scored by patient survey, the operating surgeon, and a blinded expert panel."
+        }
+      ],
+      "context_text": "[Title | PMIDPMC4179364] PMCPMC4179364 (Abstract + Results)\n\nHowever, in the remaining 20 (91%) patients, photographs taken at six months after surgery were available. The panelists found fellow eyelids to be comparable in 18 of 22 cases (82%) and rated the results as \"good and comparable\".\n\n[p20] Anonymous questionnaires were completed by 20 (91%) patients. Of these 20 patients, 19 respondents were female and one was a male. The records, however, indicate that these patients were satisfied with the outcome and presented no abnormal findings and no symptoms at three months after surgery. Of the 19 female respondents, 15 women (79%) expressed satisfaction from the procedures and found both sides comparable.\n\n[Body > Abstract > Methods | p2]\n[p2] A randomized, prospective, single-blinded study was designed using the fellow eye as an internal control. 22 patients undergoing upper blepharoplasty procedure requiring greater than 5 mm of skin resection and with no history of ophthalmologic disease, dry eye, or previous eyelid surgery were selected. Upper blepharoplasty was performed with skin-only removal on one side, and combined skin-muscle removal on the other side. Patients were evaluated until six months after surgery except for two patients who were lost to follow-up after three months. Sluggish eyelid closure, lagophthalmos, dry eye and aesthetic result were outcome measures scored by patient survey, the operating surgeon, and a blinded expert panel.",
+      "context_sha256": "b4e19eda75bccb39ac57e22ba52c9a6b88de6e60e86756499c4d0bbc6b62c884"
+    },
+    "PMID25630007_Q01": {
+      "mode": "coord_row",
+      "oracle_condition": "O3",
+      "comparison_scope": "c2_oracle_O3",
+      "tokenizer_backend": "tiktoken:cl100k_base",
+      "pmid": "25630007",
+      "pmcid": "PMC4362180",
+      "total_budget": 4096,
+      "actual_context_tokens": 329,
+      "actual_combined_prompt_tokens": 1135,
+      "chunks_selected": 3,
+      "delivered_blocks": [
+        {
+          "block_id": "title",
+          "modality": "text",
+          "short_ids": [],
+          "text": "[Title | PMIDPMC4362180] PMCPMC4362180 (Abstract + Results)"
+        },
+        {
+          "block_id": "c_2",
+          "modality": "text",
+          "short_ids": [
+            "p2"
+          ],
+          "text": "[Body > Abstract > Methods: | p2]\n[p2] This prospective interventional case series study comprised 56 eyes of 28 patients that underwent laser refractive surgery in the Department of Ophthalmology, Medipol University Medical Faculty, Istanbul, Turkey, between March 2014 and May 2014. Each patient was randomized to have one eye operated on with PRK, and the other with LASEK. Patients were examined daily for 5 days, and epithelial healing time was assessed by using AS-OCT without removing therapeutic contact lens (TCL). Average discomfort scores were calculated from ratings obtained from questions regarding pain, photophobia, and lacrimation according to a scale of 0 (none) to 5."
+        },
+        {
+          "block_id": "c_7",
+          "modality": "text",
+          "short_ids": [
+            "p6"
+          ],
+          "text": "[Body > Methods | p6] [p6] This was a prospective, randomized, single-center study. All surgeries were performed by one surgeon. Approval from the Institutional Review Board of Medipol University was obtained for the study. Twenty-eight patients (56 eyes) participated in this study conducted at Medipol University of Medicine Eye Clinic, Istanbul, Turkey between March 2014 and May 2014. Patients were included if they were at least 18 years old, and had spherical equivalent manifest refraction between -1.00 and -5.00 diopters (D), and astigmatism less than -2.00 D, stable refraction at least 12 months before surgery, and a minimum follow-up of 3 months. No one had signs of"
+        }
+      ],
+      "context_text": "[Title | PMIDPMC4362180] PMCPMC4362180 (Abstract + Results)\n\n[Body > Abstract > Methods: | p2]\n[p2] This prospective interventional case series study comprised 56 eyes of 28 patients that underwent laser refractive surgery in the Department of Ophthalmology, Medipol University Medical Faculty, Istanbul, Turkey, between March 2014 and May 2014. Each patient was randomized to have one eye operated on with PRK, and the other with LASEK. Patients were examined daily for 5 days, and epithelial healing time was assessed by using AS-OCT without removing therapeutic contact lens (TCL). Average discomfort scores were calculated from ratings obtained from questions regarding pain, photophobia, and lacrimation according to a scale of 0 (none) to 5.\n\n[Body > Methods | p6] [p6] This was a prospective, randomized, single-center study. All surgeries were performed by one surgeon. Approval from the Institutional Review Board of Medipol University was obtained for the study. Twenty-eight patients (56 eyes) participated in this study conducted at Medipol University of Medicine Eye Clinic, Istanbul, Turkey between March 2014 and May 2014. Patients were included if they were at least 18 years old, and had spherical equivalent manifest refraction between -1.00 and -5.00 diopters (D), and astigmatism less than -2.00 D, stable refraction at least 12 months before surgery, and a minimum follow-up of 3 months. No one had signs of",
+      "context_sha256": "2455e1edf93ca261f7a3cf49c2702b1a99e04d1e1ae5400130485d4c0df84da3"
+    },
+    "PMID26903314_Q01": {
+      "mode": "coord_row",
+      "oracle_condition": "O3",
+      "comparison_scope": "c2_oracle_O3",
+      "tokenizer_backend": "tiktoken:cl100k_base",
+      "pmid": "26903314",
+      "pmcid": "PMC4763235",
+      "total_budget": 4096,
+      "actual_context_tokens": 353,
+      "actual_combined_prompt_tokens": 1165,
+      "chunks_selected": 3,
+      "delivered_blocks": [
+        {
+          "block_id": "title",
+          "modality": "text",
+          "short_ids": [],
+          "text": "[Title | PMIDPMC4763235] PMCPMC4763235 (Abstract + Results)"
+        },
+        {
+          "block_id": "c_36",
+          "modality": "table",
+          "short_ids": [
+            "t2"
+          ],
+          "text": "[t2] Table 2: Percentage kill within plaque biofilms deposited on acrylic disks in vivo.\n  r0: [0,0](th cs=2) Parameter | [0,2](th) Control side* (n = 32 subjects) | [0,3](th) Experimental side* (n = 3 subjects) | [0,4](th) P value^† | [0,5](th) 95% CI^‡ for difference of means\n  r1: [1,0](cs=2) Biovolume | [1,2] 3.74 ± 2.11 | [1,3] 33.94 ± 23.88 | [1,4] ≤0.001 | [1,5] 21.74-38.68"
+        },
+        {
+          "block_id": "c_35",
+          "modality": "table",
+          "short_ids": [
+            "t1"
+          ],
+          "text": "[t1] Table 1: Percentage kill within the biovolume of in vivo plaque biofilms deposited on acrylic disks from enrolled human subjects. grid: 33x5 col 0 rows(1-32) <- [0,0] col 1 rows(1-32) <- [0,1] col 2 rows(1-32) <- [0,2] col 3 rows(1-32) <- [0,3] col 4 rows(1-32) <- [0,4] row_hdr default: rows(1-32) cols(1-4) <- [r,0] r0: [0,0](th) Assigned subject number | [0,1](th) Disk allocation of control disk^† |"
+        }
+      ],
+      "context_text": "[Title | PMIDPMC4763235] PMCPMC4763235 (Abstract + Results)\n\n[t2] Table 2: Percentage kill within plaque biofilms deposited on acrylic disks in vivo.\n  r0: [0,0](th cs=2) Parameter | [0,2](th) Control side* (n = 32 subjects) | [0,3](th) Experimental side* (n = 3 subjects) | [0,4](th) P value^† | [0,5](th) 95% CI^‡ for difference of means\n  r1: [1,0](cs=2) Biovolume | [1,2] 3.74 ± 2.11 | [1,3] 33.94 ± 23.88 | [1,4] ≤0.001 | [1,5] 21.74-38.68\n\n[t1] Table 1: Percentage kill within the biovolume of in vivo plaque biofilms deposited on acrylic disks from enrolled human subjects. grid: 33x5 col 0 rows(1-32) <- [0,0] col 1 rows(1-32) <- [0,1] col 2 rows(1-32) <- [0,2] col 3 rows(1-32) <- [0,3] col 4 rows(1-32) <- [0,4] row_hdr default: rows(1-32) cols(1-4) <- [r,0] r0: [0,0](th) Assigned subject number | [0,1](th) Disk allocation of control disk^† |",
+      "context_sha256": "be349455c6b788bbe521b9e134bedf91a971eb295a4936cfbc815c87453e7b32"
+    },
+    "PMID26941513_Q01": {
+      "mode": "coord_row",
+      "oracle_condition": "O3",
+      "comparison_scope": "c2_oracle_O3",
+      "tokenizer_backend": "tiktoken:cl100k_base",
+      "pmid": "26941513",
+      "pmcid": "PMC4753707",
+      "total_budget": 4096,
+      "actual_context_tokens": 471,
+      "actual_combined_prompt_tokens": 1272,
+      "chunks_selected": 4,
+      "delivered_blocks": [
+        {
+          "block_id": "title",
+          "modality": "text",
+          "short_ids": [],
+          "text": "[Title | PMIDPMC4753707] PMCPMC4753707 (Abstract + Results)"
+        },
+        {
+          "block_id": "c_10",
+          "modality": "text",
+          "short_ids": [
+            "p20"
+          ],
+          "text": "The differences in the increment of the mean PI scores before and after rinse for probiotic and control were significant, whereas that between probiotic and chlorhexidine were statistically insignificant. The mean GI scores were 0.45 ± 0.174 for probiotic, 1.03 ± 0.142 for control, and 0.40 ± 0.124 for chlorhexidine as cited in Table 2."
+        },
+        {
+          "block_id": "c_2",
+          "modality": "text",
+          "short_ids": [
+            "p2"
+          ],
+          "text": "[Body > Abstract > Materials and Methods: | p2]\n[p2] A randomized parallel group study was designed for a period of 4 weeks on 45 systemically healthy subjects between 20 and 30 years having chronic gingivitis. The study population was divided into three groups. Group A - 15 subjects were advised experimental (probiotic) mouthwash. Group B - 15 subjects were advised positive control (chlorhexidine) mouthwash and Group C - 15 subjects into a negative control group (normal saline). Oral prophylaxis was done for all groups at baseline. After the proper oral hygiene instructions, all the three groups were instructed to rinse their mouth with 10 ml of their respective mouthrinse, undiluted for 1 min twice daily, 30 min after brushing. Clinical parameters such as plaque index (PI), gingival index (GI), and oral hygiene index simplified (OHI-S) were assessed at baseline, 2 weeks and 4 weeks, respectively."
+        },
+        {
+          "block_id": "c_7",
+          "modality": "text",
+          "short_ids": [
+            "p13",
+            "p14",
+            "p15"
+          ],
+          "text": "[Body > MATERIALS AND METHODS > Study design and clinical measurements | p13,p14,p15] [p13] A randomized, parallel group clinical study was conducted on 45 systemically healthy patients reporting to the outpatient Department of Periodontics and Oral Implantology, at the New Horizon Dental College and Research Institute, Sakri, Bilaspur (Chhattisgarh) with chronic gingivitis. [p14] The clinical parameters were recorded in a case history proforma. The subjects were assessed for plaque and gingival inflammation by recording the plaque index (PI) (Loe and Silness 1964), gingival index (GI) (Loe and Silness), and oral hygiene index-simplified (OHI-S) (Green and Vermillion) by"
+        }
+      ],
+      "context_text": "[Title | PMIDPMC4753707] PMCPMC4753707 (Abstract + Results)\n\nThe differences in the increment of the mean PI scores before and after rinse for probiotic and control were significant, whereas that between probiotic and chlorhexidine were statistically insignificant. The mean GI scores were 0.45 ± 0.174 for probiotic, 1.03 ± 0.142 for control, and 0.40 ± 0.124 for chlorhexidine as cited in Table 2.\n\n[Body > Abstract > Materials and Methods: | p2]\n[p2] A randomized parallel group study was designed for a period of 4 weeks on 45 systemically healthy subjects between 20 and 30 years having chronic gingivitis. The study population was divided into three groups. Group A - 15 subjects were advised experimental (probiotic) mouthwash. Group B - 15 subjects were advised positive control (chlorhexidine) mouthwash and Group C - 15 subjects into a negative control group (normal saline). Oral prophylaxis was done for all groups at baseline. After the proper oral hygiene instructions, all the three groups were instructed to rinse their mouth with 10 ml of their respective mouthrinse, undiluted for 1 min twice daily, 30 min after brushing. Clinical parameters such as plaque index (PI), gingival index (GI), and oral hygiene index simplified (OHI-S) were assessed at baseline, 2 weeks and 4 weeks, respectively.\n\n[Body > MATERIALS AND METHODS > Study design and clinical measurements | p13,p14,p15] [p13] A randomized, parallel group clinical study was conducted on 45 systemically healthy patients reporting to the outpatient Department of Periodontics and Oral Implantology, at the New Horizon Dental College and Research Institute, Sakri, Bilaspur (Chhattisgarh) with chronic gingivitis. [p14] The clinical parameters were recorded in a case history proforma. The subjects were assessed for plaque and gingival inflammation by recording the plaque index (PI) (Loe and Silness 1964), gingival index (GI) (Loe and Silness), and oral hygiene index-simplified (OHI-S) (Green and Vermillion) by",
+      "context_sha256": "cddce099a07c5cef45cf51c5d8c6df642187ecbfd3cd8a1e044b62a4a62648c7"
+    },
+    "PMID28815191_Q01": {
+      "mode": "coord_row",
+      "oracle_condition": "O3",
+      "comparison_scope": "c2_oracle_O3",
+      "tokenizer_backend": "tiktoken:cl100k_base",
+      "pmid": "28815191",
+      "pmcid": "PMC5554973",
+      "total_budget": 4096,
+      "actual_context_tokens": 520,
+      "actual_combined_prompt_tokens": 1318,
+      "chunks_selected": 4,
+      "delivered_blocks": [
+        {
+          "block_id": "title",
+          "modality": "text",
+          "short_ids": [],
+          "text": "[Title | PMIDPMC5554973] PMCPMC5554973 (Abstract + Results)"
+        },
+        {
+          "block_id": "c_16",
+          "modality": "table",
+          "short_ids": [
+            "t1"
+          ],
+          "text": "[t1] Table 1: Parameters pre vs. post rubbing in case and control eyes r0: [0,0](th rs=2 cs=2) | [0,2](th cs=2) Cases | [0,4](th) p-value* | [0,5](th cs=2) Controls | [0,7](th) p-value* r14: [14,0](cs=2) TBUT (sec) (Mean ± SD) | [14,2] 5.31 ± 2.58 (2.00; 10.00) | [14,3] 3.92 ± 2.32 (1.00; 10.00) | [14,4] <0.001 | [14,5] 5.31 ± 2.66 (2.00; 10.00) | [14,6] 4.86 ± 2.49 (1.00; 10.00) | [14,7]"
+        },
+        {
+          "block_id": "c_14",
+          "modality": "text",
+          "short_ids": [
+            "p18"
+          ],
+          "text": "[Body > Results | p18]\n[p18] The study involved 98 eyes (49 patients). The mean age was 43.3 ± 12.3 years. There were 47 Caucasians, 1 Asian and 1 Afro-Caribbean. There were 27 (55%) female and 22 (45%) males. No one was excluded. No immediate complication or unintended effects were observed in any eye during the study. No patients were referred to acute ophthalmology services due to the discovery of any new pathology (e.g., forme-fruste keratoconus, etc.)."
+        },
+        {
+          "block_id": "c_7",
+          "modality": "text",
+          "short_ids": [
+            "p7",
+            "p8"
+          ],
+          "text": "[Body > Background | p7,p8] [p7] Several biochemical and biomechanical processes link eye rubbing to structural corneal changes and ectatic corneal disorders like keratoconus, keratoglobus and pellucid marginal degeneration, [1, 2] especially in patients suffering from dry eyes or atopy [3-5]. Eye rubbing has been reported to alter the surface regularity prior to topography and this was thought to be due to changes in tear film and/or corneal remodelling [6]. However, the detailed impact of eye rubbing on the anterior segment of a healthy eye is uncertain. Understanding how the healthy eye’s anterior segment property changes following eye rubbing may provide some insight into the understanding the impact of eye rubbing on abnormal"
+        }
+      ],
+      "context_text": "[Title | PMIDPMC5554973] PMCPMC5554973 (Abstract + Results)\n\n[t1] Table 1: Parameters pre vs. post rubbing in case and control eyes r0: [0,0](th rs=2 cs=2) | [0,2](th cs=2) Cases | [0,4](th) p-value* | [0,5](th cs=2) Controls | [0,7](th) p-value* r14: [14,0](cs=2) TBUT (sec) (Mean ± SD) | [14,2] 5.31 ± 2.58 (2.00; 10.00) | [14,3] 3.92 ± 2.32 (1.00; 10.00) | [14,4] <0.001 | [14,5] 5.31 ± 2.66 (2.00; 10.00) | [14,6] 4.86 ± 2.49 (1.00; 10.00) | [14,7]\n\n[Body > Results | p18]\n[p18] The study involved 98 eyes (49 patients). The mean age was 43.3 ± 12.3 years. There were 47 Caucasians, 1 Asian and 1 Afro-Caribbean. There were 27 (55%) female and 22 (45%) males. No one was excluded. No immediate complication or unintended effects were observed in any eye during the study. No patients were referred to acute ophthalmology services due to the discovery of any new pathology (e.g., forme-fruste keratoconus, etc.).\n\n[Body > Background | p7,p8] [p7] Several biochemical and biomechanical processes link eye rubbing to structural corneal changes and ectatic corneal disorders like keratoconus, keratoglobus and pellucid marginal degeneration, [1, 2] especially in patients suffering from dry eyes or atopy [3-5]. Eye rubbing has been reported to alter the surface regularity prior to topography and this was thought to be due to changes in tear film and/or corneal remodelling [6]. However, the detailed impact of eye rubbing on the anterior segment of a healthy eye is uncertain. Understanding how the healthy eye’s anterior segment property changes following eye rubbing may provide some insight into the understanding the impact of eye rubbing on abnormal",
+      "context_sha256": "004f07ae666c40777c6fb0087db95e2f51e269b5f9da5a8cf2106a5f4f7d567f"
+    },
+    "PMID29390529_Q01": {
+      "mode": "coord_row",
+      "oracle_condition": "O3",
+      "comparison_scope": "c2_oracle_O3",
+      "tokenizer_backend": "tiktoken:cl100k_base",
+      "pmid": "29390529",
+      "pmcid": "PMC5758231",
+      "total_budget": 4096,
+      "actual_context_tokens": 108,
+      "actual_combined_prompt_tokens": 936,
+      "chunks_selected": 2,
+      "delivered_blocks": [
+        {
+          "block_id": "title",
+          "modality": "text",
+          "short_ids": [],
+          "text": "[Title | PMIDPMC5758231] PMCPMC5758231 (Abstract + Results)"
+        },
+        {
+          "block_id": "c_8",
+          "modality": "text",
+          "short_ids": [
+            "p9"
+          ],
+          "text": "[Body > Methods > Study design | p9]\n[p9] This study was a randomized, single-blinded, split-mouth, controlled prospective clinical trial. In a split-mouth design, 2 half-mouths of each participant were randomly assigned to the Er:YAG laser monotherapy or SRP; thus, 1 half-mouth of each participant was paired with the other half-mouth from the same participant and served as its control."
+        }
+      ],
+      "context_text": "[Title | PMIDPMC5758231] PMCPMC5758231 (Abstract + Results)\n\n[Body > Methods > Study design | p9]\n[p9] This study was a randomized, single-blinded, split-mouth, controlled prospective clinical trial. In a split-mouth design, 2 half-mouths of each participant were randomly assigned to the Er:YAG laser monotherapy or SRP; thus, 1 half-mouth of each participant was paired with the other half-mouth from the same participant and served as its control.",
+      "context_sha256": "3f37b09e3cc51dddebc83094b34754c5fd057102b7c867859076872424a0defa"
+    },
+    "PMID32545223_Q01": {
+      "mode": "coord_row",
+      "oracle_condition": "O3",
+      "comparison_scope": "c2_oracle_O3",
+      "tokenizer_backend": "tiktoken:cl100k_base",
+      "pmid": "32545223",
+      "pmcid": "PMC7312923",
+      "total_budget": 4096,
+      "actual_context_tokens": 355,
+      "actual_combined_prompt_tokens": 1158,
+      "chunks_selected": 3,
+      "delivered_blocks": [
+        {
+          "block_id": "title",
+          "modality": "text",
+          "short_ids": [],
+          "text": "[Title | PMIDPMC7312923] PMCPMC7312923 (Abstract + Results)"
+        },
+        {
+          "block_id": "c_26",
+          "modality": "table",
+          "short_ids": [
+            "t2"
+          ],
+          "text": "[t2] Table 2: Pockets > 5 mm, BOP, mean PPD, mean CAL, and PI in molar furcation sites and other sites at baseline, as well as at 3- and 6-months in SRP + PDT and SRP groups.\n  r0: [0,0](th)  | [0,1](th cs=2) Molar Furcations | [0,3](th cs=2) Other Sites\n  r13: [13,0] 6-months | [13,1] 3.37(1.57) | [13,2] 3.44(1.51) | [13,3] 2.87(1.40) | [13,4] 2.87(1.38)"
+        },
+        {
+          "block_id": "c_9",
+          "modality": "text",
+          "short_ids": [
+            "p10"
+          ],
+          "text": "[Body > 2. Materials and Methods > 2.3. Randomization | p10] [p10] A randomized split-mouth double-blind controlled design (RCT) was set up as previously described [29]. Investigators (L.H., A.C., A.M., C.P., and J.-L.D.) were trained periodontists. They were not aware of treatment allocation when they performed examination and SRP, at different times. At baseline (V1), each of the four quadrants per patients was assigned to either a test group (SRP + PDT) or control group (SRP) using a randomization table with a 1:1 allocation. The same procedure was repeated with a second investigator and a third investigator, at 3-months (V2)"
+        }
+      ],
+      "context_text": "[Title | PMIDPMC7312923] PMCPMC7312923 (Abstract + Results)\n\n[t2] Table 2: Pockets > 5 mm, BOP, mean PPD, mean CAL, and PI in molar furcation sites and other sites at baseline, as well as at 3- and 6-months in SRP + PDT and SRP groups.\n  r0: [0,0](th)  | [0,1](th cs=2) Molar Furcations | [0,3](th cs=2) Other Sites\n  r13: [13,0] 6-months | [13,1] 3.37(1.57) | [13,2] 3.44(1.51) | [13,3] 2.87(1.40) | [13,4] 2.87(1.38)\n\n[Body > 2. Materials and Methods > 2.3. Randomization | p10] [p10] A randomized split-mouth double-blind controlled design (RCT) was set up as previously described [29]. Investigators (L.H., A.C., A.M., C.P., and J.-L.D.) were trained periodontists. They were not aware of treatment allocation when they performed examination and SRP, at different times. At baseline (V1), each of the four quadrants per patients was assigned to either a test group (SRP + PDT) or control group (SRP) using a randomization table with a 1:1 allocation. The same procedure was repeated with a second investigator and a third investigator, at 3-months (V2)",
+      "context_sha256": "b0afd3d7f2a4a1a0313673c6094f5f2400260fdf12aba4822a3833ac30a93d26"
+    },
+    "PMID32764861_Q01": {
+      "mode": "coord_row",
+      "oracle_condition": "O3",
+      "comparison_scope": "c2_oracle_O3",
+      "tokenizer_backend": "tiktoken:cl100k_base",
+      "pmid": "32764861",
+      "pmcid": "PMC7360419",
+      "total_budget": 4096,
+      "actual_context_tokens": 316,
+      "actual_combined_prompt_tokens": 1104,
+      "chunks_selected": 3,
+      "delivered_blocks": [
+        {
+          "block_id": "title",
+          "modality": "text",
+          "short_ids": [],
+          "text": "[Title | PMIDPMC7360419] PMCPMC7360419 (Abstract + Results)"
+        },
+        {
+          "block_id": "c_17",
+          "modality": "text",
+          "short_ids": [
+            "p23"
+          ],
+          "text": "[Body > Results | p23]\n[p23] Thirty-five subjects who met the inclusion/exclusion criteria were successfully recruited. One subject did not have their second eye surgery within the protocol window, and another advised that they had discontinued the drop regimen. No adverse events were associated with either of these subjects, but both were excluded from further analysis, leaving 33 subjects in the study. The demographic and preoperative characteristics of the subjects are summarized in Table 1. As can be seen, there were no statistically significant differences between the Test and Control eyes, or the primary surgical parameters used for each eye; comparisons were based on a between-eyes repeated-measures ANOVA."
+        },
+        {
+          "block_id": "c_4",
+          "modality": "text",
+          "short_ids": [
+            "p4"
+          ],
+          "text": "[Body > Abstract > Methods | p4] [p4] Subjects presenting for bilateral cataract surgery were enrolled with contralateral eyes randomly assigned to one of the two groups. Test eyes received a combination therapy (prednisolone acetate 1%, gatifloxacin 0.5%, and bromfenac sodium 0.075%) while control eyes received the same medications in separate drops (bromfenac sodium was 0.07%). Subjects were examined 1, 15 and 30 days after surgery. Visual acuities were measured, along with the refraction, intraocular pressure, patient pain and satisfaction, macular thickness and corneal pachymetry. The primary measure of interest was the change in macular thickness from baseline to the"
+        }
+      ],
+      "context_text": "[Title | PMIDPMC7360419] PMCPMC7360419 (Abstract + Results)\n\n[Body > Results | p23]\n[p23] Thirty-five subjects who met the inclusion/exclusion criteria were successfully recruited. One subject did not have their second eye surgery within the protocol window, and another advised that they had discontinued the drop regimen. No adverse events were associated with either of these subjects, but both were excluded from further analysis, leaving 33 subjects in the study. The demographic and preoperative characteristics of the subjects are summarized in Table 1. As can be seen, there were no statistically significant differences between the Test and Control eyes, or the primary surgical parameters used for each eye; comparisons were based on a between-eyes repeated-measures ANOVA.\n\n[Body > Abstract > Methods | p4] [p4] Subjects presenting for bilateral cataract surgery were enrolled with contralateral eyes randomly assigned to one of the two groups. Test eyes received a combination therapy (prednisolone acetate 1%, gatifloxacin 0.5%, and bromfenac sodium 0.075%) while control eyes received the same medications in separate drops (bromfenac sodium was 0.07%). Subjects were examined 1, 15 and 30 days after surgery. Visual acuities were measured, along with the refraction, intraocular pressure, patient pain and satisfaction, macular thickness and corneal pachymetry. The primary measure of interest was the change in macular thickness from baseline to the",
+      "context_sha256": "480871856303724656800268dfbe8cae3421e96cb66660738e783b96c01ec2c4"
+    },
+    "PMID33169543_Q01": {
+      "mode": "coord_row",
+      "oracle_condition": "O3",
+      "comparison_scope": "c2_oracle_O3",
+      "tokenizer_backend": "tiktoken:cl100k_base",
+      "pmid": "33169543",
+      "pmcid": "PMC8019762",
+      "total_budget": 4096,
+      "actual_context_tokens": 351,
+      "actual_combined_prompt_tokens": 1149,
+      "chunks_selected": 3,
+      "delivered_blocks": [
+        {
+          "block_id": "title",
+          "modality": "text",
+          "short_ids": [],
+          "text": "[Title | PMIDPMC8019762] PMCPMC8019762 (Abstract + Results)"
+        },
+        {
+          "block_id": "c_fig_1",
+          "modality": "figure",
+          "short_ids": [
+            "f1"
+          ],
+          "text": "[f1 | FIGURE 1] (a,b) Outline of the study: (a) View of the PTFE specimens directly applied onto the teeth surfaces. Test membranes are visible on the left side and the control membranes on the right side (experimental protocol n°1) at baseline, 4 hr, and 24 hr before retrieval. Two protocols were followed where test and control were randomized to left or right side of the mouth; (b) sampling protocol including the retrieved samples and associated analytical techniques at baseline, 4 hr, and 24 hr. One test and one control membrane were retrieved per volunteer and time point for colony‐forming units (n = 12) and confocal laser scanning microscopy (n = 12). One test and one control membrane were retrieved per volunteer at either 4 hr (n = 6) or at 24 hr (n = 6) for scanning electron microscopy analysis"
+        },
+        {
+          "block_id": "c_2",
+          "modality": "text",
+          "short_ids": [
+            "p2"
+          ],
+          "text": "[Body > Abstract > Material and Methods | p2]\n[p2] Twelve individuals were enrolled in this study. In a split-mouth design, five test membranes (e-PTFE) with a dual-layer configuration and five control membranes (d-PTFE) were bonded on the buccal surfaces of posterior teeth of each subject. All study subjects refrained from toothbrushing during the study period. Specimens were detached from the teeth at 4 and 24 hr and subjected to viability counting, confocal microscopy, and scanning electron microscopy. Plaque samples were harvested from neighboring teeth at baseline, 4, and 24 hr, as control. Wilcoxon signed rank test was applied."
+        }
+      ],
+      "context_text": "[Title | PMIDPMC8019762] PMCPMC8019762 (Abstract + Results)\n\n[f1 | FIGURE 1] (a,b) Outline of the study: (a) View of the PTFE specimens directly applied onto the teeth surfaces. Test membranes are visible on the left side and the control membranes on the right side (experimental protocol n°1) at baseline, 4 hr, and 24 hr before retrieval. Two protocols were followed where test and control were randomized to left or right side of the mouth; (b) sampling protocol including the retrieved samples and associated analytical techniques at baseline, 4 hr, and 24 hr. One test and one control membrane were retrieved per volunteer and time point for colony‐forming units (n = 12) and confocal laser scanning microscopy (n = 12). One test and one control membrane were retrieved per volunteer at either 4 hr (n = 6) or at 24 hr (n = 6) for scanning electron microscopy analysis\n\n[Body > Abstract > Material and Methods | p2]\n[p2] Twelve individuals were enrolled in this study. In a split-mouth design, five test membranes (e-PTFE) with a dual-layer configuration and five control membranes (d-PTFE) were bonded on the buccal surfaces of posterior teeth of each subject. All study subjects refrained from toothbrushing during the study period. Specimens were detached from the teeth at 4 and 24 hr and subjected to viability counting, confocal microscopy, and scanning electron microscopy. Plaque samples were harvested from neighboring teeth at baseline, 4, and 24 hr, as control. Wilcoxon signed rank test was applied.",
+      "context_sha256": "497c684cf6badc69d203ea5f1f7dca0587102af7c45c9a088dc999c779a0db51"
+    },
+    "PMID37602610_Q01": {
+      "mode": "coord_row",
+      "oracle_condition": "O3",
+      "comparison_scope": "c2_oracle_O3",
+      "tokenizer_backend": "tiktoken:cl100k_base",
+      "pmid": "37602610",
+      "pmcid": "PMC10565913",
+      "total_budget": 4096,
+      "actual_context_tokens": 449,
+      "actual_combined_prompt_tokens": 1244,
+      "chunks_selected": 4,
+      "delivered_blocks": [
+        {
+          "block_id": "title",
+          "modality": "text",
+          "short_ids": [],
+          "text": "[Title | PMIDPMC10565913] PMCPMC10565913 (Abstract + Results)"
+        },
+        {
+          "block_id": "c_17",
+          "modality": "text",
+          "short_ids": [
+            "p21",
+            "p22"
+          ],
+          "text": "[p21] Overall, eyes in the PRK group showed better results than eyes in the CXL + PRK group. Mean CDVA was 0.044 logMAR (SD, 0.073) l in the PRK group and 0.1 logMAR (SD, 0.21) in the CXL + PRK group (P < 0,01), the mean sphere was 0.21 D (SD, 0.6) in the PRK group and 0.87D (SD, 2.3) in the CXL + PRK group (P < 0,01), and mean SE was -0.35D (SD, 0.65) D in the PRK and 0.62D (SD, 2.32) in the CXL + PRK group (P < 0,04) [Table 2]."
+        },
+        {
+          "block_id": "c_2",
+          "modality": "text",
+          "short_ids": [
+            "p2"
+          ],
+          "text": "[Body > Abstract > Methods: | p2]\n[p2] Prospective randomized clinical trial with 16 patients (32 eyes). CXL with subsequent PRK after 6 months in one eye, and PRK alone was performed in contralateral eyes. The follow-up was 10 years. We analyzed visual outcomes, Scheimpflug topography, and corneal haze evaluation."
+        },
+        {
+          "block_id": "c_7",
+          "modality": "text",
+          "short_ids": [
+            "p9",
+            "p10",
+            "p11"
+          ],
+          "text": "[Body > Methods | p9,p10,p11] [p9] Before their inclusion in the study, written informed consent was obtained from all participants. The study was approved institutional research ethics committee (approval number: 2088/08) and followed the tenets of the Declaration of Helsinki. [p10] This study analyzes the long-term results of our previous prospective randomized clinical trial. Details of the methods have been published previously,[14] critical aspects are summarized below. [p11] We selected 88 eyes of 44 patients treated at the Ophthalmology and Visual Sciences Department. We used block randomization in the randomized clinical trial to generate the random allocation sequence. Each patient was considered one block (both eyes): one eye was allocated to the CXL + PRK group"
+        }
+      ],
+      "context_text": "[Title | PMIDPMC10565913] PMCPMC10565913 (Abstract + Results)\n\n[p21] Overall, eyes in the PRK group showed better results than eyes in the CXL + PRK group. Mean CDVA was 0.044 logMAR (SD, 0.073) l in the PRK group and 0.1 logMAR (SD, 0.21) in the CXL + PRK group (P < 0,01), the mean sphere was 0.21 D (SD, 0.6) in the PRK group and 0.87D (SD, 2.3) in the CXL + PRK group (P < 0,01), and mean SE was -0.35D (SD, 0.65) D in the PRK and 0.62D (SD, 2.32) in the CXL + PRK group (P < 0,04) [Table 2].\n\n[Body > Abstract > Methods: | p2]\n[p2] Prospective randomized clinical trial with 16 patients (32 eyes). CXL with subsequent PRK after 6 months in one eye, and PRK alone was performed in contralateral eyes. The follow-up was 10 years. We analyzed visual outcomes, Scheimpflug topography, and corneal haze evaluation.\n\n[Body > Methods | p9,p10,p11] [p9] Before their inclusion in the study, written informed consent was obtained from all participants. The study was approved institutional research ethics committee (approval number: 2088/08) and followed the tenets of the Declaration of Helsinki. [p10] This study analyzes the long-term results of our previous prospective randomized clinical trial. Details of the methods have been published previously,[14] critical aspects are summarized below. [p11] We selected 88 eyes of 44 patients treated at the Ophthalmology and Visual Sciences Department. We used block randomization in the randomized clinical trial to generate the random allocation sequence. Each patient was considered one block (both eyes): one eye was allocated to the CXL + PRK group",
+      "context_sha256": "ae15b6a19e6816b76cebba962f95ac25c7efbe0038738e74c5f4d7402da392d6"
+    },
+    "PMID37605193_Q01": {
+      "mode": "coord_row",
+      "oracle_condition": "O3",
+      "comparison_scope": "c2_oracle_O3",
+      "tokenizer_backend": "tiktoken:cl100k_base",
+      "pmid": "37605193",
+      "pmcid": "PMC10440880",
+      "total_budget": 4096,
+      "actual_context_tokens": 338,
+      "actual_combined_prompt_tokens": 1132,
+      "chunks_selected": 3,
+      "delivered_blocks": [
+        {
+          "block_id": "title",
+          "modality": "text",
+          "short_ids": [],
+          "text": "[Title | PMIDPMC10440880] PMCPMC10440880 (Abstract + Results)"
+        },
+        {
+          "block_id": "c_2",
+          "modality": "text",
+          "short_ids": [
+            "p2"
+          ],
+          "text": "[Body > Abstract > Methods | p2]\n[p2] For this two-arm, parallel randomized clinical trial, patients with periodontitis were randomly allocated to receive quadrant scaling and root-planing (Q-SRP, n = 23, median age 51 years old) or full-mouth disinfection (FMD, n = 23, median age 50 years old) treatment. Clinical and periodontal parameters were recorded in all enrolled patients. The primary outcome was to analyse serum concentrations changes of GDF-15 and of GPx-1, hs-CRP, and SP-D at baseline and at 30, 90, and 180-days follow-up after NSPT through enzyme-linked immunosorbent assay (ELISA) and nephelometric assay techniques."
+        },
+        {
+          "block_id": "c_16",
+          "modality": "text",
+          "short_ids": [
+            "p22"
+          ],
+          "text": "[Body > Materials and methods > Treatment | p22] [p22] Shortly after the baseline assessments, each enrolled patient received oral hygiene instructions. Patients allocated to the FMD group received a full mouth SRP in one side of the mouth for each session, within 24 h in two separate sessions, on two consecutive days with the adjunctive use of local antiseptic in accordance with the protocol of Quirynen et al. [29]. SRP was performed using both hand and ultrasonic tips instrumentation No. 5/6/7 (Satelec Ultrasonics, Acteon, VA, Italy), used with constant water irrigation with a 20.000 Hz frequency. Two right quadrants were instrumented in the morning, while the other two were instrumented in"
+        }
+      ],
+      "context_text": "[Title | PMIDPMC10440880] PMCPMC10440880 (Abstract + Results)\n\n[Body > Abstract > Methods | p2]\n[p2] For this two-arm, parallel randomized clinical trial, patients with periodontitis were randomly allocated to receive quadrant scaling and root-planing (Q-SRP, n = 23, median age 51 years old) or full-mouth disinfection (FMD, n = 23, median age 50 years old) treatment. Clinical and periodontal parameters were recorded in all enrolled patients. The primary outcome was to analyse serum concentrations changes of GDF-15 and of GPx-1, hs-CRP, and SP-D at baseline and at 30, 90, and 180-days follow-up after NSPT through enzyme-linked immunosorbent assay (ELISA) and nephelometric assay techniques.\n\n[Body > Materials and methods > Treatment | p22] [p22] Shortly after the baseline assessments, each enrolled patient received oral hygiene instructions. Patients allocated to the FMD group received a full mouth SRP in one side of the mouth for each session, within 24 h in two separate sessions, on two consecutive days with the adjunctive use of local antiseptic in accordance with the protocol of Quirynen et al. [29]. SRP was performed using both hand and ultrasonic tips instrumentation No. 5/6/7 (Satelec Ultrasonics, Acteon, VA, Italy), used with constant water irrigation with a 20.000 Hz frequency. Two right quadrants were instrumented in the morning, while the other two were instrumented in",
+      "context_sha256": "840556a39589c4897bf6b6433533e175db45c4a43813c98b478d15d15146d8d6"
+    },
+    "PMID37615697_Q01": {
+      "mode": "coord_row",
+      "oracle_condition": "O3",
+      "comparison_scope": "c2_oracle_O3",
+      "tokenizer_backend": "tiktoken:cl100k_base",
+      "pmid": "37615697",
+      "pmcid": "PMC10806046",
+      "total_budget": 4096,
+      "actual_context_tokens": 255,
+      "actual_combined_prompt_tokens": 1086,
+      "chunks_selected": 3,
+      "delivered_blocks": [
+        {
+          "block_id": "title",
+          "modality": "text",
+          "short_ids": [],
+          "text": "[Title | PMIDPMC10806046] PMCPMC10806046 (Abstract + Results)"
+        },
+        {
+          "block_id": "c_3",
+          "modality": "text",
+          "short_ids": [
+            "p3"
+          ],
+          "text": "[p3] Overall, 430 patients were randomized (NET/LAT, n = 218; BIM/TIM, n = 212), and all received at least one dose of study medication. Efficacy analyses were performed at Month 3 on 388 patients (NET/LAT, n = 184; BIM/TIM, n = 204)."
+        },
+        {
+          "block_id": "c_15",
+          "modality": "text",
+          "short_ids": [
+            "p20"
+          ],
+          "text": "[Body > Methods > Procedures | p20] [p20] Once enrolled, participants were randomly assigned 1:1 to either NET/LAT or comparator BIM/TIM, both administered as one drop, once daily (QD) in both eyes in the evening between 20:00 and 22:00 h. Treatment continued with either NET/LAT or BIM/TIM for approximately 180 days (the safety endpoint). IOP measurements were taken at 08:00, 10:00, and 16:00 h at baseline and at Week 2 (Day 15), Week 6 (Day 43), and Month 3 (Day 90) using Goldmann applanation tonometry. One eye was termed the 'study' eye and the other"
+        }
+      ],
+      "context_text": "[Title | PMIDPMC10806046] PMCPMC10806046 (Abstract + Results)\n\n[p3] Overall, 430 patients were randomized (NET/LAT, n = 218; BIM/TIM, n = 212), and all received at least one dose of study medication. Efficacy analyses were performed at Month 3 on 388 patients (NET/LAT, n = 184; BIM/TIM, n = 204).\n\n[Body > Methods > Procedures | p20] [p20] Once enrolled, participants were randomly assigned 1:1 to either NET/LAT or comparator BIM/TIM, both administered as one drop, once daily (QD) in both eyes in the evening between 20:00 and 22:00 h. Treatment continued with either NET/LAT or BIM/TIM for approximately 180 days (the safety endpoint). IOP measurements were taken at 08:00, 10:00, and 16:00 h at baseline and at Week 2 (Day 15), Week 6 (Day 43), and Month 3 (Day 90) using Goldmann applanation tonometry. One eye was termed the 'study' eye and the other",
+      "context_sha256": "08e3185dcf6bdeddf8e510e2244bd34eea9ef3a133f69e2c0d30dc33db5c6885"
+    },
+    "PMID38863249_Q01": {
+      "mode": "coord_row",
+      "oracle_condition": "O3",
+      "comparison_scope": "c2_oracle_O3",
+      "tokenizer_backend": "tiktoken:cl100k_base",
+      "pmid": "38863249",
+      "pmcid": "PMC11717969",
+      "total_budget": 4096,
+      "actual_context_tokens": 376,
+      "actual_combined_prompt_tokens": 1166,
+      "chunks_selected": 3,
+      "delivered_blocks": [
+        {
+          "block_id": "title",
+          "modality": "text",
+          "short_ids": [],
+          "text": "[Title | PMIDPMC11717969] PMCPMC11717969 (Abstract + Results)"
+        },
+        {
+          "block_id": "c_19",
+          "modality": "text",
+          "short_ids": [
+            "p26"
+          ],
+          "text": "[Body > RESULTS > Mean change at mid‐buccal sites with pre‐existing recession ≥2 mm at index teeth | p26]\n[p26] The changes of Pre-GR values of ≥2 mm were assessed at 90 sites in the MT group and at 94 sites in the PT group during the observation time of 36 months. Mean change of GR from the baseline to the final 36-month examination at the index teeth as primary outcome as well as the 12- and 24-month visits is presented in Table 2. The GR-changes differed significantly between MT 0.17 (0.77) and PT -0.10 (0.63) (p = 0.013). Proportions between stable/improved vs. progressed GR at index teeth were statistically significant different in favour of PT with 67 (74.4%) for MT and 84 (89.3%) PT (p = 0.039)."
+        },
+        {
+          "block_id": "c_8",
+          "modality": "text",
+          "short_ids": [
+            "p12",
+            "p13"
+          ],
+          "text": "[Body > STUDY POPULATION AND METHODOLOGY > Participants and the study design | p12,p13] [p12] This was a single center, examiner-blind, parallel designed randomized controlled 36-month clinical study that compared the effects of toothbrushing with a PT to a MT (American Dental Association 46 reference flat trim brush, Chicago, IL, USA) on marginal gingival tissues under long-term (36 months) twice-daily use. Clinical examinations were performed at the baseline and after 12, 24 and 36 months. [p13] All procedures were performed in accordance with the ethical standards of the institutional and national research committees (Kiel IRB: D447/20), as well as the 1964 Declaration of Helsinki and their more recent versions and"
+        }
+      ],
+      "context_text": "[Title | PMIDPMC11717969] PMCPMC11717969 (Abstract + Results)\n\n[Body > RESULTS > Mean change at mid‐buccal sites with pre‐existing recession ≥2 mm at index teeth | p26]\n[p26] The changes of Pre-GR values of ≥2 mm were assessed at 90 sites in the MT group and at 94 sites in the PT group during the observation time of 36 months. Mean change of GR from the baseline to the final 36-month examination at the index teeth as primary outcome as well as the 12- and 24-month visits is presented in Table 2. The GR-changes differed significantly between MT 0.17 (0.77) and PT -0.10 (0.63) (p = 0.013). Proportions between stable/improved vs. progressed GR at index teeth were statistically significant different in favour of PT with 67 (74.4%) for MT and 84 (89.3%) PT (p = 0.039).\n\n[Body > STUDY POPULATION AND METHODOLOGY > Participants and the study design | p12,p13] [p12] This was a single center, examiner-blind, parallel designed randomized controlled 36-month clinical study that compared the effects of toothbrushing with a PT to a MT (American Dental Association 46 reference flat trim brush, Chicago, IL, USA) on marginal gingival tissues under long-term (36 months) twice-daily use. Clinical examinations were performed at the baseline and after 12, 24 and 36 months. [p13] All procedures were performed in accordance with the ethical standards of the institutional and national research committees (Kiel IRB: D447/20), as well as the 1964 Declaration of Helsinki and their more recent versions and",
+      "context_sha256": "820adf68018d4c11f28f95f6787d61ccbdf038f15c048176212750d26a77ee37"
+    },
+    "PMID40212934_Q01": {
+      "mode": "coord_row",
+      "oracle_condition": "O3",
+      "comparison_scope": "c2_oracle_O3",
+      "tokenizer_backend": "tiktoken:cl100k_base",
+      "pmid": "40212934",
+      "pmcid": "PMC11985041",
+      "total_budget": 4096,
+      "actual_context_tokens": 649,
+      "actual_combined_prompt_tokens": 1463,
+      "chunks_selected": 5,
+      "delivered_blocks": [
+        {
+          "block_id": "title",
+          "modality": "text",
+          "short_ids": [],
+          "text": "[Title | PMIDPMC11985041] PMCPMC11985041 (Abstract + Results)"
+        },
+        {
+          "block_id": "c_5",
+          "modality": "text",
+          "short_ids": [
+            "p5"
+          ],
+          "text": "[Body > Abstract > Methods | p5]\n[p5] One eye of each subject received the treatment of intravitreal CB-PRP 0.05 ml, while the fellow eye received a sham injection. Atrophic areas were identified as large choroidal hypertransmission defects (hyperTDs) on en face subretinal pigment epithelium slabs (64-400 μm beneath Bruch's membrane) obtained 0.321 from swept-source OCT angiography scans. The main outcome was the mean annualized growth rate of the square root transformed area measurements in both treated and nontreated eyes."
+        },
+        {
+          "block_id": "c_23",
+          "modality": "text",
+          "short_ids": [
+            "p47"
+          ],
+          "text": "[Body > Results | p47]\n[p47] The mean ± SD hyperTD area in treated eyes was 11.84 ± 6.35 mm^2 and 13.10 ± 6.88 mm^2 at baseline and the last follow-up visit, respectively. After square root transformation, the mean hyperTD area in treated eyes before injections was 3.30 ± 0.99 mm and 3.49 ± 0.98 mm after injections (Table 2). In treated eyes, the mean annualized growth rate of hyperTD area (square root) was 0.275 mm."
+        },
+        {
+          "block_id": "c_24",
+          "modality": "table",
+          "short_ids": [
+            "t2",
+            "n2"
+          ],
+          "text": "[t2] Table 2: Annualized Growth Rates: Annualized Growth Rates of Square Root Transformed Hypertransmission Defect Area and Difference in GA Growth Rate, and BCVA at Baseline and Last Follow-Up for All Included Eyes r0: [0,0](th) Patient | [0,1](th) Treated Eye | [0,2](th) IVI Frequency | [0,3](th) Baseline BCVA Treated Eye | [0,4](th) Last Follow-Up BCVA Treated Eye | [0,5](th) Baseline BCVA Untreated Eye | [0,6](th) Last Follow-Up BCVA Untreated Eye | [0,7](th) Annualized Growth (mm) En Face OCT Treated Eye | [0,8](th) Annualized Growth (mm) En Face OCT Untreated Eye | [0,9](th) GA Growth Rate Difference between Treated and Untreated Eyes r13: [13,0] #13 | [13,1] LE |"
+        },
+        {
+          "block_id": "c_20",
+          "modality": "text",
+          "short_ids": [
+            "p44",
+            "p45"
+          ],
+          "text": "[Body > Results | p44,p45] [p44] Eighteen patients were initially enrolled in the study, but only 16 completed the follow-up. Two patients withdrew from the clinical study due to personal scheduling difficulties. Furthermore, 3 additional patients were excluded because the hyperTD area was larger than the 9 × 9 mm scan, making it impossible to fully quantify it. Finally, 26 eyes of 13 patients were analyzed. Four patients were included in the monthly group, 5 in the every other month subgroup, and 4 in the every 3 months arm. The mean ± SD age of the sample was 74.76 ± 6.71 years, with 62% men (male-to-female ratio of 8:5)."
+        }
+      ],
+      "context_text": "[Title | PMIDPMC11985041] PMCPMC11985041 (Abstract + Results)\n\n[Body > Abstract > Methods | p5]\n[p5] One eye of each subject received the treatment of intravitreal CB-PRP 0.05 ml, while the fellow eye received a sham injection. Atrophic areas were identified as large choroidal hypertransmission defects (hyperTDs) on en face subretinal pigment epithelium slabs (64-400 μm beneath Bruch's membrane) obtained 0.321 from swept-source OCT angiography scans. The main outcome was the mean annualized growth rate of the square root transformed area measurements in both treated and nontreated eyes.\n\n[Body > Results | p47]\n[p47] The mean ± SD hyperTD area in treated eyes was 11.84 ± 6.35 mm^2 and 13.10 ± 6.88 mm^2 at baseline and the last follow-up visit, respectively. After square root transformation, the mean hyperTD area in treated eyes before injections was 3.30 ± 0.99 mm and 3.49 ± 0.98 mm after injections (Table 2). In treated eyes, the mean annualized growth rate of hyperTD area (square root) was 0.275 mm.\n\n[t2] Table 2: Annualized Growth Rates: Annualized Growth Rates of Square Root Transformed Hypertransmission Defect Area and Difference in GA Growth Rate, and BCVA at Baseline and Last Follow-Up for All Included Eyes r0: [0,0](th) Patient | [0,1](th) Treated Eye | [0,2](th) IVI Frequency | [0,3](th) Baseline BCVA Treated Eye | [0,4](th) Last Follow-Up BCVA Treated Eye | [0,5](th) Baseline BCVA Untreated Eye | [0,6](th) Last Follow-Up BCVA Untreated Eye | [0,7](th) Annualized Growth (mm) En Face OCT Treated Eye | [0,8](th) Annualized Growth (mm) En Face OCT Untreated Eye | [0,9](th) GA Growth Rate Difference between Treated and Untreated Eyes r13: [13,0] #13 | [13,1] LE |\n\n[Body > Results | p44,p45] [p44] Eighteen patients were initially enrolled in the study, but only 16 completed the follow-up. Two patients withdrew from the clinical study due to personal scheduling difficulties. Furthermore, 3 additional patients were excluded because the hyperTD area was larger than the 9 × 9 mm scan, making it impossible to fully quantify it. Finally, 26 eyes of 13 patients were analyzed. Four patients were included in the monthly group, 5 in the every other month subgroup, and 4 in the every 3 months arm. The mean ± SD age of the sample was 74.76 ± 6.71 years, with 62% men (male-to-female ratio of 8:5).",
+      "context_sha256": "983f7c179246665b9c0ef857dd52d7d8ed1096bdb72cc96c91478d76097ded6d"
+    },
+    "PMID41462965_Q01": {
+      "mode": "coord_row",
+      "oracle_condition": "O3",
+      "comparison_scope": "c2_oracle_O3",
+      "tokenizer_backend": "tiktoken:cl100k_base",
+      "pmid": "41462965",
+      "pmcid": "PMC12730815",
+      "total_budget": 4096,
+      "actual_context_tokens": 397,
+      "actual_combined_prompt_tokens": 1205,
+      "chunks_selected": 3,
+      "delivered_blocks": [
+        {
+          "block_id": "title",
+          "modality": "text",
+          "short_ids": [],
+          "text": "[Title | PMIDPMC12730815] PMCPMC12730815 (Abstract + Results)"
+        },
+        {
+          "block_id": "c_1",
+          "modality": "text",
+          "short_ids": [
+            "p1"
+          ],
+          "text": "[p1] Objectives: To compare the safety and efficacy of a prototype electronic heating device, Meiboleyes^®, with the BRUDER Moist Heat Eye Compress for the treatment of Meibomian Gland Dysfunction (MGD). Methods: Adults with evidence of active MGD (Ocular Surface Disease Index [OSDI] score ≥ 13, fluorescein tear break-up time [TBUT] < 10 s and meibomian gland secretion score ≤ 12 for 15 glands of the lower lid) were enrolled in this prospective, randomised, parallel group, investigator-masked dispensing study (Australian New Zealand Clinical Trials Registry-ACTRN12624000175572). Linear mixed model analysis was conducted to compare the two groups and changes over time. Results: Ten participants (average age 38.7 ± 14.5 years) in the Meiboleyes^® test group, and 10 participants (average age 38.9 ± 14.8 years) in the BRUDER control group completed the study."
+        },
+        {
+          "block_id": "c_10",
+          "modality": "text",
+          "short_ids": [
+            "p11",
+            "p12",
+            "p13"
+          ],
+          "text": "[Body > 2. Materials and Methods > 2.3. Study Treatments | p11,p12,p13] [p11] A description of the study treatments is shown in Table 1. [p12] Participants were asked to use their allocated study product twice per day, for 15 min each time. The allocated treatment was dispensed at baseline according to the predetermined randomisation table (https://www.graphpad.com/quickcalcs/randomize1/, accessed on 15 October 2025) and the same device was used throughout the study period for each participant. [p13] The test product Meiboleyes^® (nthalmic Pty Ltd, Sydney, NSW, Australia) was fitted to each participant by the unmasked investigator. The fabric cover"
+        }
+      ],
+      "context_text": "[Title | PMIDPMC12730815] PMCPMC12730815 (Abstract + Results)\n\n[p1] Objectives: To compare the safety and efficacy of a prototype electronic heating device, Meiboleyes^®, with the BRUDER Moist Heat Eye Compress for the treatment of Meibomian Gland Dysfunction (MGD). Methods: Adults with evidence of active MGD (Ocular Surface Disease Index [OSDI] score ≥ 13, fluorescein tear break-up time [TBUT] < 10 s and meibomian gland secretion score ≤ 12 for 15 glands of the lower lid) were enrolled in this prospective, randomised, parallel group, investigator-masked dispensing study (Australian New Zealand Clinical Trials Registry-ACTRN12624000175572). Linear mixed model analysis was conducted to compare the two groups and changes over time. Results: Ten participants (average age 38.7 ± 14.5 years) in the Meiboleyes^® test group, and 10 participants (average age 38.9 ± 14.8 years) in the BRUDER control group completed the study.\n\n[Body > 2. Materials and Methods > 2.3. Study Treatments | p11,p12,p13] [p11] A description of the study treatments is shown in Table 1. [p12] Participants were asked to use their allocated study product twice per day, for 15 min each time. The allocated treatment was dispensed at baseline according to the predetermined randomisation table (https://www.graphpad.com/quickcalcs/randomize1/, accessed on 15 October 2025) and the same device was used throughout the study period for each participant. [p13] The test product Meiboleyes^® (nthalmic Pty Ltd, Sydney, NSW, Australia) was fitted to each participant by the unmasked investigator. The fabric cover",
+      "context_sha256": "93e85135b4d0af549aae88d3df99dc0f510fcc8835bb1cbf3a4a3af9eb8d7e87"
+    },
+    "PMID41585985_Q01": {
+      "mode": "coord_row",
+      "oracle_condition": "O3",
+      "comparison_scope": "c2_oracle_O3",
+      "tokenizer_backend": "tiktoken:cl100k_base",
+      "pmid": "41585985",
+      "pmcid": "PMC12829645",
+      "total_budget": 4096,
+      "actual_context_tokens": 361,
+      "actual_combined_prompt_tokens": 1153,
+      "chunks_selected": 3,
+      "delivered_blocks": [
+        {
+          "block_id": "title",
+          "modality": "text",
+          "short_ids": [],
+          "text": "[Title | PMIDPMC12829645] PMCPMC12829645 (Abstract + Results)"
+        },
+        {
+          "block_id": "c_2",
+          "modality": "text",
+          "short_ids": [
+            "p2"
+          ],
+          "text": "[Body > Abstract > Material and Methods: | p2]\n[p2] This was a split-mouth, prospective, double-blinded, randomized control study. The study was carried out on 30 patients (60 impactions) aged between 18 and 45 years with Bilateral Impacted mandibular 3^rd molar teeth (class II; Mesioangular; position B) indicated for surgical extraction. SITE I (n = 30) obtained Gelatamp following extraction, and the SITE II (n = 30) received no intervention. The key objectives were to evaluate bleeding after 40 minutes of pressure pack removal, soft tissue healing, postoperative sequelae such as pain, swelling, incidence of wound dehiscence, and alveolar osteitis maximal interincisal opening on 1, 3, 7, and 14 postoperative days."
+        },
+        {
+          "block_id": "c_13",
+          "modality": "text",
+          "short_ids": [
+            "p15",
+            "p16",
+            "p17"
+          ],
+          "text": "[Body > RESULTS | p15,p16,p17] [p15] A total of 30 patients (17 men and 13 women) with a mean age of 28.9 ± 6.98 years were included in this split mouth study, and the entire study population was divided into two equal sites. A total of 60 impactions were done in 30 patients on each side. [p16] The pain scores were evaluated for both sites at regular intervals. For the postoperative day 1, it was 4.13 ± 0.77 at Site I and Site II had 4.30 ± 0.65 (P = 0.37), which gradually decreased greatly by day 14 and no statistically significant difference found between the sites in any"
+        }
+      ],
+      "context_text": "[Title | PMIDPMC12829645] PMCPMC12829645 (Abstract + Results)\n\n[Body > Abstract > Material and Methods: | p2]\n[p2] This was a split-mouth, prospective, double-blinded, randomized control study. The study was carried out on 30 patients (60 impactions) aged between 18 and 45 years with Bilateral Impacted mandibular 3^rd molar teeth (class II; Mesioangular; position B) indicated for surgical extraction. SITE I (n = 30) obtained Gelatamp following extraction, and the SITE II (n = 30) received no intervention. The key objectives were to evaluate bleeding after 40 minutes of pressure pack removal, soft tissue healing, postoperative sequelae such as pain, swelling, incidence of wound dehiscence, and alveolar osteitis maximal interincisal opening on 1, 3, 7, and 14 postoperative days.\n\n[Body > RESULTS | p15,p16,p17] [p15] A total of 30 patients (17 men and 13 women) with a mean age of 28.9 ± 6.98 years were included in this split mouth study, and the entire study population was divided into two equal sites. A total of 60 impactions were done in 30 patients on each side. [p16] The pain scores were evaluated for both sites at regular intervals. For the postoperative day 1, it was 4.13 ± 0.77 at Site I and Site II had 4.30 ± 0.65 (P = 0.37), which gradually decreased greatly by day 14 and no statistically significant difference found between the sites in any",
+      "context_sha256": "5fcf033434272f20b6e476209be271ecdc0edba0a36912f4c608309278344cbd"
+    },
+    "PMID42081476_Q01": {
+      "mode": "coord_row",
+      "oracle_condition": "O3",
+      "comparison_scope": "c2_oracle_O3",
+      "tokenizer_backend": "tiktoken:cl100k_base",
+      "pmid": "42081476",
+      "pmcid": "PMC13138670",
+      "total_budget": 4096,
+      "actual_context_tokens": 576,
+      "actual_combined_prompt_tokens": 1364,
+      "chunks_selected": 4,
+      "delivered_blocks": [
+        {
+          "block_id": "title",
+          "modality": "text",
+          "short_ids": [],
+          "text": "[Title | PMIDPMC13138670] PMCPMC13138670 (Abstract + Results)"
+        },
+        {
+          "block_id": "c_29",
+          "modality": "table",
+          "short_ids": [
+            "t2",
+            "n2"
+          ],
+          "text": "[t2] Table 2: Total PAR scores at baseline (T0), 6 months (T1-6m), 12 months (T1-12m), and treatment completion (T2).\n  r0: [0,0](th) Time Points | [0,1](th) DAOG (Mean ± SD) | [0,2](th) COG (Mean ± SD) | [0,3](th) Mean difference (95% CI) | [0,4](th) p-value\n  r3: [3,0] T1-12m | [3,1] 10.53 ± 0.99 | [3,2] 13.76 ± 1.43 | [3,3] -3.23 (-3.63 to -2.83) | [3,4] <0.001"
+        },
+        {
+          "block_id": "c_12",
+          "modality": "text",
+          "short_ids": [
+            "p15",
+            "p16"
+          ],
+          "text": "[Body > 2. Materials and methods > 2.3. Sample size estimation | p15,p16]\n[p15] The required sample size was estimated using G*Power version 3.1 for a two-sided independent samples t-test. The calculation was based on a significance level of α = 0.05, statistical power (1-β) of 0.80, and a medium effect size of Cohen’s d = 0.60, selected according to effect magnitudes reported in previous randomized clinical trials evaluating PAR-based orthodontic outcomes. The unit of analysis was the change in total PAR score (T0-T2).\n[p16] Applying the standard formula with critical values Zα/2 = 1.96 and Zβ = 0.84 indicated that at least 51 participants per group were required [21,22]. To account for an anticipated 10% attrition rate, the target sample size was increased to 70 participants per group, resulting in a total of 140 participants."
+        },
+        {
+          "block_id": "c_25",
+          "modality": "text",
+          "short_ids": [
+            "p38"
+          ],
+          "text": "[Body > 3. Results > 3.1. Participant flow | p38] [p38] Between September 2023 and June 2025, a total of 162 individuals were assessed for eligibility. Of these, 22 were excluded (15 did not meet inclusion criteria, 5 declined to participate, and 2 for other reasons). The remaining 140 participants were randomized in a 1:1 ratio to the Digital and AI group (n = 70) or the Conventional group (n = 70). All randomized participants received the allocated intervention, completed follow-up at T1-6m, T1-12m, and T2 (completion). No participant was lost to follow-up, and no protocol deviations occurred during the study period. All participants"
+        }
+      ],
+      "context_text": "[Title | PMIDPMC13138670] PMCPMC13138670 (Abstract + Results)\n\n[t2] Table 2: Total PAR scores at baseline (T0), 6 months (T1-6m), 12 months (T1-12m), and treatment completion (T2).\n  r0: [0,0](th) Time Points | [0,1](th) DAOG (Mean ± SD) | [0,2](th) COG (Mean ± SD) | [0,3](th) Mean difference (95% CI) | [0,4](th) p-value\n  r3: [3,0] T1-12m | [3,1] 10.53 ± 0.99 | [3,2] 13.76 ± 1.43 | [3,3] -3.23 (-3.63 to -2.83) | [3,4] <0.001\n\n[Body > 2. Materials and methods > 2.3. Sample size estimation | p15,p16]\n[p15] The required sample size was estimated using G*Power version 3.1 for a two-sided independent samples t-test. The calculation was based on a significance level of α = 0.05, statistical power (1-β) of 0.80, and a medium effect size of Cohen’s d = 0.60, selected according to effect magnitudes reported in previous randomized clinical trials evaluating PAR-based orthodontic outcomes. The unit of analysis was the change in total PAR score (T0-T2).\n[p16] Applying the standard formula with critical values Zα/2 = 1.96 and Zβ = 0.84 indicated that at least 51 participants per group were required [21,22]. To account for an anticipated 10% attrition rate, the target sample size was increased to 70 participants per group, resulting in a total of 140 participants.\n\n[Body > 3. Results > 3.1. Participant flow | p38] [p38] Between September 2023 and June 2025, a total of 162 individuals were assessed for eligibility. Of these, 22 were excluded (15 did not meet inclusion criteria, 5 declined to participate, and 2 for other reasons). The remaining 140 participants were randomized in a 1:1 ratio to the Digital and AI group (n = 70) or the Conventional group (n = 70). All randomized participants received the allocated intervention, completed follow-up at T1-6m, T1-12m, and T2 (completion). No participant was lost to follow-up, and no protocol deviations occurred during the study period. All participants",
+      "context_sha256": "180d169cc39a38a80ab834aed7412c5957316e6b3bb6f416527f3b5a5771eeea"
+    },
+    "PMID42194693_Q01": {
+      "mode": "coord_row",
+      "oracle_condition": "O3",
+      "comparison_scope": "c2_oracle_O3",
+      "tokenizer_backend": "tiktoken:cl100k_base",
+      "pmid": "42194693",
+      "pmcid": "PMC13207596",
+      "total_budget": 4096,
+      "actual_context_tokens": 518,
+      "actual_combined_prompt_tokens": 1307,
+      "chunks_selected": 4,
+      "delivered_blocks": [
+        {
+          "block_id": "title",
+          "modality": "text",
+          "short_ids": [],
+          "text": "[Title | PMIDPMC13207596] PMCPMC13207596 (Abstract + Results)"
+        },
+        {
+          "block_id": "c_44",
+          "modality": "table",
+          "short_ids": [
+            "t1",
+            "n1"
+          ],
+          "text": "[t1] Table 1: Pain values measured on the visual analog scale in the quadrants treated by the different LLLT-regimens (R1–R3) and placebo (P), at the given time points for the resting position of the mandible (i.e., spontaneous pain). r0: [0,0](th) | [0,1](th cs=5) VAS Values (Mean ± SEM) | [0,6](th) r4: [4,0] R3 | [4,1] 4.09 ± 1.22 | [4,2] 10.01 ± 3.23 | [4,3] 16.74 ± 4.20 | [4,4] 19.06 ± 3.99 | [4,5] 17.84 ± 4.16 | [4,6] 0.002 r5: [5,0] P | [5,1] 5.83 ± 1.87 |"
+        },
+        {
+          "block_id": "c_18",
+          "modality": "text",
+          "short_ids": [
+            "p18"
+          ],
+          "text": "The net sample size of the study initially involved n = 33 volunteers; however, n = 2 individuals (1-1 male and female, respectively) were excluded on the basis of consuming NSAIDs, other analgesic drugs, or local anesthetics following ES placement. Thus, n = 31 volunteers were included in the study, who provided the necessary information and informed consent to participate, and have fully documented their experienced pain intensity levels, according to instructions (as this is below the designated sample size, post-hoc power analysis revealed statistical power at 0.79 (79%))."
+        },
+        {
+          "block_id": "c_2",
+          "modality": "text",
+          "short_ids": [
+            "p3"
+          ],
+          "text": "[Body > Abstract | p3] [p3] Background: Effective pain management is crucial during orthodontic treatments with fixed appliances, to ensure adequate patient compliance and to avoid treatment discontinuation. Photobiomodulation approaches, including Low Level Laser Therapy (LLLT) has received substantial attention, due to its potential as an effective, non-pharmacological analgesic modality, however, evidence pertaining to its efficacy is controversial. Our present study aims to evaluate the efficacy of LLLT vs. placebo, following placement of orthodontic elastic separators (ESs) in adult patients treated with fixed orthodontic appliances. Methods: A randomized, double-blind, split-mouth study was carried out, where n = 31 volunteers (18 male and 13 female; aged between"
+        }
+      ],
+      "context_text": "[Title | PMIDPMC13207596] PMCPMC13207596 (Abstract + Results)\n\n[t1] Table 1: Pain values measured on the visual analog scale in the quadrants treated by the different LLLT-regimens (R1–R3) and placebo (P), at the given time points for the resting position of the mandible (i.e., spontaneous pain). r0: [0,0](th) | [0,1](th cs=5) VAS Values (Mean ± SEM) | [0,6](th) r4: [4,0] R3 | [4,1] 4.09 ± 1.22 | [4,2] 10.01 ± 3.23 | [4,3] 16.74 ± 4.20 | [4,4] 19.06 ± 3.99 | [4,5] 17.84 ± 4.16 | [4,6] 0.002 r5: [5,0] P | [5,1] 5.83 ± 1.87 |\n\nThe net sample size of the study initially involved n = 33 volunteers; however, n = 2 individuals (1-1 male and female, respectively) were excluded on the basis of consuming NSAIDs, other analgesic drugs, or local anesthetics following ES placement. Thus, n = 31 volunteers were included in the study, who provided the necessary information and informed consent to participate, and have fully documented their experienced pain intensity levels, according to instructions (as this is below the designated sample size, post-hoc power analysis revealed statistical power at 0.79 (79%)).\n\n[Body > Abstract | p3] [p3] Background: Effective pain management is crucial during orthodontic treatments with fixed appliances, to ensure adequate patient compliance and to avoid treatment discontinuation. Photobiomodulation approaches, including Low Level Laser Therapy (LLLT) has received substantial attention, due to its potential as an effective, non-pharmacological analgesic modality, however, evidence pertaining to its efficacy is controversial. Our present study aims to evaluate the efficacy of LLLT vs. placebo, following placement of orthodontic elastic separators (ESs) in adult patients treated with fixed orthodontic appliances. Methods: A randomized, double-blind, split-mouth study was carried out, where n = 31 volunteers (18 male and 13 female; aged between",
+      "context_sha256": "5d9918d05aac551107856873a5f231736a14c788fba8d3b4e1b46c0bec0e79a6"
+    },
+    "PMID42464006_Q01": {
+      "mode": "coord_row",
+      "oracle_condition": "O3",
+      "comparison_scope": "c2_oracle_O3",
+      "tokenizer_backend": "tiktoken:cl100k_base",
+      "pmid": "42464006",
+      "pmcid": "PMC13752649",
+      "total_budget": 4096,
+      "actual_context_tokens": 207,
+      "actual_combined_prompt_tokens": 1008,
+      "chunks_selected": 3,
+      "delivered_blocks": [
+        {
+          "block_id": "title",
+          "modality": "text",
+          "short_ids": [],
+          "text": "[Title | PMIDPMC13752649] PMCPMC13752649 (Abstract + Results)"
+        },
+        {
+          "block_id": "c_7",
+          "modality": "text",
+          "short_ids": [
+            "p7",
+            "p8"
+          ],
+          "text": "Using 3D models, the lingual surface of the mandible can be visualized in detail, enabling observation of the previously hidden lingual aspect of the fracture line [14]. These guides translate virtual osteotomy planning into intraoperative execution with high fidelity, potentially increasing accuracy, minimizing human error, and reducing mechanical torsion forces during splitting [15]."
+        },
+        {
+          "block_id": "c_2",
+          "modality": "text",
+          "short_ids": [
+            "p2"
+          ],
+          "text": "[Body > ABSTRACT > Methods | p2]\n[p2] Patients undergoing sagittal split osteotomy (SSO) were randomly assigned in a split-mouth design to receive mandibular osteotomy performed with a custom-made 3D surgical guide on one side and without a surgical guide on the contralateral side. The primary outcome was the postoperative lingual split scale (LSS) of the mandible. Secondary outcomes were lateral osteotomy end (LOE), assessed using postoperative CT-based evaluation, and intraoperative inferior alveolar nerve exposure (NE)."
+        }
+      ],
+      "context_text": "[Title | PMIDPMC13752649] PMCPMC13752649 (Abstract + Results)\n\nUsing 3D models, the lingual surface of the mandible can be visualized in detail, enabling observation of the previously hidden lingual aspect of the fracture line [14]. These guides translate virtual osteotomy planning into intraoperative execution with high fidelity, potentially increasing accuracy, minimizing human error, and reducing mechanical torsion forces during splitting [15].\n\n[Body > ABSTRACT > Methods | p2]\n[p2] Patients undergoing sagittal split osteotomy (SSO) were randomly assigned in a split-mouth design to receive mandibular osteotomy performed with a custom-made 3D surgical guide on one side and without a surgical guide on the contralateral side. The primary outcome was the postoperative lingual split scale (LSS) of the mandible. Secondary outcomes were lateral osteotomy end (LOE), assessed using postoperative CT-based evaluation, and intraoperative inferior alveolar nerve exposure (NE).",
+      "context_sha256": "7ab71d7ecd6150087a0366af080b0df7a38640cb6f4107913c552decafb17566"
+    }
+  }
+}

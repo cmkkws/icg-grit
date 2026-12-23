@@ -1,0 +1,44 @@
+{
+  "new": [
+    "PMID42464006_Q01",
+    "PMID41555111_Q01",
+    "PMID27418806_Q01",
+    "PMID42646217_Q01",
+    "PMID22815640_Q01",
+    "PMID42591458_Q01",
+    "PMID42081476_Q01",
+    "PMID25135812_Q01"
+  ],
+  "diagnostics": [
+    "PMID28815191_Q01",
+    "PMID16780595_Q01",
+    "PMID37605193_Q01",
+    "PMID37602610_Q01"
+  ],
+  "spec": {
+    "stage": 4,
+    "name": "R7-B-expanded",
+    "fmt": "L2-L3",
+    "ranker": "R7-B-expanded",
+    "budget": 8192,
+    "effort": "low",
+    "bundle": false
+  },
+  "dry": false,
+  "selection": "Dev35 non-figure-only, 4 R3 misses and 4 hits, prioritize >=6500 then SHA pilot-7b-v1",
+  "packing": "union of five rankings at depth 20, heads prioritized and protected; ignore legacy hits",
+  "baseline": "C:\\Users\\cmkkws\\Desktop\\DL_Visualizing\\research\\icg-clinical-numeric-attribution\\05_outputs\\exp_plan_v8\\live_20261219T203921_24e69638a5\\4_low\\predictions.jsonl",
+  "baseline_sha": "be49b1871056816d11470fa42e8d12a6fdcd69e1d4daf3efbfbaa91eac354b10",
+  "prior_sha": "6230d3e366739f4818f2a7c804a42bc28c5b261b07936a27bc0ebd6f494a59d2",
+  "versions": {
+    "ncbi/MedCPT-Query-Encoder": "d83a36cc6b8e3a5c5e9d9d6ba156808c1643dcbc",
+    "ncbi/MedCPT-Article-Encoder": "d05a736da4bb84ee4057b7f7999485be6ed85465",
+    "ncbi/MedCPT-Cross-Encoder": "71caf65d4927987813984f54c284405a13fcca49"
+  },
+  "code": {
+    "expanded.py": "85facb55af3171fb5158ae6539468c1a9065fd018e90300d8100f86f324abbf3",
+    "pilot.py": "15bc6786a0448e584107cf949d094ba363381048f64cb1138a5f205366ef4e19",
+    "search.py": "2f3824991db3ac4091e99b93303f3a85f1acd1ce212fc93b4176e7009492d94e",
+    "test_search.py": "d119d6d3cf16881eae271a14d0eefcfa66f888ad4be26003c639fdc7e43d2d92"
+  }
+}

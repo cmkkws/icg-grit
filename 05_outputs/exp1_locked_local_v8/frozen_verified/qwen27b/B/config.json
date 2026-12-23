@@ -1,0 +1,79 @@
+{
+  "model": "qwen27b",
+  "profile": {
+    "path": "C:\\Users\\cmkkws\\Desktop\\data_auto\\.local\\models\\Qwen3.8-27B-UD-IQ4_XS.gguf",
+    "size": 14352911264,
+    "sha256": "4b194b34ecec99fdfb74caef84445ccd01c987de87d96ae8ca50dc434b4b0a38",
+    "source": "model-comparison-v1/models.json#qwen27b",
+    "metadata": {
+      "name": "Qwen3.8-27B",
+      "architecture": "qwen35",
+      "tensors": 866,
+      "context": 262144,
+      "template_sha256": "12827f24b742ea4e80cdc12dbcf9622227056b9f797252a3149263d4f9aaadce",
+      "thinking_toggle": true,
+      "effort_in_template": true,
+      "template_chars": 9993
+    },
+    "reasoning": "low",
+    "server_args": [
+      "--model",
+      "C:\\Users\\cmkkws\\Desktop\\data_auto\\.local\\models\\Qwen3.8-27B-UD-IQ4_XS.gguf",
+      "--alias",
+      "qwen27b",
+      "--host",
+      "127.0.0.1",
+      "--parallel",
+      "1",
+      "--ctx-size",
+      "32768",
+      "--n-gpu-layers",
+      "999",
+      "--fit",
+      "off",
+      "--flash-attn",
+      "on",
+      "-lv",
+      "4",
+      "-ctk",
+      "q4_0",
+      "-ctv",
+      "q4_0",
+      "-b",
+      "128",
+      "-ub",
+      "64",
+      "--reasoning",
+      "on",
+      "--reasoning-budget",
+      "-1",
+      "--no-context-shift",
+      "--reasoning-format",
+      "deepseek",
+      "--reasoning-effort",
+      "low"
+    ],
+    "request_options": {
+      "model": "qwen27b",
+      "temperature": 0,
+      "seed": 42,
+      "max_tokens": 4096,
+      "stream": false,
+      "chat_template_kwargs": {
+        "enable_thinking": true
+      },
+      "reasoning_effort": "low"
+    }
+  },
+  "condition": {
+    "stage": 5,
+    "name": "bundle",
+    "fmt": "L2-L3",
+    "ranker": "R3",
+    "budget": 8192,
+    "effort": "low",
+    "bundle": true
+  },
+  "dry": false,
+  "allow_sd_derivation": false
+}

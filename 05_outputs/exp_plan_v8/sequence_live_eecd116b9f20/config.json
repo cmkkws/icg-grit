@@ -1,0 +1,16 @@
+{
+  "dry_run": false,
+  "parent": "live_20261219T011847_bb5a8a7c3e",
+  "model": "Qwen3.8-27B-UD-IQ4_XS",
+  "format": "L2-L3",
+  "priority": [
+    "max mean(Yun Official EM, ICG Strict EM)",
+    "min ICG CAER (undefined last)",
+    "min failures",
+    "min total input + output tokens",
+    "plan order"
+  ],
+  "exploratory_cross": true,
+  "pid": 2196,
+  "resume_r0": "live_20261219T091356_d5522c37ab"
+}

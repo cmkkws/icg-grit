@@ -1,0 +1,46 @@
+{
+  "status": "COMPLETED",
+  "split": "dev_54",
+  "model_profile": "qwen27b",
+  "input_format": "plain_md_matched",
+  "incomplete_or_failed_entries": [],
+  "summary_by_condition": {
+    "consort2017_pure": {
+      "accuracy": 0.851852,
+      "accuracy_str": "46/54",
+      "cohens_kappa": 0.7934,
+      "gold_supported_macro_f1": 0.624192,
+      "union_macro_f1": 0.624192,
+      "quote_grounded_rate": 0.944444,
+      "internal_inconsistency_count": 4,
+      "boundary_ambiguity_count": 36,
+      "valid_structure_count": 54,
+      "transport_ok_count": 54
+    },
+    "consort2017_icg_policy": {
+      "accuracy": 0.740741,
+      "accuracy_str": "40/54",
+      "cohens_kappa": 0.643732,
+      "gold_supported_macro_f1": 0.49933,
+      "union_macro_f1": 0.49933,
+      "quote_grounded_rate": 0.87037,
+      "internal_inconsistency_count": 1,
+      "boundary_ambiguity_count": 24,
+      "valid_structure_count": 54,
+      "transport_ok_count": 54
+    },
+    "consort2017_icg6": {
+      "accuracy": 0.814815,
+      "accuracy_str": "44/54",
+      "cohens_kappa": 0.745042,
+      "gold_supported_macro_f1": 0.603963,
+      "union_macro_f1": 0.517682,
+      "quote_grounded_rate": 0.907407,
+      "internal_inconsistency_count": 0,
+      "boundary_ambiguity_count": 20,
+      "valid_structure_count": 53,
+      "transport_ok_count": 54
+    }
+  },
+  "report_md": "C:\\Users\\cmkkws\\Desktop\\DL_Visualizing\\research\\icg-clinical-numeric-attribution\\outputs\\icg-v7-benchmark-20261214\\consort2017-unit-audit\\consort2017_unit_audit_report_qwen27b_plain_md_matched.md"
+}

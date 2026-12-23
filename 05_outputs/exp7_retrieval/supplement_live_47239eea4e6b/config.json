@@ -1,0 +1,70 @@
+{
+  "dry": false,
+  "ids": [
+    "PMID42464006_Q01",
+    "PMID41555111_Q01",
+    "PMID27418806_Q01",
+    "PMID42646217_Q01",
+    "PMID22815640_Q01",
+    "PMID42591458_Q01",
+    "PMID42081476_Q01",
+    "PMID25135812_Q01",
+    "PMID28815191_Q01",
+    "PMID16780595_Q01",
+    "PMID37605193_Q01",
+    "PMID37602610_Q01"
+  ],
+  "spec": {
+    "stage": 4,
+    "name": "unit_pilot",
+    "fmt": "L2-L3",
+    "ranker": "R3",
+    "budget": 8192,
+    "effort": "low",
+    "bundle": false
+  },
+  "options": {
+    "model": "qwen27b",
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false,
+    "chat_template_kwargs": {
+      "enable_thinking": true
+    },
+    "reasoning_effort": "low"
+  },
+  "ctx": 32768,
+  "limits": [
+    8192,
+    10240
+  ],
+  "definitions": "Aggregation codebook for the reported outcome: patient = a person or a patient-level summary including an average within each patient; eye = an individual study eye; tooth = a natural tooth; site = an implant, periodontal pocket, socket, eyelid or other anatomical site; quadrant = a dental quadrant; other = a restoration, procedure, trainee or another known entity outside these classes. Use unknown if unclear.",
+  "definitions_outside_budget": true,
+  "baseline": "C:\\Users\\cmkkws\\Desktop\\DL_Visualizing\\research\\icg-clinical-numeric-attribution\\05_outputs\\exp_plan_v8\\live_20261219T203921_24e69638a5\\4_low\\predictions.jsonl",
+  "baseline_sha": "be49b1871056816d11470fa42e8d12a6fdcd69e1d4daf3efbfbaa91eac354b10",
+  "definitions_source": "C:\\Users\\cmkkws\\Desktop\\DL_Visualizing\\research\\icg-clinical-numeric-attribution\\05_outputs\\exp7_retrieval\\unit_live_005218c72732\\predictions.jsonl",
+  "definitions_sha": "37c13b7977488f24061d9d5638a48adddf482363c85c606ff83f33fd7e8407da",
+  "ranking_dir": "C:\\Users\\cmkkws\\Desktop\\DL_Visualizing\\research\\icg-clinical-numeric-attribution\\05_outputs\\exp7_retrieval\\expanded_live_df7933f6dc17",
+  "rank_sha": {
+    "PMID42464006_Q01": "a14675283de1fd13453c85b4df1736dc11eb98821c9aaa163ae53222a1f5b57d",
+    "PMID41555111_Q01": "7964c262e3e4da46ef47665b461569e67cb1a7df17072cb4ddd2f949d473cb1a",
+    "PMID27418806_Q01": "3d73d8c58b4ceb353ce80456cda8732ec0af2dcf838365071386a1bf0b52ece4",
+    "PMID42646217_Q01": "e68214f34378af0a3f73db26c35d3c9328afb539d64dcb8d53b735fd39f52e66",
+    "PMID22815640_Q01": "9f0ade97412b50b61688ba850351895ef1d1b1f2aaf19e05c50769e732f9458b",
+    "PMID42591458_Q01": "993ca9349673725a9db259f036a88db7ddb8055f3ba6a81cd32c059391a47c6d",
+    "PMID42081476_Q01": "e09bd155201bc6a7554dbc7e7fb2b07ca0acd8f689a2fb23be5aaff4a6c9b7c1",
+    "PMID25135812_Q01": "f1e5862333824a710e79ac6d5dd8bba0d70ba2ce1c80a617d0fef58047f7c279",
+    "PMID28815191_Q01": "1b8c2228642f2f912636e33c09b9a1f71e630f8cae34e60a08a19ab7a0374595",
+    "PMID16780595_Q01": "130feb95332cc64ecc787203bd11d45b844e7bb17a234c62d4b4af2011e3b181",
+    "PMID37605193_Q01": "9128ba56d4c288ce2bdef00b07c3e75300b6044656d8231b4d6e72d1c2e8f56f",
+    "PMID37602610_Q01": "c3b46a35c37c6826207466011576ca4449f7949cfa4e9b182b110106d648ca97"
+  },
+  "code_sha": "033bb10c2d7b1353cec580c9bd330f505ff43197f17d44e22db3a8e788907dea",
+  "arms": {
+    "A": "R3",
+    "B": "supplement",
+    "C": "R3+defs",
+    "D": "supplement+defs"
+  }
+}

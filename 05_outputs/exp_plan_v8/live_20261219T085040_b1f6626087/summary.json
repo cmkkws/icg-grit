@@ -1,0 +1,4248 @@
+{
+  "lineage": [
+    {
+      "id": "live_20261219T011847_bb5a8a7c3e",
+      "sha256": "d470f7d589976ec6c7d99efea60a4d47198bff54450cc6c2075fc4a5a095c972",
+      "files": {
+        "config.json": "ef9bf797e47dcb8c3ce8153a34d07799d8feb868d16bb55bbb5b050425f06d23",
+        "2_L0": "757d69b2e7edc24301e44dad59f4b44bc6347fbde57b10caac991d858ed5a2bb",
+        "2_L2-L3": "af9c534045e44236c73557dd11c06efd14388e09dc74af4611347493bc6e82b9",
+        "2_L4": "2e9f3ab58559f55aed314aa24f7e5236279dcb1ed40388176a1bc35707760bec",
+        "2_LOO-4": "436180ba53b2df83cf4f0b7f18d40c51b2708f0073d1e08ecdab546e156bf60d",
+        "2_L4-Compact": "c5edb087d69d6256b0c9cf603753b3c89cfac8c7ef69f92da4dbc9d8ba9e7ee3",
+        "2_Coord-Row": "0942a0fdc23c2d04c79c9fcc8cbe617e995b389e002e20309e40b0932600ef8d"
+      },
+      "parent": null
+    }
+  ],
+  "warnings": [],
+  "full_l4_overflow": 25,
+  "recovery": {
+    "source": "live_20261219T072329_a665c8ea93",
+    "checkpoint_sha256": "19287a34e01dcd86e525292f101727da64785d1e3e5e62182859cf09247aed45",
+    "verified": 95,
+    "reused": 95
+  },
+  "revision": 2,
+  "tokenizer_path": "C:\\Users\\cmkkws\\.cache\\huggingface\\hub\\models--Qwen--Qwen3-Embedding-0.6B\\snapshots\\97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3\\tokenizer.json",
+  "model": "Qwen3.8-27B-UD-IQ4_XS",
+  "dry_run": false,
+  "selected": {
+    "F_STAR": "L2-L3",
+    "R_STAR": null,
+    "BUDGET_STAR": null,
+    "THINKING_STAR": "low",
+    "EXP2_INPUT_MODE": "full"
+  },
+  "effective": {
+    "F_STAR": "L2-L3",
+    "R_STAR": null,
+    "BUDGET_STAR": null,
+    "THINKING_STAR": "low",
+    "EXP2_INPUT_MODE": "full"
+  },
+  "exp2_input_mode": "full",
+  "full_run": "live_20261219T011847_bb5a8a7c3e",
+  "allow_sd_derivation": false,
+  "ctx_size": 32768,
+  "max_tokens": 4096,
+  "data": {
+    "icg_dev_54.json": "dd5ac84d63c7c84e9afa8b1af796e31ed5f96e3780cb5d4404389a87412aaddb",
+    "cases.json": "f2fde95b2db179ffda94339867aa9ba1cf3b7cb3fab59640674242a648b21a09",
+    "yun.jsonl": "1eb9caea8533214ca951d249a9a613c1767ac732990a58500f75970ad1de92bb",
+    "xml": "89fb932e5665cbc32ca108737efc67949209b24b7763f00da2a461744157770f",
+    "tokenizer": "def76fb086971c7867b829c23a26261e38d9d74e02139253b38aeb9df8b4b50a"
+  },
+  "modules": {
+    "attribution-eval-v1/eval_dense_rerank.py": "ee2179908e181653cbde05239391bbb85593760546391de45f6c68b5c21b3544",
+    "attribution-eval-v1/eval_retrieval.py": "aac21a3c31f9811b8039a35d8db2ca22a5c91c8961d287625de315fb95ce785d",
+    "attribution-eval-v1/rag_pipeline.py": "1f65f9441ce5a6c698580d5475aee2deb469717e5be63ff919c2ecab619f702a",
+    "attribution-eval-v1/yun-reproduction/eval_yun66.py": "57438fc774f400ae72f117261d4fab3ca03319381b517ff73518f94b0e821973",
+    "evidence-linker-v1/audit_serialization_reference.py": "8405ee9927cb91a37fdabbe2996c12cfc376d5694a1bd806a21eea58ecb7efd7",
+    "evidence-linker-v1/canonical_normalizer.py": "b5b919701b1ef807f0e742234ab7dab38032da4db597d1fd43ecfd1d8dfee7e6",
+    "evidence-linker-v1/eval_yun656_subtable_3way.py": "0ce4231cefa702337d7c0c1b912999d83886cefe75343207c6b97f24a57cdd06",
+    "evidence-linker-v1/eval_yun66_linked.py": "4d999715636a0202c6dfc80261a182f0c9ad30a1ecf63da519e191e8ecf13ada",
+    "evidence-linker-v1/exp_plan_v8/checks.py": "0b7f5ca024c703f7bc31e9267ae2b346606cc893f31c66fc7fe33d83bf6795ae",
+    "evidence-linker-v1/exp_plan_v8/evidence_adapter.py": "0a0c5c309439b8f9abdc05a4591ebd28eff6966196ae8a1f62f19f75bf5e4b73",
+    "evidence-linker-v1/exp_plan_v8/exp_config.py": "dfd88b1ded4de62b07d8bb272e77e1c5d23a35a5fc61926d21f1549237596cf1",
+    "evidence-linker-v1/exp_plan_v8/inference.py": "354da10eb6230f70ef00c83ae3380e132317bc67b5e9913ca305585880c05790",
+    "evidence-linker-v1/exp_plan_v8/lineage.py": "9d17564f0bd667541268a26f582004e7ce85a28751359313193a03c985902ef4",
+    "evidence-linker-v1/exp_plan_v8/metrics.py": "15837405fcd2a83d05c979700ada6ecff047d5f29162e585282f9ae054079039",
+    "evidence-linker-v1/exp_plan_v8/retrieval.py": "266ced72b3dc556bcf7b2db86013499e64686d3e62c44b2df875d69368401470",
+    "evidence-linker-v1/exp_plan_v8/rules.py": "f45ecba0b3744daf52d3dd1962e75ded0e11d0a9740f6d2dc1e30c20e3aed301",
+    "evidence-linker-v1/exp_plan_v8/run.py": "36585672065730ac3201817069cc818c1c6e4bb4d7624732bdafc6df70c4d4e0",
+    "evidence-linker-v1/exp_plan_v8/sources.py": "6b0fbb009f98385bed6352d317d5e8977f024cad8ab5bdd4cb4b9aaafa8802ee",
+    "evidence-linker-v1/exp_plan_v8/test_plan.py": "2d833a5e6cea6273c50be7b6a1f914a529d89b38bbb81fdf4e5284f7fde27d59",
+    "evidence-linker-v1/grounded_extractor.py": "50168ee0c9c0a49e28a81c794b9c34155a1e5073f4200e00369a0baa42deafc2",
+    "evidence-linker-v1/grounded_guards.py": "381b4cbf10b66d1500ded5eb8754bfcad9149dd87497180090e5e34e908eb3f9",
+    "evidence-linker-v1/icg_v7_adapter.py": "0871753c8faabba4f0e8f9ec56b42d79e52111cfdf6ccc8649bb74a311f3fcb5",
+    "evidence-linker-v1/icg_v7_refinement.py": "962dffbba6c53f7bbd955a9ceec3d5dafd7bb45a98231cdcb628e51f7c7562ad",
+    "evidence-linker-v1/icg_v7_schema.py": "2d2996b4de29cb996f93c196296caa209fd990c8a7c66f685870a4aa8b74ff06",
+    "evidence-linker-v1/icg_v7_scorer.py": "79ff8f6a023beb464d5aa1183c31d47759a4f78956aa9f3f8ed14683e511ea7d",
+    "evidence-linker-v1/quote_repair.py": "a15ce5d78ea0ec7a8d124439562b75a65378f83f86f85051c1a820f8e1eb5ec8",
+    "evidence-linker-v1/refinement_evidence.py": "cf4af67bd72ca0258104e084e50bd4390e0cbb8d58eb1f67a2cd479ced72dd36",
+    "evidence-linker-v1/sd_arithmetic.py": "bb5cbb6173a8e21d3724079e328fb70e70847d61a349435f9080d9222cdeea9a",
+    "evidence-linker-v1/stage12_pipeline.py": "4acb00e59b500a4baca9381669970a113ac52cda572985d5a8eb5d78afe5cedc",
+    "evidence-linker-v1/yun_link_helpers.py": "80fa9f8b89bcf9919d35e94c9cefbc11bf44c08880a639bd995e7c4d011e6383",
+    "model-comparison-v1/retrieval_runner.py": "554b5d42bfefc890256953c7a430203f0736ed1069519b6a777a6b73bf699c8c",
+    "model-comparison-v1/run_pipeline.py": "258e3e49e6fc7870dfc8821e66011ccb8d897fabc00d0227977f4e1927e17126",
+    "yun-2024/upstream/evaluation/evaluate_output.py": "d9ac82a9e6f07c0ebcb2bc7d728c8de7692f18e75ab2b8526fb66dd6728e6e08"
+  },
+  "token_counter": "llama.cpp prompt/usage, offline Qwen3 BPE for tables",
+  "packing": "stage12_pipeline.pack_context_v2, protected design, row pruning, whole-chunk budget check",
+  "scope": "Full L0 prose and figure captions without table wraps, titles, cells or notes.",
+  "benchmarks": {
+    "yun": "Dev-66",
+    "icg": "Dev-54"
+  },
+  "conditions": {
+    "2_No-Table": {
+      "yun": {
+        "n": 66,
+        "dry_run": false,
+        "scores": {
+          "official_em": {
+            "correct": 29,
+            "n": 66,
+            "rate": 0.439394
+          },
+          "direct_em": {
+            "correct": 29,
+            "n": 66,
+            "rate": 0.439394
+          }
+        },
+        "context_changes": {},
+        "cost": {
+          "required_input_tokens": {
+            "n": 66,
+            "mean": 2461.515,
+            "median": 2230.0,
+            "p90": 3722,
+            "max": 11446
+          },
+          "sent_input_tokens": {
+            "n": 66,
+            "mean": 0,
+            "median": 0.0,
+            "p90": 0,
+            "max": 0
+          },
+          "standalone_input_tokens": {
+            "n": 66,
+            "mean": 2461.515,
+            "median": 2230.0,
+            "p90": 3722,
+            "max": 11446
+          },
+          "sent_output_tokens": {
+            "n": 66,
+            "mean": 0,
+            "median": 0.0,
+            "p90": 0,
+            "max": 0
+          },
+          "secondary_input_tokens": {
+            "n": 66,
+            "mean": 0,
+            "median": 0.0,
+            "p90": 0,
+            "max": 0
+          },
+          "secondary_output_tokens": {
+            "n": 66,
+            "mean": 0,
+            "median": 0.0,
+            "p90": 0,
+            "max": 0
+          },
+          "elapsed_per_question": {
+            "n": 66,
+            "mean": 0,
+            "median": 0.0,
+            "p90": 0,
+            "max": 0
+          },
+          "standalone_elapsed_sec": {
+            "n": 66,
+            "mean": 15.542,
+            "median": 12.8045,
+            "p90": 26.968,
+            "max": 64.359
+          },
+          "actual_calls": {
+            "n": 66,
+            "mean": 0,
+            "median": 0.0,
+            "p90": 0,
+            "max": 0
+          },
+          "answer_tokens": {
+            "n": 66,
+            "mean": 53.53,
+            "median": 55.0,
+            "p90": 66,
+            "max": 77
+          },
+          "elapsed_per_call": {
+            "n": 0,
+            "mean": null,
+            "median": null,
+            "p90": null,
+            "max": null
+          },
+          "actual_call_count": 0,
+          "rules": {
+            "triggered": {},
+            "decisions": {},
+            "quote_repairs": 0
+          },
+          "rule_requests": {}
+        },
+        "table_tokens": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "p90": null,
+          "max": null
+        },
+        "table_tokens_per_question": {
+          "n": 66,
+          "mean": 0,
+          "median": 0.0,
+          "p90": 0,
+          "max": 0
+        },
+        "table_l4_ratio_pct": 0.0,
+        "table_saving_pct": 100.0,
+        "input_tokens": {
+          "n": 66,
+          "mean": 2461.515,
+          "median": 2230.0,
+          "p90": 3722,
+          "max": 11446
+        },
+        "total_input_tokens": {
+          "n": 66,
+          "mean": 2461.515,
+          "median": 2230.0,
+          "p90": 3722,
+          "max": 11446
+        },
+        "output_tokens": {
+          "n": 66,
+          "mean": 581.833,
+          "median": 430.0,
+          "p90": 1110,
+          "max": 2663
+        },
+        "reasoning_tokens": {
+          "n": 66,
+          "mean": 528.303,
+          "median": 381.0,
+          "p90": 1069,
+          "max": 2623
+        },
+        "elapsed_sec": {
+          "n": 66,
+          "mean": 15.542,
+          "median": 12.8045,
+          "p90": 26.968,
+          "max": 64.359
+        },
+        "overflow": 0,
+        "overflow_calls": 0,
+        "secondary_failures": 0,
+        "input_missing": 0,
+        "failures": 0,
+        "truncated": 0,
+        "truncated_calls": 0,
+        "failed_calls": 0,
+        "status_counts": {
+          "ok": 66
+        },
+        "paired": {
+          "2_L0": {
+            "official_em": {
+              "gains": 5,
+              "losses": 11,
+              "gain_ids": [
+                "B_378",
+                "C_356",
+                "C_268",
+                "C_393",
+                "C_608"
+              ],
+              "loss_ids": [
+                "B_131",
+                "B_537",
+                "B_45",
+                "B_46",
+                "B_270",
+                "C_646",
+                "C_414",
+                "C_24",
+                "C_670",
+                "C_311",
+                "C_490"
+              ]
+            },
+            "direct_em": {
+              "gains": 5,
+              "losses": 12,
+              "gain_ids": [
+                "B_378",
+                "C_356",
+                "C_268",
+                "C_393",
+                "C_608"
+              ],
+              "loss_ids": [
+                "B_131",
+                "B_537",
+                "B_45",
+                "B_46",
+                "B_270",
+                "C_390",
+                "C_646",
+                "C_414",
+                "C_24",
+                "C_670",
+                "C_311",
+                "C_490"
+              ]
+            }
+          }
+        },
+        "unchanged_ids": [
+          "C_563",
+          "C_530"
+        ]
+      },
+      "icg": {
+        "n": 54,
+        "dry_run": false,
+        "scores": {
+          "strict_em": {
+            "correct": 16,
+            "n": 54,
+            "rate": 0.296296
+          },
+          "practical_em": {
+            "correct": 19,
+            "n": 54,
+            "rate": 0.351852
+          },
+          "caer": 0.304348,
+          "caer_count": "7/23",
+          "caer_eligible_n": 23
+        },
+        "context_changes": {},
+        "cost": {
+          "required_input_tokens": {
+            "n": 54,
+            "mean": 2346.593,
+            "median": 2157.5,
+            "p90": 3461,
+            "max": 5016
+          },
+          "sent_input_tokens": {
+            "n": 54,
+            "mean": 1150.815,
+            "median": 0.0,
+            "p90": 2961,
+            "max": 5016
+          },
+          "standalone_input_tokens": {
+            "n": 54,
+            "mean": 2346.593,
+            "median": 2157.5,
+            "p90": 3461,
+            "max": 5016
+          },
+          "sent_output_tokens": {
+            "n": 54,
+            "mean": 690.648,
+            "median": 0.0,
+            "p90": 1785,
+            "max": 3174
+          },
+          "secondary_input_tokens": {
+            "n": 54,
+            "mean": 0,
+            "median": 0.0,
+            "p90": 0,
+            "max": 0
+          },
+          "secondary_output_tokens": {
+            "n": 54,
+            "mean": 0,
+            "median": 0.0,
+            "p90": 0,
+            "max": 0
+          },
+          "elapsed_per_question": {
+            "n": 54,
+            "mean": 17.564,
+            "median": 0.0,
+            "p90": 44.906,
+            "max": 78.468
+          },
+          "standalone_elapsed_sec": {
+            "n": 54,
+            "mean": 37.43,
+            "median": 34.6175,
+            "p90": 53.281,
+            "max": 89.844
+          },
+          "actual_calls": {
+            "n": 54,
+            "mean": 0.463,
+            "median": 0.0,
+            "p90": 1,
+            "max": 1
+          },
+          "answer_tokens": {
+            "n": 54,
+            "mean": 485.333,
+            "median": 501.5,
+            "p90": 684,
+            "max": 842
+          },
+          "elapsed_per_call": {
+            "n": 25,
+            "mean": 37.939,
+            "median": 35.0,
+            "p90": 53.281,
+            "max": 78.468
+          },
+          "actual_call_count": 25,
+          "rules": {
+            "triggered": {},
+            "decisions": {},
+            "quote_repairs": 0
+          },
+          "rule_requests": {}
+        },
+        "table_tokens": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "p90": null,
+          "max": null
+        },
+        "table_tokens_per_question": {
+          "n": 54,
+          "mean": 0,
+          "median": 0.0,
+          "p90": 0,
+          "max": 0
+        },
+        "table_l4_ratio_pct": 0.0,
+        "table_saving_pct": 100.0,
+        "input_tokens": {
+          "n": 54,
+          "mean": 2346.593,
+          "median": 2157.5,
+          "p90": 3461,
+          "max": 5016
+        },
+        "total_input_tokens": {
+          "n": 54,
+          "mean": 2346.593,
+          "median": 2157.5,
+          "p90": 3461,
+          "max": 5016
+        },
+        "output_tokens": {
+          "n": 54,
+          "mean": 1489.222,
+          "median": 1364.5,
+          "p90": 2178,
+          "max": 3713
+        },
+        "reasoning_tokens": {
+          "n": 54,
+          "mean": 1003.889,
+          "median": 849.5,
+          "p90": 1496,
+          "max": 3251
+        },
+        "elapsed_sec": {
+          "n": 54,
+          "mean": 37.43,
+          "median": 34.6175,
+          "p90": 53.281,
+          "max": 89.844
+        },
+        "overflow": 0,
+        "overflow_calls": 0,
+        "secondary_failures": 0,
+        "input_missing": 0,
+        "failures": 0,
+        "truncated": 0,
+        "truncated_calls": 0,
+        "failed_calls": 0,
+        "status_counts": {
+          "ok": 54
+        },
+        "paired": {
+          "2_L0": {
+            "strict_em": {
+              "gains": 3,
+              "losses": 9,
+              "gain_ids": [
+                "PMID43017259_Q01",
+                "PMID26941513_Q01",
+                "PMID41334295_Q01"
+              ],
+              "loss_ids": [
+                "PMID31531367_Q01",
+                "PMID36339386_Q01",
+                "PMID32342053_Q01",
+                "PMID42081476_Q01",
+                "PMID26869754_Q01",
+                "PMID42412283_Q01",
+                "PMID24212838_Q01",
+                "PMID16780595_Q01",
+                "PMID33262569_Q01"
+              ]
+            },
+            "practical_em": {
+              "gains": 3,
+              "losses": 11,
+              "gain_ids": [
+                "PMID43017259_Q01",
+                "PMID26941513_Q01",
+                "PMID42464006_Q01"
+              ],
+              "loss_ids": [
+                "PMID31531367_Q01",
+                "PMID42194693_Q01",
+                "PMID36339386_Q01",
+                "PMID32545223_Q01",
+                "PMID32342053_Q01",
+                "PMID42081476_Q01",
+                "PMID26869754_Q01",
+                "PMID42412283_Q01",
+                "PMID24212838_Q01",
+                "PMID16780595_Q01",
+                "PMID33262569_Q01"
+              ]
+            },
+            "common_numeric_caer": {
+              "n": 22,
+              "ids": [
+                "PMID41585985_Q01",
+                "PMID42591458_Q01",
+                "PMID43017259_Q01",
+                "PMID42646217_Q01",
+                "PMID26941513_Q01",
+                "PMID38863249_Q01",
+                "PMID31849400_Q01",
+                "PMID26869754_Q01",
+                "PMID32764861_Q01",
+                "PMID37602610_Q01",
+                "PMID27486301_Q01",
+                "PMID40212934_Q01",
+                "PMID27239584_Q01",
+                "PMID35468752_Q01",
+                "PMID37882099_Q01",
+                "PMID41362233_Q01",
+                "PMID25999691_Q01",
+                "PMID22815640_Q01",
+                "PMID28299001_Q01",
+                "PMID27239583_Q01",
+                "PMID25135812_Q01",
+                "PMID25630007_Q01"
+              ],
+              "baseline": {
+                "errors": 8,
+                "rate": 0.36363636363636365
+              },
+              "current": {
+                "errors": 7,
+                "rate": 0.3181818181818182
+              }
+            }
+          }
+        },
+        "unchanged_ids": [
+          "PMID33169543_Q01",
+          "PMID27486301_Q01"
+        ]
+      }
+    }
+  },
+  "full_comparison": {
+    "yun": {
+      "all": {
+        "n": 66,
+        "ids": [
+          "B_132",
+          "B_43",
+          "B_652",
+          "B_131",
+          "B_537",
+          "B_15",
+          "B_339",
+          "B_45",
+          "B_376",
+          "B_46",
+          "B_270",
+          "B_624",
+          "B_495",
+          "B_378",
+          "B_87",
+          "B_400",
+          "B_621",
+          "C_216",
+          "C_446",
+          "C_144",
+          "C_676",
+          "C_356",
+          "C_390",
+          "C_136",
+          "C_646",
+          "C_394",
+          "C_640",
+          "C_268",
+          "C_443",
+          "C_309",
+          "C_287",
+          "C_171",
+          "C_563",
+          "C_34",
+          "C_202",
+          "C_157",
+          "C_449",
+          "C_421",
+          "C_97",
+          "C_688",
+          "C_414",
+          "C_580",
+          "C_532",
+          "C_393",
+          "C_470",
+          "C_24",
+          "C_314",
+          "C_670",
+          "C_162",
+          "C_147",
+          "C_321",
+          "C_649",
+          "C_596",
+          "C_530",
+          "C_183",
+          "C_311",
+          "C_519",
+          "C_52",
+          "C_115",
+          "C_608",
+          "C_657",
+          "C_453",
+          "C_175",
+          "C_96",
+          "C_209",
+          "C_490"
+        ],
+        "formats": {
+          "2_No-Table": {
+            "scores": {
+              "official_em": {
+                "correct": 29,
+                "n": 66,
+                "rate": 0.439394
+              },
+              "direct_em": {
+                "correct": 29,
+                "n": 66,
+                "rate": 0.439394
+              }
+            },
+            "status": {
+              "ok": 66
+            },
+            "paired": {
+              "2_L0": {
+                "official_em": {
+                  "gains": 5,
+                  "losses": 11,
+                  "gain_ids": [
+                    "B_378",
+                    "C_356",
+                    "C_268",
+                    "C_393",
+                    "C_608"
+                  ],
+                  "loss_ids": [
+                    "B_131",
+                    "B_537",
+                    "B_45",
+                    "B_46",
+                    "B_270",
+                    "C_646",
+                    "C_414",
+                    "C_24",
+                    "C_670",
+                    "C_311",
+                    "C_490"
+                  ]
+                },
+                "direct_em": {
+                  "gains": 5,
+                  "losses": 12,
+                  "gain_ids": [
+                    "B_378",
+                    "C_356",
+                    "C_268",
+                    "C_393",
+                    "C_608"
+                  ],
+                  "loss_ids": [
+                    "B_131",
+                    "B_537",
+                    "B_45",
+                    "B_46",
+                    "B_270",
+                    "C_390",
+                    "C_646",
+                    "C_414",
+                    "C_24",
+                    "C_670",
+                    "C_311",
+                    "C_490"
+                  ]
+                }
+              },
+              "2_L4": {
+                "official_em": {
+                  "gains": 8,
+                  "losses": 10,
+                  "gain_ids": [
+                    "B_15",
+                    "B_376",
+                    "B_378",
+                    "C_136",
+                    "C_268",
+                    "C_171",
+                    "C_596",
+                    "C_183"
+                  ],
+                  "loss_ids": [
+                    "B_537",
+                    "B_45",
+                    "B_46",
+                    "B_270",
+                    "C_646",
+                    "C_394",
+                    "C_309",
+                    "C_414",
+                    "C_24",
+                    "C_311"
+                  ]
+                },
+                "direct_em": {
+                  "gains": 8,
+                  "losses": 11,
+                  "gain_ids": [
+                    "B_15",
+                    "B_376",
+                    "B_378",
+                    "C_136",
+                    "C_268",
+                    "C_171",
+                    "C_596",
+                    "C_183"
+                  ],
+                  "loss_ids": [
+                    "B_537",
+                    "B_45",
+                    "B_46",
+                    "B_270",
+                    "C_390",
+                    "C_646",
+                    "C_394",
+                    "C_309",
+                    "C_414",
+                    "C_24",
+                    "C_311"
+                  ]
+                }
+              }
+            }
+          },
+          "2_L0": {
+            "scores": {
+              "official_em": {
+                "correct": 35,
+                "n": 66,
+                "rate": 0.530303
+              },
+              "direct_em": {
+                "correct": 36,
+                "n": 66,
+                "rate": 0.545455
+              }
+            },
+            "status": {
+              "ok": 66
+            },
+            "paired": {
+              "2_L0": {
+                "official_em": {
+                  "gains": 0,
+                  "losses": 0,
+                  "gain_ids": [],
+                  "loss_ids": []
+                },
+                "direct_em": {
+                  "gains": 0,
+                  "losses": 0,
+                  "gain_ids": [],
+                  "loss_ids": []
+                }
+              },
+              "2_L4": {
+                "official_em": {
+                  "gains": 9,
+                  "losses": 5,
+                  "gain_ids": [
+                    "B_131",
+                    "B_15",
+                    "B_376",
+                    "C_136",
+                    "C_171",
+                    "C_670",
+                    "C_596",
+                    "C_183",
+                    "C_490"
+                  ],
+                  "loss_ids": [
+                    "C_356",
+                    "C_394",
+                    "C_309",
+                    "C_393",
+                    "C_608"
+                  ]
+                },
+                "direct_em": {
+                  "gains": 9,
+                  "losses": 5,
+                  "gain_ids": [
+                    "B_131",
+                    "B_15",
+                    "B_376",
+                    "C_136",
+                    "C_171",
+                    "C_670",
+                    "C_596",
+                    "C_183",
+                    "C_490"
+                  ],
+                  "loss_ids": [
+                    "C_356",
+                    "C_394",
+                    "C_309",
+                    "C_393",
+                    "C_608"
+                  ]
+                }
+              }
+            }
+          },
+          "2_L2-L3": {
+            "scores": {
+              "official_em": {
+                "correct": 36,
+                "n": 66,
+                "rate": 0.545455
+              },
+              "direct_em": {
+                "correct": 37,
+                "n": 66,
+                "rate": 0.560606
+              }
+            },
+            "status": {
+              "ok": 66
+            },
+            "paired": {
+              "2_L0": {
+                "official_em": {
+                  "gains": 4,
+                  "losses": 3,
+                  "gain_ids": [
+                    "B_132",
+                    "C_356",
+                    "C_394",
+                    "C_393"
+                  ],
+                  "loss_ids": [
+                    "B_376",
+                    "C_596",
+                    "C_490"
+                  ]
+                },
+                "direct_em": {
+                  "gains": 4,
+                  "losses": 3,
+                  "gain_ids": [
+                    "B_132",
+                    "C_356",
+                    "C_394",
+                    "C_393"
+                  ],
+                  "loss_ids": [
+                    "B_376",
+                    "C_596",
+                    "C_490"
+                  ]
+                }
+              },
+              "2_L4": {
+                "official_em": {
+                  "gains": 7,
+                  "losses": 2,
+                  "gain_ids": [
+                    "B_132",
+                    "B_131",
+                    "B_15",
+                    "C_136",
+                    "C_171",
+                    "C_670",
+                    "C_183"
+                  ],
+                  "loss_ids": [
+                    "C_309",
+                    "C_608"
+                  ]
+                },
+                "direct_em": {
+                  "gains": 7,
+                  "losses": 2,
+                  "gain_ids": [
+                    "B_132",
+                    "B_131",
+                    "B_15",
+                    "C_136",
+                    "C_171",
+                    "C_670",
+                    "C_183"
+                  ],
+                  "loss_ids": [
+                    "C_309",
+                    "C_608"
+                  ]
+                }
+              }
+            }
+          },
+          "2_L4": {
+            "scores": {
+              "official_em": {
+                "correct": 31,
+                "n": 66,
+                "rate": 0.469697
+              },
+              "direct_em": {
+                "correct": 32,
+                "n": 66,
+                "rate": 0.484848
+              }
+            },
+            "status": {
+              "overflow": 16,
+              "ok": 50
+            },
+            "paired": {
+              "2_L0": {
+                "official_em": {
+                  "gains": 5,
+                  "losses": 9,
+                  "gain_ids": [
+                    "C_356",
+                    "C_394",
+                    "C_309",
+                    "C_393",
+                    "C_608"
+                  ],
+                  "loss_ids": [
+                    "B_131",
+                    "B_15",
+                    "B_376",
+                    "C_136",
+                    "C_171",
+                    "C_670",
+                    "C_596",
+                    "C_183",
+                    "C_490"
+                  ]
+                },
+                "direct_em": {
+                  "gains": 5,
+                  "losses": 9,
+                  "gain_ids": [
+                    "C_356",
+                    "C_394",
+                    "C_309",
+                    "C_393",
+                    "C_608"
+                  ],
+                  "loss_ids": [
+                    "B_131",
+                    "B_15",
+                    "B_376",
+                    "C_136",
+                    "C_171",
+                    "C_670",
+                    "C_596",
+                    "C_183",
+                    "C_490"
+                  ]
+                }
+              },
+              "2_L4": {
+                "official_em": {
+                  "gains": 0,
+                  "losses": 0,
+                  "gain_ids": [],
+                  "loss_ids": []
+                },
+                "direct_em": {
+                  "gains": 0,
+                  "losses": 0,
+                  "gain_ids": [],
+                  "loss_ids": []
+                }
+              }
+            }
+          },
+          "2_LOO-4": {
+            "scores": {
+              "official_em": {
+                "correct": 40,
+                "n": 66,
+                "rate": 0.606061
+              },
+              "direct_em": {
+                "correct": 41,
+                "n": 66,
+                "rate": 0.621212
+              }
+            },
+            "status": {
+              "ok": 59,
+              "overflow": 7
+            },
+            "paired": {
+              "2_L0": {
+                "official_em": {
+                  "gains": 5,
+                  "losses": 0,
+                  "gain_ids": [
+                    "C_356",
+                    "C_394",
+                    "C_309",
+                    "C_202",
+                    "C_393"
+                  ],
+                  "loss_ids": []
+                },
+                "direct_em": {
+                  "gains": 5,
+                  "losses": 0,
+                  "gain_ids": [
+                    "C_356",
+                    "C_394",
+                    "C_309",
+                    "C_202",
+                    "C_393"
+                  ],
+                  "loss_ids": []
+                }
+              },
+              "2_L4": {
+                "official_em": {
+                  "gains": 10,
+                  "losses": 1,
+                  "gain_ids": [
+                    "B_131",
+                    "B_15",
+                    "B_376",
+                    "C_136",
+                    "C_171",
+                    "C_202",
+                    "C_670",
+                    "C_596",
+                    "C_183",
+                    "C_490"
+                  ],
+                  "loss_ids": [
+                    "C_608"
+                  ]
+                },
+                "direct_em": {
+                  "gains": 10,
+                  "losses": 1,
+                  "gain_ids": [
+                    "B_131",
+                    "B_15",
+                    "B_376",
+                    "C_136",
+                    "C_171",
+                    "C_202",
+                    "C_670",
+                    "C_596",
+                    "C_183",
+                    "C_490"
+                  ],
+                  "loss_ids": [
+                    "C_608"
+                  ]
+                }
+              }
+            }
+          },
+          "2_L4-Compact": {
+            "scores": {
+              "official_em": {
+                "correct": 35,
+                "n": 66,
+                "rate": 0.530303
+              },
+              "direct_em": {
+                "correct": 36,
+                "n": 66,
+                "rate": 0.545455
+              }
+            },
+            "status": {
+              "ok": 65,
+              "overflow": 1
+            },
+            "paired": {
+              "2_L0": {
+                "official_em": {
+                  "gains": 5,
+                  "losses": 5,
+                  "gain_ids": [
+                    "C_356",
+                    "C_268",
+                    "C_393",
+                    "C_470",
+                    "C_608"
+                  ],
+                  "loss_ids": [
+                    "B_376",
+                    "B_270",
+                    "C_670",
+                    "C_596",
+                    "C_183"
+                  ]
+                },
+                "direct_em": {
+                  "gains": 5,
+                  "losses": 5,
+                  "gain_ids": [
+                    "C_356",
+                    "C_268",
+                    "C_393",
+                    "C_470",
+                    "C_608"
+                  ],
+                  "loss_ids": [
+                    "B_376",
+                    "B_270",
+                    "C_670",
+                    "C_596",
+                    "C_183"
+                  ]
+                }
+              },
+              "2_L4": {
+                "official_em": {
+                  "gains": 7,
+                  "losses": 3,
+                  "gain_ids": [
+                    "B_131",
+                    "B_15",
+                    "C_136",
+                    "C_268",
+                    "C_171",
+                    "C_470",
+                    "C_490"
+                  ],
+                  "loss_ids": [
+                    "B_270",
+                    "C_394",
+                    "C_309"
+                  ]
+                },
+                "direct_em": {
+                  "gains": 7,
+                  "losses": 3,
+                  "gain_ids": [
+                    "B_131",
+                    "B_15",
+                    "C_136",
+                    "C_268",
+                    "C_171",
+                    "C_470",
+                    "C_490"
+                  ],
+                  "loss_ids": [
+                    "B_270",
+                    "C_394",
+                    "C_309"
+                  ]
+                }
+              }
+            }
+          },
+          "2_Coord-Row": {
+            "scores": {
+              "official_em": {
+                "correct": 34,
+                "n": 66,
+                "rate": 0.515152
+              },
+              "direct_em": {
+                "correct": 35,
+                "n": 66,
+                "rate": 0.530303
+              }
+            },
+            "status": {
+              "ok": 66
+            },
+            "paired": {
+              "2_L0": {
+                "official_em": {
+                  "gains": 4,
+                  "losses": 5,
+                  "gain_ids": [
+                    "C_356",
+                    "C_394",
+                    "C_393",
+                    "C_608"
+                  ],
+                  "loss_ids": [
+                    "B_376",
+                    "C_596",
+                    "C_183",
+                    "C_311",
+                    "C_490"
+                  ]
+                },
+                "direct_em": {
+                  "gains": 4,
+                  "losses": 5,
+                  "gain_ids": [
+                    "C_356",
+                    "C_394",
+                    "C_393",
+                    "C_608"
+                  ],
+                  "loss_ids": [
+                    "B_376",
+                    "C_596",
+                    "C_183",
+                    "C_311",
+                    "C_490"
+                  ]
+                }
+              },
+              "2_L4": {
+                "official_em": {
+                  "gains": 5,
+                  "losses": 2,
+                  "gain_ids": [
+                    "B_131",
+                    "B_15",
+                    "C_136",
+                    "C_171",
+                    "C_670"
+                  ],
+                  "loss_ids": [
+                    "C_309",
+                    "C_311"
+                  ]
+                },
+                "direct_em": {
+                  "gains": 5,
+                  "losses": 2,
+                  "gain_ids": [
+                    "B_131",
+                    "B_15",
+                    "C_136",
+                    "C_171",
+                    "C_670"
+                  ],
+                  "loss_ids": [
+                    "C_309",
+                    "C_311"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "l4_input_fit": {
+        "n": 50,
+        "ids": [
+          "B_43",
+          "B_652",
+          "B_537",
+          "B_339",
+          "B_45",
+          "B_376",
+          "B_46",
+          "B_270",
+          "B_624",
+          "B_495",
+          "B_378",
+          "B_400",
+          "B_621",
+          "C_216",
+          "C_144",
+          "C_356",
+          "C_390",
+          "C_646",
+          "C_394",
+          "C_640",
+          "C_268",
+          "C_443",
+          "C_309",
+          "C_287",
+          "C_563",
+          "C_202",
+          "C_157",
+          "C_97",
+          "C_688",
+          "C_414",
+          "C_580",
+          "C_532",
+          "C_393",
+          "C_470",
+          "C_24",
+          "C_314",
+          "C_162",
+          "C_147",
+          "C_321",
+          "C_649",
+          "C_596",
+          "C_530",
+          "C_183",
+          "C_311",
+          "C_519",
+          "C_608",
+          "C_657",
+          "C_453",
+          "C_96",
+          "C_209"
+        ],
+        "formats": {
+          "2_No-Table": {
+            "scores": {
+              "official_em": {
+                "correct": 26,
+                "n": 50,
+                "rate": 0.52
+              },
+              "direct_em": {
+                "correct": 26,
+                "n": 50,
+                "rate": 0.52
+              }
+            },
+            "status": {
+              "ok": 50
+            },
+            "paired": {
+              "2_L0": {
+                "official_em": {
+                  "gains": 5,
+                  "losses": 8,
+                  "gain_ids": [
+                    "B_378",
+                    "C_356",
+                    "C_268",
+                    "C_393",
+                    "C_608"
+                  ],
+                  "loss_ids": [
+                    "B_537",
+                    "B_45",
+                    "B_46",
+                    "B_270",
+                    "C_646",
+                    "C_414",
+                    "C_24",
+                    "C_311"
+                  ]
+                },
+                "direct_em": {
+                  "gains": 5,
+                  "losses": 9,
+                  "gain_ids": [
+                    "B_378",
+                    "C_356",
+                    "C_268",
+                    "C_393",
+                    "C_608"
+                  ],
+                  "loss_ids": [
+                    "B_537",
+                    "B_45",
+                    "B_46",
+                    "B_270",
+                    "C_390",
+                    "C_646",
+                    "C_414",
+                    "C_24",
+                    "C_311"
+                  ]
+                }
+              },
+              "2_L4": {
+                "official_em": {
+                  "gains": 5,
+                  "losses": 10,
+                  "gain_ids": [
+                    "B_376",
+                    "B_378",
+                    "C_268",
+                    "C_596",
+                    "C_183"
+                  ],
+                  "loss_ids": [
+                    "B_537",
+                    "B_45",
+                    "B_46",
+                    "B_270",
+                    "C_646",
+                    "C_394",
+                    "C_309",
+                    "C_414",
+                    "C_24",
+                    "C_311"
+                  ]
+                },
+                "direct_em": {
+                  "gains": 5,
+                  "losses": 11,
+                  "gain_ids": [
+                    "B_376",
+                    "B_378",
+                    "C_268",
+                    "C_596",
+                    "C_183"
+                  ],
+                  "loss_ids": [
+                    "B_537",
+                    "B_45",
+                    "B_46",
+                    "B_270",
+                    "C_390",
+                    "C_646",
+                    "C_394",
+                    "C_309",
+                    "C_414",
+                    "C_24",
+                    "C_311"
+                  ]
+                }
+              }
+            }
+          },
+          "2_L0": {
+            "scores": {
+              "official_em": {
+                "correct": 29,
+                "n": 50,
+                "rate": 0.58
+              },
+              "direct_em": {
+                "correct": 30,
+                "n": 50,
+                "rate": 0.6
+              }
+            },
+            "status": {
+              "ok": 50
+            },
+            "paired": {
+              "2_L0": {
+                "official_em": {
+                  "gains": 0,
+                  "losses": 0,
+                  "gain_ids": [],
+                  "loss_ids": []
+                },
+                "direct_em": {
+                  "gains": 0,
+                  "losses": 0,
+                  "gain_ids": [],
+                  "loss_ids": []
+                }
+              },
+              "2_L4": {
+                "official_em": {
+                  "gains": 3,
+                  "losses": 5,
+                  "gain_ids": [
+                    "B_376",
+                    "C_596",
+                    "C_183"
+                  ],
+                  "loss_ids": [
+                    "C_356",
+                    "C_394",
+                    "C_309",
+                    "C_393",
+                    "C_608"
+                  ]
+                },
+                "direct_em": {
+                  "gains": 3,
+                  "losses": 5,
+                  "gain_ids": [
+                    "B_376",
+                    "C_596",
+                    "C_183"
+                  ],
+                  "loss_ids": [
+                    "C_356",
+                    "C_394",
+                    "C_309",
+                    "C_393",
+                    "C_608"
+                  ]
+                }
+              }
+            }
+          },
+          "2_L2-L3": {
+            "scores": {
+              "official_em": {
+                "correct": 30,
+                "n": 50,
+                "rate": 0.6
+              },
+              "direct_em": {
+                "correct": 31,
+                "n": 50,
+                "rate": 0.62
+              }
+            },
+            "status": {
+              "ok": 50
+            },
+            "paired": {
+              "2_L0": {
+                "official_em": {
+                  "gains": 3,
+                  "losses": 2,
+                  "gain_ids": [
+                    "C_356",
+                    "C_394",
+                    "C_393"
+                  ],
+                  "loss_ids": [
+                    "B_376",
+                    "C_596"
+                  ]
+                },
+                "direct_em": {
+                  "gains": 3,
+                  "losses": 2,
+                  "gain_ids": [
+                    "C_356",
+                    "C_394",
+                    "C_393"
+                  ],
+                  "loss_ids": [
+                    "B_376",
+                    "C_596"
+                  ]
+                }
+              },
+              "2_L4": {
+                "official_em": {
+                  "gains": 1,
+                  "losses": 2,
+                  "gain_ids": [
+                    "C_183"
+                  ],
+                  "loss_ids": [
+                    "C_309",
+                    "C_608"
+                  ]
+                },
+                "direct_em": {
+                  "gains": 1,
+                  "losses": 2,
+                  "gain_ids": [
+                    "C_183"
+                  ],
+                  "loss_ids": [
+                    "C_309",
+                    "C_608"
+                  ]
+                }
+              }
+            }
+          },
+          "2_L4": {
+            "scores": {
+              "official_em": {
+                "correct": 31,
+                "n": 50,
+                "rate": 0.62
+              },
+              "direct_em": {
+                "correct": 32,
+                "n": 50,
+                "rate": 0.64
+              }
+            },
+            "status": {
+              "ok": 50
+            },
+            "paired": {
+              "2_L0": {
+                "official_em": {
+                  "gains": 5,
+                  "losses": 3,
+                  "gain_ids": [
+                    "C_356",
+                    "C_394",
+                    "C_309",
+                    "C_393",
+                    "C_608"
+                  ],
+                  "loss_ids": [
+                    "B_376",
+                    "C_596",
+                    "C_183"
+                  ]
+                },
+                "direct_em": {
+                  "gains": 5,
+                  "losses": 3,
+                  "gain_ids": [
+                    "C_356",
+                    "C_394",
+                    "C_309",
+                    "C_393",
+                    "C_608"
+                  ],
+                  "loss_ids": [
+                    "B_376",
+                    "C_596",
+                    "C_183"
+                  ]
+                }
+              },
+              "2_L4": {
+                "official_em": {
+                  "gains": 0,
+                  "losses": 0,
+                  "gain_ids": [],
+                  "loss_ids": []
+                },
+                "direct_em": {
+                  "gains": 0,
+                  "losses": 0,
+                  "gain_ids": [],
+                  "loss_ids": []
+                }
+              }
+            }
+          },
+          "2_LOO-4": {
+            "scores": {
+              "official_em": {
+                "correct": 34,
+                "n": 50,
+                "rate": 0.68
+              },
+              "direct_em": {
+                "correct": 35,
+                "n": 50,
+                "rate": 0.7
+              }
+            },
+            "status": {
+              "ok": 50
+            },
+            "paired": {
+              "2_L0": {
+                "official_em": {
+                  "gains": 5,
+                  "losses": 0,
+                  "gain_ids": [
+                    "C_356",
+                    "C_394",
+                    "C_309",
+                    "C_202",
+                    "C_393"
+                  ],
+                  "loss_ids": []
+                },
+                "direct_em": {
+                  "gains": 5,
+                  "losses": 0,
+                  "gain_ids": [
+                    "C_356",
+                    "C_394",
+                    "C_309",
+                    "C_202",
+                    "C_393"
+                  ],
+                  "loss_ids": []
+                }
+              },
+              "2_L4": {
+                "official_em": {
+                  "gains": 4,
+                  "losses": 1,
+                  "gain_ids": [
+                    "B_376",
+                    "C_202",
+                    "C_596",
+                    "C_183"
+                  ],
+                  "loss_ids": [
+                    "C_608"
+                  ]
+                },
+                "direct_em": {
+                  "gains": 4,
+                  "losses": 1,
+                  "gain_ids": [
+                    "B_376",
+                    "C_202",
+                    "C_596",
+                    "C_183"
+                  ],
+                  "loss_ids": [
+                    "C_608"
+                  ]
+                }
+              }
+            }
+          },
+          "2_L4-Compact": {
+            "scores": {
+              "official_em": {
+                "correct": 30,
+                "n": 50,
+                "rate": 0.6
+              },
+              "direct_em": {
+                "correct": 31,
+                "n": 50,
+                "rate": 0.62
+              }
+            },
+            "status": {
+              "ok": 50
+            },
+            "paired": {
+              "2_L0": {
+                "official_em": {
+                  "gains": 5,
+                  "losses": 4,
+                  "gain_ids": [
+                    "C_356",
+                    "C_268",
+                    "C_393",
+                    "C_470",
+                    "C_608"
+                  ],
+                  "loss_ids": [
+                    "B_376",
+                    "B_270",
+                    "C_596",
+                    "C_183"
+                  ]
+                },
+                "direct_em": {
+                  "gains": 5,
+                  "losses": 4,
+                  "gain_ids": [
+                    "C_356",
+                    "C_268",
+                    "C_393",
+                    "C_470",
+                    "C_608"
+                  ],
+                  "loss_ids": [
+                    "B_376",
+                    "B_270",
+                    "C_596",
+                    "C_183"
+                  ]
+                }
+              },
+              "2_L4": {
+                "official_em": {
+                  "gains": 2,
+                  "losses": 3,
+                  "gain_ids": [
+                    "C_268",
+                    "C_470"
+                  ],
+                  "loss_ids": [
+                    "B_270",
+                    "C_394",
+                    "C_309"
+                  ]
+                },
+                "direct_em": {
+                  "gains": 2,
+                  "losses": 3,
+                  "gain_ids": [
+                    "C_268",
+                    "C_470"
+                  ],
+                  "loss_ids": [
+                    "B_270",
+                    "C_394",
+                    "C_309"
+                  ]
+                }
+              }
+            }
+          },
+          "2_Coord-Row": {
+            "scores": {
+              "official_em": {
+                "correct": 29,
+                "n": 50,
+                "rate": 0.58
+              },
+              "direct_em": {
+                "correct": 30,
+                "n": 50,
+                "rate": 0.6
+              }
+            },
+            "status": {
+              "ok": 50
+            },
+            "paired": {
+              "2_L0": {
+                "official_em": {
+                  "gains": 4,
+                  "losses": 4,
+                  "gain_ids": [
+                    "C_356",
+                    "C_394",
+                    "C_393",
+                    "C_608"
+                  ],
+                  "loss_ids": [
+                    "B_376",
+                    "C_596",
+                    "C_183",
+                    "C_311"
+                  ]
+                },
+                "direct_em": {
+                  "gains": 4,
+                  "losses": 4,
+                  "gain_ids": [
+                    "C_356",
+                    "C_394",
+                    "C_393",
+                    "C_608"
+                  ],
+                  "loss_ids": [
+                    "B_376",
+                    "C_596",
+                    "C_183",
+                    "C_311"
+                  ]
+                }
+              },
+              "2_L4": {
+                "official_em": {
+                  "gains": 0,
+                  "losses": 2,
+                  "gain_ids": [],
+                  "loss_ids": [
+                    "C_309",
+                    "C_311"
+                  ]
+                },
+                "direct_em": {
+                  "gains": 0,
+                  "losses": 2,
+                  "gain_ids": [],
+                  "loss_ids": [
+                    "C_309",
+                    "C_311"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "icg": {
+      "all": {
+        "n": 54,
+        "ids": [
+          "PMID33169543_Q01",
+          "PMID26903314_Q01",
+          "PMID31531367_Q01",
+          "PMID42194693_Q01",
+          "PMID41585985_Q01",
+          "PMID42591458_Q01",
+          "PMID43017259_Q01",
+          "PMID42646217_Q01",
+          "PMID29390529_Q01",
+          "PMID36339386_Q01",
+          "PMID27994310_Q01",
+          "PMID26941513_Q01",
+          "PMID38863249_Q01",
+          "PMID42464006_Q01",
+          "PMID32545223_Q01",
+          "PMID30692744_Q01",
+          "PMID38812655_Q01",
+          "PMID30962853_Q01",
+          "PMID25475143_Q01",
+          "PMID32040462_Q01",
+          "PMID30131624_Q01",
+          "PMID32342053_Q01",
+          "PMID41555111_Q01",
+          "PMID32994868_Q01",
+          "PMID29657529_Q01",
+          "PMID31849400_Q01",
+          "PMID42081476_Q01",
+          "PMID37605193_Q01",
+          "PMID28815191_Q01",
+          "PMID26869754_Q01",
+          "PMID42412283_Q01",
+          "PMID32764861_Q01",
+          "PMID37602610_Q01",
+          "PMID27486301_Q01",
+          "PMID40212934_Q01",
+          "PMID27239584_Q01",
+          "PMID24212838_Q01",
+          "PMID37615697_Q01",
+          "PMID27418806_Q01",
+          "PMID35468752_Q01",
+          "PMID25276652_Q01",
+          "PMID16780595_Q01",
+          "PMID37882099_Q01",
+          "PMID41362233_Q01",
+          "PMID41334295_Q01",
+          "PMID25999691_Q01",
+          "PMID22815640_Q01",
+          "PMID28299001_Q01",
+          "PMID33262569_Q01",
+          "PMID42718940_Q01",
+          "PMID27239583_Q01",
+          "PMID25135812_Q01",
+          "PMID25630007_Q01",
+          "PMID41462965_Q01"
+        ],
+        "formats": {
+          "2_No-Table": {
+            "scores": {
+              "strict_em": {
+                "correct": 16,
+                "n": 54,
+                "rate": 0.296296
+              },
+              "practical_em": {
+                "correct": 19,
+                "n": 54,
+                "rate": 0.351852
+              },
+              "caer": {
+                "errors": 7,
+                "n": 23,
+                "rate": 0.30434782608695654
+              }
+            },
+            "status": {
+              "ok": 54
+            },
+            "paired": {
+              "2_L0": {
+                "strict_em": {
+                  "gains": 3,
+                  "losses": 9,
+                  "gain_ids": [
+                    "PMID43017259_Q01",
+                    "PMID26941513_Q01",
+                    "PMID41334295_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID31531367_Q01",
+                    "PMID36339386_Q01",
+                    "PMID32342053_Q01",
+                    "PMID42081476_Q01",
+                    "PMID26869754_Q01",
+                    "PMID42412283_Q01",
+                    "PMID24212838_Q01",
+                    "PMID16780595_Q01",
+                    "PMID33262569_Q01"
+                  ]
+                },
+                "practical_em": {
+                  "gains": 3,
+                  "losses": 11,
+                  "gain_ids": [
+                    "PMID43017259_Q01",
+                    "PMID26941513_Q01",
+                    "PMID42464006_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID31531367_Q01",
+                    "PMID42194693_Q01",
+                    "PMID36339386_Q01",
+                    "PMID32545223_Q01",
+                    "PMID32342053_Q01",
+                    "PMID42081476_Q01",
+                    "PMID26869754_Q01",
+                    "PMID42412283_Q01",
+                    "PMID24212838_Q01",
+                    "PMID16780595_Q01",
+                    "PMID33262569_Q01"
+                  ]
+                },
+                "common_numeric_caer": {
+                  "n": 22,
+                  "ids": [
+                    "PMID41585985_Q01",
+                    "PMID42591458_Q01",
+                    "PMID43017259_Q01",
+                    "PMID42646217_Q01",
+                    "PMID26941513_Q01",
+                    "PMID38863249_Q01",
+                    "PMID31849400_Q01",
+                    "PMID26869754_Q01",
+                    "PMID32764861_Q01",
+                    "PMID37602610_Q01",
+                    "PMID27486301_Q01",
+                    "PMID40212934_Q01",
+                    "PMID27239584_Q01",
+                    "PMID35468752_Q01",
+                    "PMID37882099_Q01",
+                    "PMID41362233_Q01",
+                    "PMID25999691_Q01",
+                    "PMID22815640_Q01",
+                    "PMID28299001_Q01",
+                    "PMID27239583_Q01",
+                    "PMID25135812_Q01",
+                    "PMID25630007_Q01"
+                  ],
+                  "baseline": {
+                    "errors": 8,
+                    "rate": 0.36363636363636365
+                  },
+                  "current": {
+                    "errors": 7,
+                    "rate": 0.3181818181818182
+                  }
+                }
+              },
+              "2_L4": {
+                "strict_em": {
+                  "gains": 6,
+                  "losses": 6,
+                  "gain_ids": [
+                    "PMID42591458_Q01",
+                    "PMID43017259_Q01",
+                    "PMID38863249_Q01",
+                    "PMID37602610_Q01",
+                    "PMID35468752_Q01",
+                    "PMID41362233_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID31531367_Q01",
+                    "PMID32342053_Q01",
+                    "PMID42412283_Q01",
+                    "PMID24212838_Q01",
+                    "PMID16780595_Q01",
+                    "PMID33262569_Q01"
+                  ]
+                },
+                "practical_em": {
+                  "gains": 8,
+                  "losses": 7,
+                  "gain_ids": [
+                    "PMID42591458_Q01",
+                    "PMID43017259_Q01",
+                    "PMID38863249_Q01",
+                    "PMID42464006_Q01",
+                    "PMID37602610_Q01",
+                    "PMID35468752_Q01",
+                    "PMID41362233_Q01",
+                    "PMID22815640_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID31531367_Q01",
+                    "PMID42194693_Q01",
+                    "PMID32342053_Q01",
+                    "PMID42412283_Q01",
+                    "PMID24212838_Q01",
+                    "PMID16780595_Q01",
+                    "PMID33262569_Q01"
+                  ]
+                },
+                "common_numeric_caer": {
+                  "n": 17,
+                  "ids": [
+                    "PMID41585985_Q01",
+                    "PMID43017259_Q01",
+                    "PMID42646217_Q01",
+                    "PMID26941513_Q01",
+                    "PMID31849400_Q01",
+                    "PMID26869754_Q01",
+                    "PMID32764861_Q01",
+                    "PMID27486301_Q01",
+                    "PMID40212934_Q01",
+                    "PMID37882099_Q01",
+                    "PMID41334295_Q01",
+                    "PMID25999691_Q01",
+                    "PMID22815640_Q01",
+                    "PMID28299001_Q01",
+                    "PMID27239583_Q01",
+                    "PMID25135812_Q01",
+                    "PMID25630007_Q01"
+                  ],
+                  "baseline": {
+                    "errors": 7,
+                    "rate": 0.4117647058823529
+                  },
+                  "current": {
+                    "errors": 6,
+                    "rate": 0.35294117647058826
+                  }
+                }
+              }
+            }
+          },
+          "2_L0": {
+            "scores": {
+              "strict_em": {
+                "correct": 22,
+                "n": 54,
+                "rate": 0.407407
+              },
+              "practical_em": {
+                "correct": 27,
+                "n": 54,
+                "rate": 0.5
+              },
+              "caer": {
+                "errors": 13,
+                "n": 35,
+                "rate": 0.37142857142857144
+              }
+            },
+            "status": {
+              "ok": 54
+            },
+            "paired": {
+              "2_L0": {
+                "strict_em": {
+                  "gains": 0,
+                  "losses": 0,
+                  "gain_ids": [],
+                  "loss_ids": []
+                },
+                "practical_em": {
+                  "gains": 0,
+                  "losses": 0,
+                  "gain_ids": [],
+                  "loss_ids": []
+                },
+                "common_numeric_caer": {
+                  "n": 35,
+                  "ids": [
+                    "PMID31531367_Q01",
+                    "PMID42194693_Q01",
+                    "PMID41585985_Q01",
+                    "PMID42591458_Q01",
+                    "PMID43017259_Q01",
+                    "PMID42646217_Q01",
+                    "PMID36339386_Q01",
+                    "PMID26941513_Q01",
+                    "PMID38863249_Q01",
+                    "PMID38812655_Q01",
+                    "PMID32342053_Q01",
+                    "PMID41555111_Q01",
+                    "PMID31849400_Q01",
+                    "PMID42081476_Q01",
+                    "PMID26869754_Q01",
+                    "PMID42412283_Q01",
+                    "PMID32764861_Q01",
+                    "PMID37602610_Q01",
+                    "PMID27486301_Q01",
+                    "PMID40212934_Q01",
+                    "PMID27239584_Q01",
+                    "PMID24212838_Q01",
+                    "PMID27418806_Q01",
+                    "PMID35468752_Q01",
+                    "PMID16780595_Q01",
+                    "PMID37882099_Q01",
+                    "PMID41362233_Q01",
+                    "PMID25999691_Q01",
+                    "PMID22815640_Q01",
+                    "PMID28299001_Q01",
+                    "PMID33262569_Q01",
+                    "PMID42718940_Q01",
+                    "PMID27239583_Q01",
+                    "PMID25135812_Q01",
+                    "PMID25630007_Q01"
+                  ],
+                  "baseline": {
+                    "errors": 13,
+                    "rate": 0.37142857142857144
+                  },
+                  "current": {
+                    "errors": 13,
+                    "rate": 0.37142857142857144
+                  }
+                }
+              },
+              "2_L4": {
+                "strict_em": {
+                  "gains": 8,
+                  "losses": 2,
+                  "gain_ids": [
+                    "PMID42591458_Q01",
+                    "PMID36339386_Q01",
+                    "PMID38863249_Q01",
+                    "PMID42081476_Q01",
+                    "PMID26869754_Q01",
+                    "PMID37602610_Q01",
+                    "PMID35468752_Q01",
+                    "PMID41362233_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID26941513_Q01",
+                    "PMID41334295_Q01"
+                  ]
+                },
+                "practical_em": {
+                  "gains": 10,
+                  "losses": 1,
+                  "gain_ids": [
+                    "PMID42591458_Q01",
+                    "PMID36339386_Q01",
+                    "PMID38863249_Q01",
+                    "PMID32545223_Q01",
+                    "PMID42081476_Q01",
+                    "PMID26869754_Q01",
+                    "PMID37602610_Q01",
+                    "PMID35468752_Q01",
+                    "PMID41362233_Q01",
+                    "PMID22815640_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID26941513_Q01"
+                  ]
+                },
+                "common_numeric_caer": {
+                  "n": 27,
+                  "ids": [
+                    "PMID31531367_Q01",
+                    "PMID42194693_Q01",
+                    "PMID41585985_Q01",
+                    "PMID43017259_Q01",
+                    "PMID42646217_Q01",
+                    "PMID26941513_Q01",
+                    "PMID38812655_Q01",
+                    "PMID32342053_Q01",
+                    "PMID41555111_Q01",
+                    "PMID31849400_Q01",
+                    "PMID26869754_Q01",
+                    "PMID42412283_Q01",
+                    "PMID32764861_Q01",
+                    "PMID27486301_Q01",
+                    "PMID40212934_Q01",
+                    "PMID24212838_Q01",
+                    "PMID27418806_Q01",
+                    "PMID16780595_Q01",
+                    "PMID37882099_Q01",
+                    "PMID25999691_Q01",
+                    "PMID22815640_Q01",
+                    "PMID28299001_Q01",
+                    "PMID33262569_Q01",
+                    "PMID42718940_Q01",
+                    "PMID27239583_Q01",
+                    "PMID25135812_Q01",
+                    "PMID25630007_Q01"
+                  ],
+                  "baseline": {
+                    "errors": 12,
+                    "rate": 0.4444444444444444
+                  },
+                  "current": {
+                    "errors": 12,
+                    "rate": 0.4444444444444444
+                  }
+                }
+              }
+            }
+          },
+          "2_L2-L3": {
+            "scores": {
+              "strict_em": {
+                "correct": 21,
+                "n": 54,
+                "rate": 0.388889
+              },
+              "practical_em": {
+                "correct": 25,
+                "n": 54,
+                "rate": 0.462963
+              },
+              "caer": {
+                "errors": 13,
+                "n": 34,
+                "rate": 0.38235294117647056
+              }
+            },
+            "status": {
+              "ok": 53,
+              "truncated": 1
+            },
+            "paired": {
+              "2_L0": {
+                "strict_em": {
+                  "gains": 3,
+                  "losses": 4,
+                  "gain_ids": [
+                    "PMID42646217_Q01",
+                    "PMID26941513_Q01",
+                    "PMID41334295_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID38863249_Q01",
+                    "PMID42081476_Q01",
+                    "PMID26869754_Q01",
+                    "PMID41362233_Q01"
+                  ]
+                },
+                "practical_em": {
+                  "gains": 2,
+                  "losses": 4,
+                  "gain_ids": [
+                    "PMID42646217_Q01",
+                    "PMID26941513_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID38863249_Q01",
+                    "PMID42081476_Q01",
+                    "PMID26869754_Q01",
+                    "PMID41362233_Q01"
+                  ]
+                },
+                "common_numeric_caer": {
+                  "n": 32,
+                  "ids": [
+                    "PMID31531367_Q01",
+                    "PMID42194693_Q01",
+                    "PMID41585985_Q01",
+                    "PMID42591458_Q01",
+                    "PMID43017259_Q01",
+                    "PMID42646217_Q01",
+                    "PMID36339386_Q01",
+                    "PMID26941513_Q01",
+                    "PMID38863249_Q01",
+                    "PMID38812655_Q01",
+                    "PMID32342053_Q01",
+                    "PMID41555111_Q01",
+                    "PMID31849400_Q01",
+                    "PMID42081476_Q01",
+                    "PMID26869754_Q01",
+                    "PMID42412283_Q01",
+                    "PMID32764861_Q01",
+                    "PMID37602610_Q01",
+                    "PMID40212934_Q01",
+                    "PMID24212838_Q01",
+                    "PMID27418806_Q01",
+                    "PMID35468752_Q01",
+                    "PMID16780595_Q01",
+                    "PMID37882099_Q01",
+                    "PMID25999691_Q01",
+                    "PMID22815640_Q01",
+                    "PMID28299001_Q01",
+                    "PMID33262569_Q01",
+                    "PMID42718940_Q01",
+                    "PMID27239583_Q01",
+                    "PMID25135812_Q01",
+                    "PMID25630007_Q01"
+                  ],
+                  "baseline": {
+                    "errors": 11,
+                    "rate": 0.34375
+                  },
+                  "current": {
+                    "errors": 12,
+                    "rate": 0.375
+                  }
+                }
+              },
+              "2_L4": {
+                "strict_em": {
+                  "gains": 5,
+                  "losses": 0,
+                  "gain_ids": [
+                    "PMID42591458_Q01",
+                    "PMID42646217_Q01",
+                    "PMID36339386_Q01",
+                    "PMID37602610_Q01",
+                    "PMID35468752_Q01"
+                  ],
+                  "loss_ids": []
+                },
+                "practical_em": {
+                  "gains": 7,
+                  "losses": 0,
+                  "gain_ids": [
+                    "PMID42591458_Q01",
+                    "PMID42646217_Q01",
+                    "PMID36339386_Q01",
+                    "PMID32545223_Q01",
+                    "PMID37602610_Q01",
+                    "PMID35468752_Q01",
+                    "PMID22815640_Q01"
+                  ],
+                  "loss_ids": []
+                },
+                "common_numeric_caer": {
+                  "n": 27,
+                  "ids": [
+                    "PMID31531367_Q01",
+                    "PMID42194693_Q01",
+                    "PMID41585985_Q01",
+                    "PMID43017259_Q01",
+                    "PMID42646217_Q01",
+                    "PMID26941513_Q01",
+                    "PMID38812655_Q01",
+                    "PMID32342053_Q01",
+                    "PMID41555111_Q01",
+                    "PMID31849400_Q01",
+                    "PMID26869754_Q01",
+                    "PMID42412283_Q01",
+                    "PMID32764861_Q01",
+                    "PMID40212934_Q01",
+                    "PMID24212838_Q01",
+                    "PMID27418806_Q01",
+                    "PMID16780595_Q01",
+                    "PMID37882099_Q01",
+                    "PMID41334295_Q01",
+                    "PMID25999691_Q01",
+                    "PMID22815640_Q01",
+                    "PMID28299001_Q01",
+                    "PMID33262569_Q01",
+                    "PMID42718940_Q01",
+                    "PMID27239583_Q01",
+                    "PMID25135812_Q01",
+                    "PMID25630007_Q01"
+                  ],
+                  "baseline": {
+                    "errors": 11,
+                    "rate": 0.4074074074074074
+                  },
+                  "current": {
+                    "errors": 10,
+                    "rate": 0.37037037037037035
+                  }
+                }
+              }
+            }
+          },
+          "2_L4": {
+            "scores": {
+              "strict_em": {
+                "correct": 16,
+                "n": 54,
+                "rate": 0.296296
+              },
+              "practical_em": {
+                "correct": 18,
+                "n": 54,
+                "rate": 0.333333
+              },
+              "caer": {
+                "errors": 12,
+                "n": 28,
+                "rate": 0.42857142857142855
+              }
+            },
+            "status": {
+              "ok": 44,
+              "overflow": 9,
+              "truncated": 1
+            },
+            "paired": {
+              "2_L0": {
+                "strict_em": {
+                  "gains": 2,
+                  "losses": 8,
+                  "gain_ids": [
+                    "PMID26941513_Q01",
+                    "PMID41334295_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID42591458_Q01",
+                    "PMID36339386_Q01",
+                    "PMID38863249_Q01",
+                    "PMID42081476_Q01",
+                    "PMID26869754_Q01",
+                    "PMID37602610_Q01",
+                    "PMID35468752_Q01",
+                    "PMID41362233_Q01"
+                  ]
+                },
+                "practical_em": {
+                  "gains": 1,
+                  "losses": 10,
+                  "gain_ids": [
+                    "PMID26941513_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID42591458_Q01",
+                    "PMID36339386_Q01",
+                    "PMID38863249_Q01",
+                    "PMID32545223_Q01",
+                    "PMID42081476_Q01",
+                    "PMID26869754_Q01",
+                    "PMID37602610_Q01",
+                    "PMID35468752_Q01",
+                    "PMID41362233_Q01",
+                    "PMID22815640_Q01"
+                  ]
+                },
+                "common_numeric_caer": {
+                  "n": 27,
+                  "ids": [
+                    "PMID31531367_Q01",
+                    "PMID42194693_Q01",
+                    "PMID41585985_Q01",
+                    "PMID43017259_Q01",
+                    "PMID42646217_Q01",
+                    "PMID26941513_Q01",
+                    "PMID38812655_Q01",
+                    "PMID32342053_Q01",
+                    "PMID41555111_Q01",
+                    "PMID31849400_Q01",
+                    "PMID26869754_Q01",
+                    "PMID42412283_Q01",
+                    "PMID32764861_Q01",
+                    "PMID27486301_Q01",
+                    "PMID40212934_Q01",
+                    "PMID24212838_Q01",
+                    "PMID27418806_Q01",
+                    "PMID16780595_Q01",
+                    "PMID37882099_Q01",
+                    "PMID25999691_Q01",
+                    "PMID22815640_Q01",
+                    "PMID28299001_Q01",
+                    "PMID33262569_Q01",
+                    "PMID42718940_Q01",
+                    "PMID27239583_Q01",
+                    "PMID25135812_Q01",
+                    "PMID25630007_Q01"
+                  ],
+                  "baseline": {
+                    "errors": 12,
+                    "rate": 0.4444444444444444
+                  },
+                  "current": {
+                    "errors": 12,
+                    "rate": 0.4444444444444444
+                  }
+                }
+              },
+              "2_L4": {
+                "strict_em": {
+                  "gains": 0,
+                  "losses": 0,
+                  "gain_ids": [],
+                  "loss_ids": []
+                },
+                "practical_em": {
+                  "gains": 0,
+                  "losses": 0,
+                  "gain_ids": [],
+                  "loss_ids": []
+                },
+                "common_numeric_caer": {
+                  "n": 28,
+                  "ids": [
+                    "PMID31531367_Q01",
+                    "PMID42194693_Q01",
+                    "PMID41585985_Q01",
+                    "PMID43017259_Q01",
+                    "PMID42646217_Q01",
+                    "PMID26941513_Q01",
+                    "PMID38812655_Q01",
+                    "PMID32342053_Q01",
+                    "PMID41555111_Q01",
+                    "PMID31849400_Q01",
+                    "PMID26869754_Q01",
+                    "PMID42412283_Q01",
+                    "PMID32764861_Q01",
+                    "PMID27486301_Q01",
+                    "PMID40212934_Q01",
+                    "PMID24212838_Q01",
+                    "PMID27418806_Q01",
+                    "PMID16780595_Q01",
+                    "PMID37882099_Q01",
+                    "PMID41334295_Q01",
+                    "PMID25999691_Q01",
+                    "PMID22815640_Q01",
+                    "PMID28299001_Q01",
+                    "PMID33262569_Q01",
+                    "PMID42718940_Q01",
+                    "PMID27239583_Q01",
+                    "PMID25135812_Q01",
+                    "PMID25630007_Q01"
+                  ],
+                  "baseline": {
+                    "errors": 12,
+                    "rate": 0.42857142857142855
+                  },
+                  "current": {
+                    "errors": 12,
+                    "rate": 0.42857142857142855
+                  }
+                }
+              }
+            }
+          },
+          "2_LOO-4": {
+            "scores": {
+              "strict_em": {
+                "correct": 19,
+                "n": 54,
+                "rate": 0.351852
+              },
+              "practical_em": {
+                "correct": 22,
+                "n": 54,
+                "rate": 0.407407
+              },
+              "caer": {
+                "errors": 12,
+                "n": 31,
+                "rate": 0.3870967741935484
+              }
+            },
+            "status": {
+              "ok": 51,
+              "overflow": 3
+            },
+            "paired": {
+              "2_L0": {
+                "strict_em": {
+                  "gains": 3,
+                  "losses": 6,
+                  "gain_ids": [
+                    "PMID42194693_Q01",
+                    "PMID26941513_Q01",
+                    "PMID41334295_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID42591458_Q01",
+                    "PMID36339386_Q01",
+                    "PMID38863249_Q01",
+                    "PMID42081476_Q01",
+                    "PMID37602610_Q01",
+                    "PMID28299001_Q01"
+                  ]
+                },
+                "practical_em": {
+                  "gains": 1,
+                  "losses": 6,
+                  "gain_ids": [
+                    "PMID26941513_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID42591458_Q01",
+                    "PMID36339386_Q01",
+                    "PMID38863249_Q01",
+                    "PMID32545223_Q01",
+                    "PMID37602610_Q01",
+                    "PMID28299001_Q01"
+                  ]
+                },
+                "common_numeric_caer": {
+                  "n": 30,
+                  "ids": [
+                    "PMID31531367_Q01",
+                    "PMID42194693_Q01",
+                    "PMID41585985_Q01",
+                    "PMID43017259_Q01",
+                    "PMID42646217_Q01",
+                    "PMID26941513_Q01",
+                    "PMID38863249_Q01",
+                    "PMID38812655_Q01",
+                    "PMID32342053_Q01",
+                    "PMID41555111_Q01",
+                    "PMID31849400_Q01",
+                    "PMID42081476_Q01",
+                    "PMID26869754_Q01",
+                    "PMID42412283_Q01",
+                    "PMID32764861_Q01",
+                    "PMID27486301_Q01",
+                    "PMID40212934_Q01",
+                    "PMID24212838_Q01",
+                    "PMID27418806_Q01",
+                    "PMID35468752_Q01",
+                    "PMID16780595_Q01",
+                    "PMID37882099_Q01",
+                    "PMID41362233_Q01",
+                    "PMID25999691_Q01",
+                    "PMID22815640_Q01",
+                    "PMID33262569_Q01",
+                    "PMID42718940_Q01",
+                    "PMID27239583_Q01",
+                    "PMID25135812_Q01",
+                    "PMID25630007_Q01"
+                  ],
+                  "baseline": {
+                    "errors": 12,
+                    "rate": 0.4
+                  },
+                  "current": {
+                    "errors": 12,
+                    "rate": 0.4
+                  }
+                }
+              },
+              "2_L4": {
+                "strict_em": {
+                  "gains": 4,
+                  "losses": 1,
+                  "gain_ids": [
+                    "PMID42194693_Q01",
+                    "PMID26869754_Q01",
+                    "PMID35468752_Q01",
+                    "PMID41362233_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID28299001_Q01"
+                  ]
+                },
+                "practical_em": {
+                  "gains": 5,
+                  "losses": 1,
+                  "gain_ids": [
+                    "PMID42081476_Q01",
+                    "PMID26869754_Q01",
+                    "PMID35468752_Q01",
+                    "PMID41362233_Q01",
+                    "PMID22815640_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID28299001_Q01"
+                  ]
+                },
+                "common_numeric_caer": {
+                  "n": 27,
+                  "ids": [
+                    "PMID31531367_Q01",
+                    "PMID42194693_Q01",
+                    "PMID41585985_Q01",
+                    "PMID43017259_Q01",
+                    "PMID42646217_Q01",
+                    "PMID26941513_Q01",
+                    "PMID38812655_Q01",
+                    "PMID32342053_Q01",
+                    "PMID41555111_Q01",
+                    "PMID31849400_Q01",
+                    "PMID26869754_Q01",
+                    "PMID42412283_Q01",
+                    "PMID32764861_Q01",
+                    "PMID27486301_Q01",
+                    "PMID40212934_Q01",
+                    "PMID24212838_Q01",
+                    "PMID27418806_Q01",
+                    "PMID16780595_Q01",
+                    "PMID37882099_Q01",
+                    "PMID41334295_Q01",
+                    "PMID25999691_Q01",
+                    "PMID22815640_Q01",
+                    "PMID33262569_Q01",
+                    "PMID42718940_Q01",
+                    "PMID27239583_Q01",
+                    "PMID25135812_Q01",
+                    "PMID25630007_Q01"
+                  ],
+                  "baseline": {
+                    "errors": 12,
+                    "rate": 0.4444444444444444
+                  },
+                  "current": {
+                    "errors": 10,
+                    "rate": 0.37037037037037035
+                  }
+                }
+              }
+            }
+          },
+          "2_L4-Compact": {
+            "scores": {
+              "strict_em": {
+                "correct": 21,
+                "n": 54,
+                "rate": 0.388889
+              },
+              "practical_em": {
+                "correct": 25,
+                "n": 54,
+                "rate": 0.462963
+              },
+              "caer": {
+                "errors": 13,
+                "n": 34,
+                "rate": 0.38235294117647056
+              }
+            },
+            "status": {
+              "ok": 54
+            },
+            "paired": {
+              "2_L0": {
+                "strict_em": {
+                  "gains": 3,
+                  "losses": 4,
+                  "gain_ids": [
+                    "PMID42194693_Q01",
+                    "PMID26941513_Q01",
+                    "PMID32545223_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID41585985_Q01",
+                    "PMID38863249_Q01",
+                    "PMID42081476_Q01",
+                    "PMID26869754_Q01"
+                  ]
+                },
+                "practical_em": {
+                  "gains": 1,
+                  "losses": 3,
+                  "gain_ids": [
+                    "PMID26941513_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID38863249_Q01",
+                    "PMID26869754_Q01",
+                    "PMID22815640_Q01"
+                  ]
+                },
+                "common_numeric_caer": {
+                  "n": 33,
+                  "ids": [
+                    "PMID31531367_Q01",
+                    "PMID42194693_Q01",
+                    "PMID42591458_Q01",
+                    "PMID43017259_Q01",
+                    "PMID42646217_Q01",
+                    "PMID36339386_Q01",
+                    "PMID26941513_Q01",
+                    "PMID38863249_Q01",
+                    "PMID38812655_Q01",
+                    "PMID32342053_Q01",
+                    "PMID41555111_Q01",
+                    "PMID31849400_Q01",
+                    "PMID42081476_Q01",
+                    "PMID26869754_Q01",
+                    "PMID42412283_Q01",
+                    "PMID32764861_Q01",
+                    "PMID37602610_Q01",
+                    "PMID27486301_Q01",
+                    "PMID40212934_Q01",
+                    "PMID24212838_Q01",
+                    "PMID27418806_Q01",
+                    "PMID35468752_Q01",
+                    "PMID16780595_Q01",
+                    "PMID37882099_Q01",
+                    "PMID41362233_Q01",
+                    "PMID25999691_Q01",
+                    "PMID22815640_Q01",
+                    "PMID28299001_Q01",
+                    "PMID33262569_Q01",
+                    "PMID42718940_Q01",
+                    "PMID27239583_Q01",
+                    "PMID25135812_Q01",
+                    "PMID25630007_Q01"
+                  ],
+                  "baseline": {
+                    "errors": 12,
+                    "rate": 0.36363636363636365
+                  },
+                  "current": {
+                    "errors": 13,
+                    "rate": 0.3939393939393939
+                  }
+                }
+              },
+              "2_L4": {
+                "strict_em": {
+                  "gains": 7,
+                  "losses": 2,
+                  "gain_ids": [
+                    "PMID42194693_Q01",
+                    "PMID42591458_Q01",
+                    "PMID36339386_Q01",
+                    "PMID32545223_Q01",
+                    "PMID37602610_Q01",
+                    "PMID35468752_Q01",
+                    "PMID41362233_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID41585985_Q01",
+                    "PMID41334295_Q01"
+                  ]
+                },
+                "practical_em": {
+                  "gains": 7,
+                  "losses": 0,
+                  "gain_ids": [
+                    "PMID42591458_Q01",
+                    "PMID36339386_Q01",
+                    "PMID32545223_Q01",
+                    "PMID42081476_Q01",
+                    "PMID37602610_Q01",
+                    "PMID35468752_Q01",
+                    "PMID41362233_Q01"
+                  ],
+                  "loss_ids": []
+                },
+                "common_numeric_caer": {
+                  "n": 26,
+                  "ids": [
+                    "PMID31531367_Q01",
+                    "PMID42194693_Q01",
+                    "PMID43017259_Q01",
+                    "PMID42646217_Q01",
+                    "PMID26941513_Q01",
+                    "PMID38812655_Q01",
+                    "PMID32342053_Q01",
+                    "PMID41555111_Q01",
+                    "PMID31849400_Q01",
+                    "PMID26869754_Q01",
+                    "PMID42412283_Q01",
+                    "PMID32764861_Q01",
+                    "PMID27486301_Q01",
+                    "PMID40212934_Q01",
+                    "PMID24212838_Q01",
+                    "PMID27418806_Q01",
+                    "PMID16780595_Q01",
+                    "PMID37882099_Q01",
+                    "PMID25999691_Q01",
+                    "PMID22815640_Q01",
+                    "PMID28299001_Q01",
+                    "PMID33262569_Q01",
+                    "PMID42718940_Q01",
+                    "PMID27239583_Q01",
+                    "PMID25135812_Q01",
+                    "PMID25630007_Q01"
+                  ],
+                  "baseline": {
+                    "errors": 12,
+                    "rate": 0.46153846153846156
+                  },
+                  "current": {
+                    "errors": 11,
+                    "rate": 0.4230769230769231
+                  }
+                }
+              }
+            }
+          },
+          "2_Coord-Row": {
+            "scores": {
+              "strict_em": {
+                "correct": 23,
+                "n": 54,
+                "rate": 0.425926
+              },
+              "practical_em": {
+                "correct": 26,
+                "n": 54,
+                "rate": 0.481481
+              },
+              "caer": {
+                "errors": 14,
+                "n": 37,
+                "rate": 0.3783783783783784
+              }
+            },
+            "status": {
+              "ok": 54
+            },
+            "paired": {
+              "2_L0": {
+                "strict_em": {
+                  "gains": 3,
+                  "losses": 2,
+                  "gain_ids": [
+                    "PMID33169543_Q01",
+                    "PMID26941513_Q01",
+                    "PMID41334295_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID38863249_Q01",
+                    "PMID42081476_Q01"
+                  ]
+                },
+                "practical_em": {
+                  "gains": 2,
+                  "losses": 3,
+                  "gain_ids": [
+                    "PMID33169543_Q01",
+                    "PMID26941513_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID38863249_Q01",
+                    "PMID32545223_Q01",
+                    "PMID22815640_Q01"
+                  ]
+                },
+                "common_numeric_caer": {
+                  "n": 34,
+                  "ids": [
+                    "PMID31531367_Q01",
+                    "PMID42194693_Q01",
+                    "PMID41585985_Q01",
+                    "PMID42591458_Q01",
+                    "PMID43017259_Q01",
+                    "PMID42646217_Q01",
+                    "PMID36339386_Q01",
+                    "PMID26941513_Q01",
+                    "PMID38863249_Q01",
+                    "PMID38812655_Q01",
+                    "PMID32342053_Q01",
+                    "PMID41555111_Q01",
+                    "PMID31849400_Q01",
+                    "PMID42081476_Q01",
+                    "PMID26869754_Q01",
+                    "PMID42412283_Q01",
+                    "PMID32764861_Q01",
+                    "PMID37602610_Q01",
+                    "PMID27486301_Q01",
+                    "PMID40212934_Q01",
+                    "PMID24212838_Q01",
+                    "PMID27418806_Q01",
+                    "PMID35468752_Q01",
+                    "PMID16780595_Q01",
+                    "PMID37882099_Q01",
+                    "PMID41362233_Q01",
+                    "PMID25999691_Q01",
+                    "PMID22815640_Q01",
+                    "PMID28299001_Q01",
+                    "PMID33262569_Q01",
+                    "PMID42718940_Q01",
+                    "PMID27239583_Q01",
+                    "PMID25135812_Q01",
+                    "PMID25630007_Q01"
+                  ],
+                  "baseline": {
+                    "errors": 12,
+                    "rate": 0.35294117647058826
+                  },
+                  "current": {
+                    "errors": 13,
+                    "rate": 0.38235294117647056
+                  }
+                }
+              },
+              "2_L4": {
+                "strict_em": {
+                  "gains": 7,
+                  "losses": 0,
+                  "gain_ids": [
+                    "PMID33169543_Q01",
+                    "PMID42591458_Q01",
+                    "PMID36339386_Q01",
+                    "PMID26869754_Q01",
+                    "PMID37602610_Q01",
+                    "PMID35468752_Q01",
+                    "PMID41362233_Q01"
+                  ],
+                  "loss_ids": []
+                },
+                "practical_em": {
+                  "gains": 8,
+                  "losses": 0,
+                  "gain_ids": [
+                    "PMID33169543_Q01",
+                    "PMID42591458_Q01",
+                    "PMID36339386_Q01",
+                    "PMID42081476_Q01",
+                    "PMID26869754_Q01",
+                    "PMID37602610_Q01",
+                    "PMID35468752_Q01",
+                    "PMID41362233_Q01"
+                  ],
+                  "loss_ids": []
+                },
+                "common_numeric_caer": {
+                  "n": 28,
+                  "ids": [
+                    "PMID31531367_Q01",
+                    "PMID42194693_Q01",
+                    "PMID41585985_Q01",
+                    "PMID43017259_Q01",
+                    "PMID42646217_Q01",
+                    "PMID26941513_Q01",
+                    "PMID38812655_Q01",
+                    "PMID32342053_Q01",
+                    "PMID41555111_Q01",
+                    "PMID31849400_Q01",
+                    "PMID26869754_Q01",
+                    "PMID42412283_Q01",
+                    "PMID32764861_Q01",
+                    "PMID27486301_Q01",
+                    "PMID40212934_Q01",
+                    "PMID24212838_Q01",
+                    "PMID27418806_Q01",
+                    "PMID16780595_Q01",
+                    "PMID37882099_Q01",
+                    "PMID41334295_Q01",
+                    "PMID25999691_Q01",
+                    "PMID22815640_Q01",
+                    "PMID28299001_Q01",
+                    "PMID33262569_Q01",
+                    "PMID42718940_Q01",
+                    "PMID27239583_Q01",
+                    "PMID25135812_Q01",
+                    "PMID25630007_Q01"
+                  ],
+                  "baseline": {
+                    "errors": 12,
+                    "rate": 0.42857142857142855
+                  },
+                  "current": {
+                    "errors": 11,
+                    "rate": 0.39285714285714285
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "l4_input_fit": {
+        "n": 45,
+        "ids": [
+          "PMID33169543_Q01",
+          "PMID26903314_Q01",
+          "PMID31531367_Q01",
+          "PMID42194693_Q01",
+          "PMID41585985_Q01",
+          "PMID43017259_Q01",
+          "PMID42646217_Q01",
+          "PMID29390529_Q01",
+          "PMID27994310_Q01",
+          "PMID26941513_Q01",
+          "PMID42464006_Q01",
+          "PMID32545223_Q01",
+          "PMID30692744_Q01",
+          "PMID38812655_Q01",
+          "PMID30962853_Q01",
+          "PMID25475143_Q01",
+          "PMID32040462_Q01",
+          "PMID30131624_Q01",
+          "PMID32342053_Q01",
+          "PMID41555111_Q01",
+          "PMID32994868_Q01",
+          "PMID29657529_Q01",
+          "PMID31849400_Q01",
+          "PMID26869754_Q01",
+          "PMID42412283_Q01",
+          "PMID32764861_Q01",
+          "PMID27486301_Q01",
+          "PMID40212934_Q01",
+          "PMID27239584_Q01",
+          "PMID24212838_Q01",
+          "PMID37615697_Q01",
+          "PMID27418806_Q01",
+          "PMID25276652_Q01",
+          "PMID16780595_Q01",
+          "PMID37882099_Q01",
+          "PMID41334295_Q01",
+          "PMID25999691_Q01",
+          "PMID22815640_Q01",
+          "PMID28299001_Q01",
+          "PMID33262569_Q01",
+          "PMID42718940_Q01",
+          "PMID27239583_Q01",
+          "PMID25135812_Q01",
+          "PMID25630007_Q01",
+          "PMID41462965_Q01"
+        ],
+        "formats": {
+          "2_No-Table": {
+            "scores": {
+              "strict_em": {
+                "correct": 11,
+                "n": 45,
+                "rate": 0.244444
+              },
+              "practical_em": {
+                "correct": 14,
+                "n": 45,
+                "rate": 0.311111
+              },
+              "caer": {
+                "errors": 7,
+                "n": 18,
+                "rate": 0.3888888888888889
+              }
+            },
+            "status": {
+              "ok": 45
+            },
+            "paired": {
+              "2_L0": {
+                "strict_em": {
+                  "gains": 3,
+                  "losses": 7,
+                  "gain_ids": [
+                    "PMID43017259_Q01",
+                    "PMID26941513_Q01",
+                    "PMID41334295_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID31531367_Q01",
+                    "PMID32342053_Q01",
+                    "PMID26869754_Q01",
+                    "PMID42412283_Q01",
+                    "PMID24212838_Q01",
+                    "PMID16780595_Q01",
+                    "PMID33262569_Q01"
+                  ]
+                },
+                "practical_em": {
+                  "gains": 3,
+                  "losses": 9,
+                  "gain_ids": [
+                    "PMID43017259_Q01",
+                    "PMID26941513_Q01",
+                    "PMID42464006_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID31531367_Q01",
+                    "PMID42194693_Q01",
+                    "PMID32545223_Q01",
+                    "PMID32342053_Q01",
+                    "PMID26869754_Q01",
+                    "PMID42412283_Q01",
+                    "PMID24212838_Q01",
+                    "PMID16780595_Q01",
+                    "PMID33262569_Q01"
+                  ]
+                },
+                "common_numeric_caer": {
+                  "n": 17,
+                  "ids": [
+                    "PMID41585985_Q01",
+                    "PMID43017259_Q01",
+                    "PMID42646217_Q01",
+                    "PMID26941513_Q01",
+                    "PMID31849400_Q01",
+                    "PMID26869754_Q01",
+                    "PMID32764861_Q01",
+                    "PMID27486301_Q01",
+                    "PMID40212934_Q01",
+                    "PMID27239584_Q01",
+                    "PMID37882099_Q01",
+                    "PMID25999691_Q01",
+                    "PMID22815640_Q01",
+                    "PMID28299001_Q01",
+                    "PMID27239583_Q01",
+                    "PMID25135812_Q01",
+                    "PMID25630007_Q01"
+                  ],
+                  "baseline": {
+                    "errors": 8,
+                    "rate": 0.47058823529411764
+                  },
+                  "current": {
+                    "errors": 7,
+                    "rate": 0.4117647058823529
+                  }
+                }
+              },
+              "2_L4": {
+                "strict_em": {
+                  "gains": 1,
+                  "losses": 6,
+                  "gain_ids": [
+                    "PMID43017259_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID31531367_Q01",
+                    "PMID32342053_Q01",
+                    "PMID42412283_Q01",
+                    "PMID24212838_Q01",
+                    "PMID16780595_Q01",
+                    "PMID33262569_Q01"
+                  ]
+                },
+                "practical_em": {
+                  "gains": 3,
+                  "losses": 7,
+                  "gain_ids": [
+                    "PMID43017259_Q01",
+                    "PMID42464006_Q01",
+                    "PMID22815640_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID31531367_Q01",
+                    "PMID42194693_Q01",
+                    "PMID32342053_Q01",
+                    "PMID42412283_Q01",
+                    "PMID24212838_Q01",
+                    "PMID16780595_Q01",
+                    "PMID33262569_Q01"
+                  ]
+                },
+                "common_numeric_caer": {
+                  "n": 17,
+                  "ids": [
+                    "PMID41585985_Q01",
+                    "PMID43017259_Q01",
+                    "PMID42646217_Q01",
+                    "PMID26941513_Q01",
+                    "PMID31849400_Q01",
+                    "PMID26869754_Q01",
+                    "PMID32764861_Q01",
+                    "PMID27486301_Q01",
+                    "PMID40212934_Q01",
+                    "PMID37882099_Q01",
+                    "PMID41334295_Q01",
+                    "PMID25999691_Q01",
+                    "PMID22815640_Q01",
+                    "PMID28299001_Q01",
+                    "PMID27239583_Q01",
+                    "PMID25135812_Q01",
+                    "PMID25630007_Q01"
+                  ],
+                  "baseline": {
+                    "errors": 7,
+                    "rate": 0.4117647058823529
+                  },
+                  "current": {
+                    "errors": 6,
+                    "rate": 0.35294117647058826
+                  }
+                }
+              }
+            }
+          },
+          "2_L0": {
+            "scores": {
+              "strict_em": {
+                "correct": 15,
+                "n": 45,
+                "rate": 0.333333
+              },
+              "practical_em": {
+                "correct": 20,
+                "n": 45,
+                "rate": 0.444444
+              },
+              "caer": {
+                "errors": 13,
+                "n": 28,
+                "rate": 0.4642857142857143
+              }
+            },
+            "status": {
+              "ok": 45
+            },
+            "paired": {
+              "2_L0": {
+                "strict_em": {
+                  "gains": 0,
+                  "losses": 0,
+                  "gain_ids": [],
+                  "loss_ids": []
+                },
+                "practical_em": {
+                  "gains": 0,
+                  "losses": 0,
+                  "gain_ids": [],
+                  "loss_ids": []
+                },
+                "common_numeric_caer": {
+                  "n": 28,
+                  "ids": [
+                    "PMID31531367_Q01",
+                    "PMID42194693_Q01",
+                    "PMID41585985_Q01",
+                    "PMID43017259_Q01",
+                    "PMID42646217_Q01",
+                    "PMID26941513_Q01",
+                    "PMID38812655_Q01",
+                    "PMID32342053_Q01",
+                    "PMID41555111_Q01",
+                    "PMID31849400_Q01",
+                    "PMID26869754_Q01",
+                    "PMID42412283_Q01",
+                    "PMID32764861_Q01",
+                    "PMID27486301_Q01",
+                    "PMID40212934_Q01",
+                    "PMID27239584_Q01",
+                    "PMID24212838_Q01",
+                    "PMID27418806_Q01",
+                    "PMID16780595_Q01",
+                    "PMID37882099_Q01",
+                    "PMID25999691_Q01",
+                    "PMID22815640_Q01",
+                    "PMID28299001_Q01",
+                    "PMID33262569_Q01",
+                    "PMID42718940_Q01",
+                    "PMID27239583_Q01",
+                    "PMID25135812_Q01",
+                    "PMID25630007_Q01"
+                  ],
+                  "baseline": {
+                    "errors": 13,
+                    "rate": 0.4642857142857143
+                  },
+                  "current": {
+                    "errors": 13,
+                    "rate": 0.4642857142857143
+                  }
+                }
+              },
+              "2_L4": {
+                "strict_em": {
+                  "gains": 1,
+                  "losses": 2,
+                  "gain_ids": [
+                    "PMID26869754_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID26941513_Q01",
+                    "PMID41334295_Q01"
+                  ]
+                },
+                "practical_em": {
+                  "gains": 3,
+                  "losses": 1,
+                  "gain_ids": [
+                    "PMID32545223_Q01",
+                    "PMID26869754_Q01",
+                    "PMID22815640_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID26941513_Q01"
+                  ]
+                },
+                "common_numeric_caer": {
+                  "n": 27,
+                  "ids": [
+                    "PMID31531367_Q01",
+                    "PMID42194693_Q01",
+                    "PMID41585985_Q01",
+                    "PMID43017259_Q01",
+                    "PMID42646217_Q01",
+                    "PMID26941513_Q01",
+                    "PMID38812655_Q01",
+                    "PMID32342053_Q01",
+                    "PMID41555111_Q01",
+                    "PMID31849400_Q01",
+                    "PMID26869754_Q01",
+                    "PMID42412283_Q01",
+                    "PMID32764861_Q01",
+                    "PMID27486301_Q01",
+                    "PMID40212934_Q01",
+                    "PMID24212838_Q01",
+                    "PMID27418806_Q01",
+                    "PMID16780595_Q01",
+                    "PMID37882099_Q01",
+                    "PMID25999691_Q01",
+                    "PMID22815640_Q01",
+                    "PMID28299001_Q01",
+                    "PMID33262569_Q01",
+                    "PMID42718940_Q01",
+                    "PMID27239583_Q01",
+                    "PMID25135812_Q01",
+                    "PMID25630007_Q01"
+                  ],
+                  "baseline": {
+                    "errors": 12,
+                    "rate": 0.4444444444444444
+                  },
+                  "current": {
+                    "errors": 12,
+                    "rate": 0.4444444444444444
+                  }
+                }
+              }
+            }
+          },
+          "2_L2-L3": {
+            "scores": {
+              "strict_em": {
+                "correct": 17,
+                "n": 45,
+                "rate": 0.377778
+              },
+              "practical_em": {
+                "correct": 21,
+                "n": 45,
+                "rate": 0.466667
+              },
+              "caer": {
+                "errors": 11,
+                "n": 28,
+                "rate": 0.39285714285714285
+              }
+            },
+            "status": {
+              "ok": 44,
+              "truncated": 1
+            },
+            "paired": {
+              "2_L0": {
+                "strict_em": {
+                  "gains": 3,
+                  "losses": 1,
+                  "gain_ids": [
+                    "PMID42646217_Q01",
+                    "PMID26941513_Q01",
+                    "PMID41334295_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID26869754_Q01"
+                  ]
+                },
+                "practical_em": {
+                  "gains": 2,
+                  "losses": 1,
+                  "gain_ids": [
+                    "PMID42646217_Q01",
+                    "PMID26941513_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID26869754_Q01"
+                  ]
+                },
+                "common_numeric_caer": {
+                  "n": 26,
+                  "ids": [
+                    "PMID31531367_Q01",
+                    "PMID42194693_Q01",
+                    "PMID41585985_Q01",
+                    "PMID43017259_Q01",
+                    "PMID42646217_Q01",
+                    "PMID26941513_Q01",
+                    "PMID38812655_Q01",
+                    "PMID32342053_Q01",
+                    "PMID41555111_Q01",
+                    "PMID31849400_Q01",
+                    "PMID26869754_Q01",
+                    "PMID42412283_Q01",
+                    "PMID32764861_Q01",
+                    "PMID40212934_Q01",
+                    "PMID24212838_Q01",
+                    "PMID27418806_Q01",
+                    "PMID16780595_Q01",
+                    "PMID37882099_Q01",
+                    "PMID25999691_Q01",
+                    "PMID22815640_Q01",
+                    "PMID28299001_Q01",
+                    "PMID33262569_Q01",
+                    "PMID42718940_Q01",
+                    "PMID27239583_Q01",
+                    "PMID25135812_Q01",
+                    "PMID25630007_Q01"
+                  ],
+                  "baseline": {
+                    "errors": 11,
+                    "rate": 0.4230769230769231
+                  },
+                  "current": {
+                    "errors": 10,
+                    "rate": 0.38461538461538464
+                  }
+                }
+              },
+              "2_L4": {
+                "strict_em": {
+                  "gains": 1,
+                  "losses": 0,
+                  "gain_ids": [
+                    "PMID42646217_Q01"
+                  ],
+                  "loss_ids": []
+                },
+                "practical_em": {
+                  "gains": 3,
+                  "losses": 0,
+                  "gain_ids": [
+                    "PMID42646217_Q01",
+                    "PMID32545223_Q01",
+                    "PMID22815640_Q01"
+                  ],
+                  "loss_ids": []
+                },
+                "common_numeric_caer": {
+                  "n": 27,
+                  "ids": [
+                    "PMID31531367_Q01",
+                    "PMID42194693_Q01",
+                    "PMID41585985_Q01",
+                    "PMID43017259_Q01",
+                    "PMID42646217_Q01",
+                    "PMID26941513_Q01",
+                    "PMID38812655_Q01",
+                    "PMID32342053_Q01",
+                    "PMID41555111_Q01",
+                    "PMID31849400_Q01",
+                    "PMID26869754_Q01",
+                    "PMID42412283_Q01",
+                    "PMID32764861_Q01",
+                    "PMID40212934_Q01",
+                    "PMID24212838_Q01",
+                    "PMID27418806_Q01",
+                    "PMID16780595_Q01",
+                    "PMID37882099_Q01",
+                    "PMID41334295_Q01",
+                    "PMID25999691_Q01",
+                    "PMID22815640_Q01",
+                    "PMID28299001_Q01",
+                    "PMID33262569_Q01",
+                    "PMID42718940_Q01",
+                    "PMID27239583_Q01",
+                    "PMID25135812_Q01",
+                    "PMID25630007_Q01"
+                  ],
+                  "baseline": {
+                    "errors": 11,
+                    "rate": 0.4074074074074074
+                  },
+                  "current": {
+                    "errors": 10,
+                    "rate": 0.37037037037037035
+                  }
+                }
+              }
+            }
+          },
+          "2_L4": {
+            "scores": {
+              "strict_em": {
+                "correct": 16,
+                "n": 45,
+                "rate": 0.355556
+              },
+              "practical_em": {
+                "correct": 18,
+                "n": 45,
+                "rate": 0.4
+              },
+              "caer": {
+                "errors": 12,
+                "n": 28,
+                "rate": 0.42857142857142855
+              }
+            },
+            "status": {
+              "ok": 44,
+              "truncated": 1
+            },
+            "paired": {
+              "2_L0": {
+                "strict_em": {
+                  "gains": 2,
+                  "losses": 1,
+                  "gain_ids": [
+                    "PMID26941513_Q01",
+                    "PMID41334295_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID26869754_Q01"
+                  ]
+                },
+                "practical_em": {
+                  "gains": 1,
+                  "losses": 3,
+                  "gain_ids": [
+                    "PMID26941513_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID32545223_Q01",
+                    "PMID26869754_Q01",
+                    "PMID22815640_Q01"
+                  ]
+                },
+                "common_numeric_caer": {
+                  "n": 27,
+                  "ids": [
+                    "PMID31531367_Q01",
+                    "PMID42194693_Q01",
+                    "PMID41585985_Q01",
+                    "PMID43017259_Q01",
+                    "PMID42646217_Q01",
+                    "PMID26941513_Q01",
+                    "PMID38812655_Q01",
+                    "PMID32342053_Q01",
+                    "PMID41555111_Q01",
+                    "PMID31849400_Q01",
+                    "PMID26869754_Q01",
+                    "PMID42412283_Q01",
+                    "PMID32764861_Q01",
+                    "PMID27486301_Q01",
+                    "PMID40212934_Q01",
+                    "PMID24212838_Q01",
+                    "PMID27418806_Q01",
+                    "PMID16780595_Q01",
+                    "PMID37882099_Q01",
+                    "PMID25999691_Q01",
+                    "PMID22815640_Q01",
+                    "PMID28299001_Q01",
+                    "PMID33262569_Q01",
+                    "PMID42718940_Q01",
+                    "PMID27239583_Q01",
+                    "PMID25135812_Q01",
+                    "PMID25630007_Q01"
+                  ],
+                  "baseline": {
+                    "errors": 12,
+                    "rate": 0.4444444444444444
+                  },
+                  "current": {
+                    "errors": 12,
+                    "rate": 0.4444444444444444
+                  }
+                }
+              },
+              "2_L4": {
+                "strict_em": {
+                  "gains": 0,
+                  "losses": 0,
+                  "gain_ids": [],
+                  "loss_ids": []
+                },
+                "practical_em": {
+                  "gains": 0,
+                  "losses": 0,
+                  "gain_ids": [],
+                  "loss_ids": []
+                },
+                "common_numeric_caer": {
+                  "n": 28,
+                  "ids": [
+                    "PMID31531367_Q01",
+                    "PMID42194693_Q01",
+                    "PMID41585985_Q01",
+                    "PMID43017259_Q01",
+                    "PMID42646217_Q01",
+                    "PMID26941513_Q01",
+                    "PMID38812655_Q01",
+                    "PMID32342053_Q01",
+                    "PMID41555111_Q01",
+                    "PMID31849400_Q01",
+                    "PMID26869754_Q01",
+                    "PMID42412283_Q01",
+                    "PMID32764861_Q01",
+                    "PMID27486301_Q01",
+                    "PMID40212934_Q01",
+                    "PMID24212838_Q01",
+                    "PMID27418806_Q01",
+                    "PMID16780595_Q01",
+                    "PMID37882099_Q01",
+                    "PMID41334295_Q01",
+                    "PMID25999691_Q01",
+                    "PMID22815640_Q01",
+                    "PMID28299001_Q01",
+                    "PMID33262569_Q01",
+                    "PMID42718940_Q01",
+                    "PMID27239583_Q01",
+                    "PMID25135812_Q01",
+                    "PMID25630007_Q01"
+                  ],
+                  "baseline": {
+                    "errors": 12,
+                    "rate": 0.42857142857142855
+                  },
+                  "current": {
+                    "errors": 12,
+                    "rate": 0.42857142857142855
+                  }
+                }
+              }
+            }
+          },
+          "2_LOO-4": {
+            "scores": {
+              "strict_em": {
+                "correct": 17,
+                "n": 45,
+                "rate": 0.377778
+              },
+              "practical_em": {
+                "correct": 19,
+                "n": 45,
+                "rate": 0.422222
+              },
+              "caer": {
+                "errors": 10,
+                "n": 27,
+                "rate": 0.37037037037037035
+              }
+            },
+            "status": {
+              "ok": 45
+            },
+            "paired": {
+              "2_L0": {
+                "strict_em": {
+                  "gains": 3,
+                  "losses": 1,
+                  "gain_ids": [
+                    "PMID42194693_Q01",
+                    "PMID26941513_Q01",
+                    "PMID41334295_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID28299001_Q01"
+                  ]
+                },
+                "practical_em": {
+                  "gains": 1,
+                  "losses": 2,
+                  "gain_ids": [
+                    "PMID26941513_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID32545223_Q01",
+                    "PMID28299001_Q01"
+                  ]
+                },
+                "common_numeric_caer": {
+                  "n": 26,
+                  "ids": [
+                    "PMID31531367_Q01",
+                    "PMID42194693_Q01",
+                    "PMID41585985_Q01",
+                    "PMID43017259_Q01",
+                    "PMID42646217_Q01",
+                    "PMID26941513_Q01",
+                    "PMID38812655_Q01",
+                    "PMID32342053_Q01",
+                    "PMID41555111_Q01",
+                    "PMID31849400_Q01",
+                    "PMID26869754_Q01",
+                    "PMID42412283_Q01",
+                    "PMID32764861_Q01",
+                    "PMID27486301_Q01",
+                    "PMID40212934_Q01",
+                    "PMID24212838_Q01",
+                    "PMID27418806_Q01",
+                    "PMID16780595_Q01",
+                    "PMID37882099_Q01",
+                    "PMID25999691_Q01",
+                    "PMID22815640_Q01",
+                    "PMID33262569_Q01",
+                    "PMID42718940_Q01",
+                    "PMID27239583_Q01",
+                    "PMID25135812_Q01",
+                    "PMID25630007_Q01"
+                  ],
+                  "baseline": {
+                    "errors": 12,
+                    "rate": 0.46153846153846156
+                  },
+                  "current": {
+                    "errors": 10,
+                    "rate": 0.38461538461538464
+                  }
+                }
+              },
+              "2_L4": {
+                "strict_em": {
+                  "gains": 2,
+                  "losses": 1,
+                  "gain_ids": [
+                    "PMID42194693_Q01",
+                    "PMID26869754_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID28299001_Q01"
+                  ]
+                },
+                "practical_em": {
+                  "gains": 2,
+                  "losses": 1,
+                  "gain_ids": [
+                    "PMID26869754_Q01",
+                    "PMID22815640_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID28299001_Q01"
+                  ]
+                },
+                "common_numeric_caer": {
+                  "n": 27,
+                  "ids": [
+                    "PMID31531367_Q01",
+                    "PMID42194693_Q01",
+                    "PMID41585985_Q01",
+                    "PMID43017259_Q01",
+                    "PMID42646217_Q01",
+                    "PMID26941513_Q01",
+                    "PMID38812655_Q01",
+                    "PMID32342053_Q01",
+                    "PMID41555111_Q01",
+                    "PMID31849400_Q01",
+                    "PMID26869754_Q01",
+                    "PMID42412283_Q01",
+                    "PMID32764861_Q01",
+                    "PMID27486301_Q01",
+                    "PMID40212934_Q01",
+                    "PMID24212838_Q01",
+                    "PMID27418806_Q01",
+                    "PMID16780595_Q01",
+                    "PMID37882099_Q01",
+                    "PMID41334295_Q01",
+                    "PMID25999691_Q01",
+                    "PMID22815640_Q01",
+                    "PMID33262569_Q01",
+                    "PMID42718940_Q01",
+                    "PMID27239583_Q01",
+                    "PMID25135812_Q01",
+                    "PMID25630007_Q01"
+                  ],
+                  "baseline": {
+                    "errors": 12,
+                    "rate": 0.4444444444444444
+                  },
+                  "current": {
+                    "errors": 10,
+                    "rate": 0.37037037037037035
+                  }
+                }
+              }
+            }
+          },
+          "2_L4-Compact": {
+            "scores": {
+              "strict_em": {
+                "correct": 16,
+                "n": 45,
+                "rate": 0.355556
+              },
+              "practical_em": {
+                "correct": 19,
+                "n": 45,
+                "rate": 0.422222
+              },
+              "caer": {
+                "errors": 11,
+                "n": 27,
+                "rate": 0.4074074074074074
+              }
+            },
+            "status": {
+              "ok": 45
+            },
+            "paired": {
+              "2_L0": {
+                "strict_em": {
+                  "gains": 3,
+                  "losses": 2,
+                  "gain_ids": [
+                    "PMID42194693_Q01",
+                    "PMID26941513_Q01",
+                    "PMID32545223_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID41585985_Q01",
+                    "PMID26869754_Q01"
+                  ]
+                },
+                "practical_em": {
+                  "gains": 1,
+                  "losses": 2,
+                  "gain_ids": [
+                    "PMID26941513_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID26869754_Q01",
+                    "PMID22815640_Q01"
+                  ]
+                },
+                "common_numeric_caer": {
+                  "n": 26,
+                  "ids": [
+                    "PMID31531367_Q01",
+                    "PMID42194693_Q01",
+                    "PMID43017259_Q01",
+                    "PMID42646217_Q01",
+                    "PMID26941513_Q01",
+                    "PMID38812655_Q01",
+                    "PMID32342053_Q01",
+                    "PMID41555111_Q01",
+                    "PMID31849400_Q01",
+                    "PMID26869754_Q01",
+                    "PMID42412283_Q01",
+                    "PMID32764861_Q01",
+                    "PMID27486301_Q01",
+                    "PMID40212934_Q01",
+                    "PMID24212838_Q01",
+                    "PMID27418806_Q01",
+                    "PMID16780595_Q01",
+                    "PMID37882099_Q01",
+                    "PMID25999691_Q01",
+                    "PMID22815640_Q01",
+                    "PMID28299001_Q01",
+                    "PMID33262569_Q01",
+                    "PMID42718940_Q01",
+                    "PMID27239583_Q01",
+                    "PMID25135812_Q01",
+                    "PMID25630007_Q01"
+                  ],
+                  "baseline": {
+                    "errors": 12,
+                    "rate": 0.46153846153846156
+                  },
+                  "current": {
+                    "errors": 11,
+                    "rate": 0.4230769230769231
+                  }
+                }
+              },
+              "2_L4": {
+                "strict_em": {
+                  "gains": 2,
+                  "losses": 2,
+                  "gain_ids": [
+                    "PMID42194693_Q01",
+                    "PMID32545223_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID41585985_Q01",
+                    "PMID41334295_Q01"
+                  ]
+                },
+                "practical_em": {
+                  "gains": 1,
+                  "losses": 0,
+                  "gain_ids": [
+                    "PMID32545223_Q01"
+                  ],
+                  "loss_ids": []
+                },
+                "common_numeric_caer": {
+                  "n": 26,
+                  "ids": [
+                    "PMID31531367_Q01",
+                    "PMID42194693_Q01",
+                    "PMID43017259_Q01",
+                    "PMID42646217_Q01",
+                    "PMID26941513_Q01",
+                    "PMID38812655_Q01",
+                    "PMID32342053_Q01",
+                    "PMID41555111_Q01",
+                    "PMID31849400_Q01",
+                    "PMID26869754_Q01",
+                    "PMID42412283_Q01",
+                    "PMID32764861_Q01",
+                    "PMID27486301_Q01",
+                    "PMID40212934_Q01",
+                    "PMID24212838_Q01",
+                    "PMID27418806_Q01",
+                    "PMID16780595_Q01",
+                    "PMID37882099_Q01",
+                    "PMID25999691_Q01",
+                    "PMID22815640_Q01",
+                    "PMID28299001_Q01",
+                    "PMID33262569_Q01",
+                    "PMID42718940_Q01",
+                    "PMID27239583_Q01",
+                    "PMID25135812_Q01",
+                    "PMID25630007_Q01"
+                  ],
+                  "baseline": {
+                    "errors": 12,
+                    "rate": 0.46153846153846156
+                  },
+                  "current": {
+                    "errors": 11,
+                    "rate": 0.4230769230769231
+                  }
+                }
+              }
+            }
+          },
+          "2_Coord-Row": {
+            "scores": {
+              "strict_em": {
+                "correct": 18,
+                "n": 45,
+                "rate": 0.4
+              },
+              "practical_em": {
+                "correct": 20,
+                "n": 45,
+                "rate": 0.444444
+              },
+              "caer": {
+                "errors": 12,
+                "n": 30,
+                "rate": 0.4
+              }
+            },
+            "status": {
+              "ok": 45
+            },
+            "paired": {
+              "2_L0": {
+                "strict_em": {
+                  "gains": 3,
+                  "losses": 0,
+                  "gain_ids": [
+                    "PMID33169543_Q01",
+                    "PMID26941513_Q01",
+                    "PMID41334295_Q01"
+                  ],
+                  "loss_ids": []
+                },
+                "practical_em": {
+                  "gains": 2,
+                  "losses": 2,
+                  "gain_ids": [
+                    "PMID33169543_Q01",
+                    "PMID26941513_Q01"
+                  ],
+                  "loss_ids": [
+                    "PMID32545223_Q01",
+                    "PMID22815640_Q01"
+                  ]
+                },
+                "common_numeric_caer": {
+                  "n": 27,
+                  "ids": [
+                    "PMID31531367_Q01",
+                    "PMID42194693_Q01",
+                    "PMID41585985_Q01",
+                    "PMID43017259_Q01",
+                    "PMID42646217_Q01",
+                    "PMID26941513_Q01",
+                    "PMID38812655_Q01",
+                    "PMID32342053_Q01",
+                    "PMID41555111_Q01",
+                    "PMID31849400_Q01",
+                    "PMID26869754_Q01",
+                    "PMID42412283_Q01",
+                    "PMID32764861_Q01",
+                    "PMID27486301_Q01",
+                    "PMID40212934_Q01",
+                    "PMID24212838_Q01",
+                    "PMID27418806_Q01",
+                    "PMID16780595_Q01",
+                    "PMID37882099_Q01",
+                    "PMID25999691_Q01",
+                    "PMID22815640_Q01",
+                    "PMID28299001_Q01",
+                    "PMID33262569_Q01",
+                    "PMID42718940_Q01",
+                    "PMID27239583_Q01",
+                    "PMID25135812_Q01",
+                    "PMID25630007_Q01"
+                  ],
+                  "baseline": {
+                    "errors": 12,
+                    "rate": 0.4444444444444444
+                  },
+                  "current": {
+                    "errors": 11,
+                    "rate": 0.4074074074074074
+                  }
+                }
+              },
+              "2_L4": {
+                "strict_em": {
+                  "gains": 2,
+                  "losses": 0,
+                  "gain_ids": [
+                    "PMID33169543_Q01",
+                    "PMID26869754_Q01"
+                  ],
+                  "loss_ids": []
+                },
+                "practical_em": {
+                  "gains": 2,
+                  "losses": 0,
+                  "gain_ids": [
+                    "PMID33169543_Q01",
+                    "PMID26869754_Q01"
+                  ],
+                  "loss_ids": []
+                },
+                "common_numeric_caer": {
+                  "n": 28,
+                  "ids": [
+                    "PMID31531367_Q01",
+                    "PMID42194693_Q01",
+                    "PMID41585985_Q01",
+                    "PMID43017259_Q01",
+                    "PMID42646217_Q01",
+                    "PMID26941513_Q01",
+                    "PMID38812655_Q01",
+                    "PMID32342053_Q01",
+                    "PMID41555111_Q01",
+                    "PMID31849400_Q01",
+                    "PMID26869754_Q01",
+                    "PMID42412283_Q01",
+                    "PMID32764861_Q01",
+                    "PMID27486301_Q01",
+                    "PMID40212934_Q01",
+                    "PMID24212838_Q01",
+                    "PMID27418806_Q01",
+                    "PMID16780595_Q01",
+                    "PMID37882099_Q01",
+                    "PMID41334295_Q01",
+                    "PMID25999691_Q01",
+                    "PMID22815640_Q01",
+                    "PMID28299001_Q01",
+                    "PMID33262569_Q01",
+                    "PMID42718940_Q01",
+                    "PMID27239583_Q01",
+                    "PMID25135812_Q01",
+                    "PMID25630007_Q01"
+                  ],
+                  "baseline": {
+                    "errors": 12,
+                    "rate": 0.42857142857142855
+                  },
+                  "current": {
+                    "errors": 11,
+                    "rate": 0.39285714285714285
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "l4_overflow": 25,
+  "r0_matched_eligible": true
+}

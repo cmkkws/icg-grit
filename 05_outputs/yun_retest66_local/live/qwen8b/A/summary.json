@@ -1,0 +1,165 @@
+{
+  "n": 66,
+  "dry_run": false,
+  "scores": {
+    "official_em": {
+      "correct": 32,
+      "n": 66,
+      "rate": 0.484848
+    },
+    "direct_em": {
+      "correct": 33,
+      "n": 66,
+      "rate": 0.5
+    }
+  },
+  "context_changes": {},
+  "cost": {
+    "required_input_tokens": {
+      "n": 66,
+      "mean": 3829.015,
+      "median": 3201.5,
+      "p90": 7003,
+      "max": 13732
+    },
+    "sent_input_tokens": {
+      "n": 66,
+      "mean": 3829.015,
+      "median": 3201.5,
+      "p90": 7003,
+      "max": 13732
+    },
+    "standalone_input_tokens": {
+      "n": 66,
+      "mean": 3829.015,
+      "median": 3201.5,
+      "p90": 7003,
+      "max": 13732
+    },
+    "sent_output_tokens": {
+      "n": 66,
+      "mean": 1041.061,
+      "median": 769.5,
+      "p90": 2112,
+      "max": 4034
+    },
+    "secondary_input_tokens": {
+      "n": 66,
+      "mean": 0,
+      "median": 0.0,
+      "p90": 0,
+      "max": 0
+    },
+    "secondary_output_tokens": {
+      "n": 66,
+      "mean": 0,
+      "median": 0.0,
+      "p90": 0,
+      "max": 0
+    },
+    "elapsed_per_question": {
+      "n": 66,
+      "mean": 10.265,
+      "median": 7.2895,
+      "p90": 20.359,
+      "max": 41.297
+    },
+    "standalone_elapsed_sec": {
+      "n": 66,
+      "mean": 10.265,
+      "median": 7.2895,
+      "p90": 20.359,
+      "max": 41.297
+    },
+    "actual_calls": {
+      "n": 66,
+      "mean": 1,
+      "median": 1.0,
+      "p90": 1,
+      "max": 1
+    },
+    "answer_tokens": {
+      "n": 66,
+      "mean": 53.152,
+      "median": 52.0,
+      "p90": 66,
+      "max": 72
+    },
+    "elapsed_per_call": {
+      "n": 66,
+      "mean": 10.265,
+      "median": 7.2895,
+      "p90": 20.359,
+      "max": 41.297
+    },
+    "actual_call_count": 66,
+    "rules": {
+      "triggered": {},
+      "decisions": {},
+      "quote_repairs": 0
+    },
+    "rule_requests": {}
+  },
+  "table_tokens": {
+    "n": 198,
+    "mean": 630.318,
+    "median": 500.0,
+    "p90": 1402,
+    "max": 3417
+  },
+  "table_tokens_per_question": {
+    "n": 66,
+    "mean": 1890.955,
+    "median": 1256.5,
+    "p90": 5341,
+    "max": 11804
+  },
+  "table_l4_ratio_pct": 11.504,
+  "table_saving_pct": 88.496,
+  "input_tokens": {
+    "n": 66,
+    "mean": 3829.015,
+    "median": 3201.5,
+    "p90": 7003,
+    "max": 13732
+  },
+  "total_input_tokens": {
+    "n": 66,
+    "mean": 3829.015,
+    "median": 3201.5,
+    "p90": 7003,
+    "max": 13732
+  },
+  "output_tokens": {
+    "n": 66,
+    "mean": 1041.061,
+    "median": 769.5,
+    "p90": 2112,
+    "max": 4034
+  },
+  "reasoning_tokens": {
+    "n": 66,
+    "mean": 987.909,
+    "median": 724.5,
+    "p90": 2076,
+    "max": 3992
+  },
+  "elapsed_sec": {
+    "n": 66,
+    "mean": 10.265,
+    "median": 7.2895,
+    "p90": 20.359,
+    "max": 41.297
+  },
+  "overflow": 0,
+  "overflow_calls": 0,
+  "secondary_failures": 0,
+  "input_missing": 0,
+  "failures": 0,
+  "truncated": 0,
+  "truncated_calls": 0,
+  "failed_calls": 0,
+  "status_counts": {
+    "ok": 66
+  }
+}

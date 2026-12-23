@@ -1,0 +1,13 @@
+﻿stage	bench	n	prior	primary	correct	secondary	secondary_correct	caer	common_n	prior_common_caer	current_common_caer	gains	losses	corrections	triggers	triggered_questions	gains_vs_first	losses_vs_first	requested_questions	sent	admitted	rejected	failed_or_skipped	added_input	added_output	added_reasoning	added_seconds	overflow	failed_calls	truncated
+5_first_pass	yun	66	5_first_pass	official_em	38	direct_em	39							0	0	0	0	0	66	66	0	0	0	348263	96426	77543	2670.174	0	1	1
+5_first_pass	icg	54	5_first_pass	strict_em	30	practical_em	33	0.25	40	0.25	0.25			0	0	0	0	0	54	54	0	0	0	385621	80767	53838	2320.582	0	0	0
+5_B_basic	yun	66	5_first_pass	official_em	42	direct_em	43					6	2	0	0	0	6	2	0	0	0	0	0	0	0	0	0	0	1	1
+5_B_basic	icg	54	5_first_pass	strict_em	30	practical_em	33	0.25	40	0.25	0.25	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+5_C_before_quote	yun	66	5_B_basic	official_em	42	direct_em	43					0	0	0	0	0	6	2	0	0	0	0	0	0	0	0	0	0	1	1
+5_C_before_quote	icg	54	5_B_basic	strict_em	30	practical_em	33	0.25	40	0.25	0.25	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+5_C_after_quote	yun	66	5_C_before_quote	official_em	42	direct_em	43					0	0	0	0	0	6	2	0	0	0	0	0	0	0	0	0	0	1	1
+5_C_after_quote	icg	54	5_C_before_quote	strict_em	30	practical_em	33	0.25	40	0.25	0.25	0	0	14	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+5_D_refinement	yun	66	5_C_after_quote	official_em	45	direct_em	46					3	0	0	12	10	9	2	10	12	5	7	0	57154	6169	4454	198.797	0	1	1
+5_D_refinement	icg	54	5_C_after_quote	strict_em	30	practical_em	34	0.230769	39	0.23076923076923078	0.23076923076923078	0	0	0	22	20	0	0	20	19	0	18	2	126201	34173	28327	951.703	1	2	1
+5_bundle	yun	66	5_D_refinement	official_em	45	direct_em	46					0	0	0	0	0	9	2	0	0	0	0	0	0	0	0	0	0	1	1
+5_bundle	icg	54	5_D_refinement	strict_em	30	practical_em	34	0.230769	39	0.23076923076923078	0.23076923076923078	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	2	1

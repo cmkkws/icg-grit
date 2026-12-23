@@ -1,0 +1,246 @@
+{
+  "n": 66,
+  "dry_run": false,
+  "scores": {
+    "official_em": {
+      "correct": 1,
+      "n": 66,
+      "rate": 0.015152
+    },
+    "direct_em": {
+      "correct": 1,
+      "n": 66,
+      "rate": 0.015152
+    }
+  },
+  "context_changes": {},
+  "cost": {
+    "required_input_tokens": {
+      "n": 66,
+      "mean": 4456.591,
+      "median": 4085.5,
+      "p90": 7846,
+      "max": 8175
+    },
+    "sent_input_tokens": {
+      "n": 66,
+      "mean": 4457.591,
+      "median": 4086.5,
+      "p90": 7847,
+      "max": 8176
+    },
+    "standalone_input_tokens": {
+      "n": 66,
+      "mean": 4457.591,
+      "median": 4086.5,
+      "p90": 7847,
+      "max": 8176
+    },
+    "sent_output_tokens": {
+      "n": 66,
+      "mean": 4065.379,
+      "median": 4096.0,
+      "p90": 4096,
+      "max": 4096
+    },
+    "secondary_input_tokens": {
+      "n": 66,
+      "mean": 0,
+      "median": 0.0,
+      "p90": 0,
+      "max": 0
+    },
+    "secondary_output_tokens": {
+      "n": 66,
+      "mean": 0,
+      "median": 0.0,
+      "p90": 0,
+      "max": 0
+    },
+    "elapsed_per_question": {
+      "n": 66,
+      "mean": 21.493,
+      "median": 21.4845,
+      "p90": 23.797,
+      "max": 24.063
+    },
+    "standalone_elapsed_sec": {
+      "n": 66,
+      "mean": 21.493,
+      "median": 21.4845,
+      "p90": 23.797,
+      "max": 24.063
+    },
+    "actual_calls": {
+      "n": 66,
+      "mean": 1,
+      "median": 1.0,
+      "p90": 1,
+      "max": 1
+    },
+    "answer_tokens": {
+      "n": 65,
+      "mean": 16.923,
+      "median": 0,
+      "p90": 1,
+      "max": 264
+    },
+    "elapsed_per_call": {
+      "n": 66,
+      "mean": 21.493,
+      "median": 21.4845,
+      "p90": 23.797,
+      "max": 24.063
+    },
+    "actual_call_count": 66,
+    "rules": {
+      "triggered": {},
+      "decisions": {},
+      "quote_repairs": 0
+    },
+    "rule_requests": {}
+  },
+  "table_tokens": {
+    "n": 184,
+    "mean": 1002.402,
+    "median": 860.0,
+    "p90": 1982,
+    "max": 5184
+  },
+  "table_tokens_per_question": {
+    "n": 66,
+    "mean": 2794.576,
+    "median": 2253.5,
+    "p90": 6554,
+    "max": 7563
+  },
+  "table_l4_ratio_pct": 21.152,
+  "table_saving_pct": 78.848,
+  "input_tokens": {
+    "n": 66,
+    "mean": 4457.591,
+    "median": 4086.5,
+    "p90": 7847,
+    "max": 8176
+  },
+  "total_input_tokens": {
+    "n": 66,
+    "mean": 4457.591,
+    "median": 4086.5,
+    "p90": 7847,
+    "max": 8176
+  },
+  "output_tokens": {
+    "n": 66,
+    "mean": 4065.379,
+    "median": 4096.0,
+    "p90": 4096,
+    "max": 4096
+  },
+  "reasoning_tokens": {
+    "n": 66,
+    "mean": 4048.727,
+    "median": 4096.0,
+    "p90": 4096,
+    "max": 4097
+  },
+  "elapsed_sec": {
+    "n": 66,
+    "mean": 21.493,
+    "median": 21.4845,
+    "p90": 23.797,
+    "max": 24.063
+  },
+  "overflow": 0,
+  "overflow_calls": 0,
+  "secondary_failures": 0,
+  "input_missing": 0,
+  "failures": 62,
+  "truncated": 62,
+  "truncated_calls": 62,
+  "failed_calls": 62,
+  "status_counts": {
+    "truncated": 62,
+    "ok": 4
+  },
+  "paired": {
+    "official_em": {
+      "gains": 0,
+      "losses": 31,
+      "gain_ids": [],
+      "loss_ids": [
+        "C_404",
+        "C_71",
+        "B_632",
+        "B_250",
+        "C_246",
+        "C_575",
+        "C_550",
+        "C_472",
+        "B_299",
+        "C_363",
+        "B_124",
+        "B_166",
+        "B_691",
+        "C_79",
+        "B_258",
+        "C_354",
+        "C_525",
+        "C_200",
+        "C_284",
+        "B_266",
+        "C_637",
+        "C_401",
+        "B_641",
+        "C_267",
+        "B_64",
+        "C_586",
+        "C_278",
+        "C_402",
+        "C_684",
+        "C_483",
+        "C_366"
+      ]
+    },
+    "direct_em": {
+      "gains": 0,
+      "losses": 33,
+      "gain_ids": [],
+      "loss_ids": [
+        "C_404",
+        "C_71",
+        "C_567",
+        "B_632",
+        "B_250",
+        "C_246",
+        "C_575",
+        "C_550",
+        "C_472",
+        "B_299",
+        "C_363",
+        "B_124",
+        "B_166",
+        "B_691",
+        "C_79",
+        "B_258",
+        "C_354",
+        "C_525",
+        "C_200",
+        "C_239",
+        "C_284",
+        "B_266",
+        "C_637",
+        "C_401",
+        "B_641",
+        "C_267",
+        "B_64",
+        "C_586",
+        "C_278",
+        "C_402",
+        "C_684",
+        "C_483",
+        "C_366"
+      ]
+    }
+  }
+}

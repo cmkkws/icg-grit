@@ -1,0 +1,103 @@
+{
+  "lineage": [
+    {
+      "id": "live_20261219T011847_bb5a8a7c3e",
+      "sha256": "d470f7d589976ec6c7d99efea60a4d47198bff54450cc6c2075fc4a5a095c972",
+      "files": {
+        "config.json": "ef9bf797e47dcb8c3ce8153a34d07799d8feb868d16bb55bbb5b050425f06d23",
+        "2_L0": "757d69b2e7edc24301e44dad59f4b44bc6347fbde57b10caac991d858ed5a2bb",
+        "2_L2-L3": "af9c534045e44236c73557dd11c06efd14388e09dc74af4611347493bc6e82b9",
+        "2_L4": "2e9f3ab58559f55aed314aa24f7e5236279dcb1ed40388176a1bc35707760bec",
+        "2_LOO-4": "436180ba53b2df83cf4f0b7f18d40c51b2708f0073d1e08ecdab546e156bf60d",
+        "2_L4-Compact": "c5edb087d69d6256b0c9cf603753b3c89cfac8c7ef69f92da4dbc9d8ba9e7ee3",
+        "2_Coord-Row": "0942a0fdc23c2d04c79c9fcc8cbe617e995b389e002e20309e40b0932600ef8d"
+      },
+      "parent": null
+    }
+  ],
+  "warnings": [],
+  "full_l4_overflow": 25,
+  "revision": 2,
+  "tokenizer_path": "C:\\Users\\cmkkws\\.cache\\huggingface\\hub\\models--Qwen--Qwen3-Embedding-0.6B\\snapshots\\97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3\\tokenizer.json",
+  "model": "Qwen3.8-27B-UD-IQ4_XS",
+  "dry_run": false,
+  "selected": {
+    "F_STAR": null,
+    "R_STAR": null,
+    "BUDGET_STAR": null,
+    "THINKING_STAR": "low",
+    "EXP2_INPUT_MODE": "full"
+  },
+  "effective": {
+    "F_STAR": null,
+    "R_STAR": null,
+    "BUDGET_STAR": null,
+    "THINKING_STAR": "low",
+    "EXP2_INPUT_MODE": "full"
+  },
+  "exp2_input_mode": "full",
+  "full_run": "live_20261219T011847_bb5a8a7c3e",
+  "allow_sd_derivation": false,
+  "ctx_size": 32768,
+  "max_tokens": 4096,
+  "data": {
+    "icg_dev_54.json": "dd5ac84d63c7c84e9afa8b1af796e31ed5f96e3780cb5d4404389a87412aaddb",
+    "cases.json": "f2fde95b2db179ffda94339867aa9ba1cf3b7cb3fab59640674242a648b21a09",
+    "yun.jsonl": "1eb9caea8533214ca951d249a9a613c1767ac732990a58500f75970ad1de92bb",
+    "xml": "89fb932e5665cbc32ca108737efc67949209b24b7763f00da2a461744157770f",
+    "tokenizer": "def76fb086971c7867b829c23a26261e38d9d74e02139253b38aeb9df8b4b50a"
+  },
+  "modules": {
+    "attribution-eval-v1/eval_dense_rerank.py": "ee2179908e181653cbde05239391bbb85593760546391de45f6c68b5c21b3544",
+    "attribution-eval-v1/eval_retrieval.py": "aac21a3c31f9811b8039a35d8db2ca22a5c91c8961d287625de315fb95ce785d",
+    "attribution-eval-v1/rag_pipeline.py": "1f65f9441ce5a6c698580d5475aee2deb469717e5be63ff919c2ecab619f702a",
+    "attribution-eval-v1/yun-reproduction/eval_yun66.py": "57438fc774f400ae72f117261d4fab3ca03319381b517ff73518f94b0e821973",
+    "evidence-linker-v1/audit_serialization_reference.py": "8405ee9927cb91a37fdabbe2996c12cfc376d5694a1bd806a21eea58ecb7efd7",
+    "evidence-linker-v1/canonical_normalizer.py": "b5b919701b1ef807f0e742234ab7dab38032da4db597d1fd43ecfd1d8dfee7e6",
+    "evidence-linker-v1/eval_yun656_subtable_3way.py": "0ce4231cefa702337d7c0c1b912999d83886cefe75343207c6b97f24a57cdd06",
+    "evidence-linker-v1/eval_yun66_linked.py": "4d999715636a0202c6dfc80261a182f0c9ad30a1ecf63da519e191e8ecf13ada",
+    "evidence-linker-v1/exp_plan_v8/checks.py": "0b7f5ca024c703f7bc31e9267ae2b346606cc893f31c66fc7fe33d83bf6795ae",
+    "evidence-linker-v1/exp_plan_v8/evidence_adapter.py": "0a0c5c309439b8f9abdc05a4591ebd28eff6966196ae8a1f62f19f75bf5e4b73",
+    "evidence-linker-v1/exp_plan_v8/exp_config.py": "8836313454c822d96f6171daf0b464d29502bd58072ade0da0dbc183e18bc537",
+    "evidence-linker-v1/exp_plan_v8/inference.py": "354da10eb6230f70ef00c83ae3380e132317bc67b5e9913ca305585880c05790",
+    "evidence-linker-v1/exp_plan_v8/lineage.py": "65dad60f2a48459ba6bb99219d7bd0f6361a5b6f1440e2e9d6ea82637b93b8a0",
+    "evidence-linker-v1/exp_plan_v8/metrics.py": "15837405fcd2a83d05c979700ada6ecff047d5f29162e585282f9ae054079039",
+    "evidence-linker-v1/exp_plan_v8/retrieval.py": "266ced72b3dc556bcf7b2db86013499e64686d3e62c44b2df875d69368401470",
+    "evidence-linker-v1/exp_plan_v8/rules.py": "f45ecba0b3744daf52d3dd1962e75ded0e11d0a9740f6d2dc1e30c20e3aed301",
+    "evidence-linker-v1/exp_plan_v8/run.py": "d8f929e42db65721eb1d926ad7f2c34e741989f61b8fe06fa908780dd493669c",
+    "evidence-linker-v1/exp_plan_v8/sources.py": "6b0fbb009f98385bed6352d317d5e8977f024cad8ab5bdd4cb4b9aaafa8802ee",
+    "evidence-linker-v1/exp_plan_v8/test_plan.py": "2d833a5e6cea6273c50be7b6a1f914a529d89b38bbb81fdf4e5284f7fde27d59",
+    "evidence-linker-v1/grounded_extractor.py": "50168ee0c9c0a49e28a81c794b9c34155a1e5073f4200e00369a0baa42deafc2",
+    "evidence-linker-v1/grounded_guards.py": "381b4cbf10b66d1500ded5eb8754bfcad9149dd87497180090e5e34e908eb3f9",
+    "evidence-linker-v1/icg_v7_adapter.py": "0871753c8faabba4f0e8f9ec56b42d79e52111cfdf6ccc8649bb74a311f3fcb5",
+    "evidence-linker-v1/icg_v7_refinement.py": "962dffbba6c53f7bbd955a9ceec3d5dafd7bb45a98231cdcb628e51f7c7562ad",
+    "evidence-linker-v1/icg_v7_schema.py": "2d2996b4de29cb996f93c196296caa209fd990c8a7c66f685870a4aa8b74ff06",
+    "evidence-linker-v1/icg_v7_scorer.py": "79ff8f6a023beb464d5aa1183c31d47759a4f78956aa9f3f8ed14683e511ea7d",
+    "evidence-linker-v1/quote_repair.py": "a15ce5d78ea0ec7a8d124439562b75a65378f83f86f85051c1a820f8e1eb5ec8",
+    "evidence-linker-v1/refinement_evidence.py": "cf4af67bd72ca0258104e084e50bd4390e0cbb8d58eb1f67a2cd479ced72dd36",
+    "evidence-linker-v1/sd_arithmetic.py": "bb5cbb6173a8e21d3724079e328fb70e70847d61a349435f9080d9222cdeea9a",
+    "evidence-linker-v1/stage12_pipeline.py": "4acb00e59b500a4baca9381669970a113ac52cda572985d5a8eb5d78afe5cedc",
+    "evidence-linker-v1/yun_link_helpers.py": "80fa9f8b89bcf9919d35e94c9cefbc11bf44c08880a639bd995e7c4d011e6383",
+    "model-comparison-v1/retrieval_runner.py": "554b5d42bfefc890256953c7a430203f0736ed1069519b6a777a6b73bf699c8c",
+    "model-comparison-v1/run_pipeline.py": "258e3e49e6fc7870dfc8821e66011ccb8d897fabc00d0227977f4e1927e17126",
+    "yun-2024/upstream/evaluation/evaluate_output.py": "d9ac82a9e6f07c0ebcb2bc7d728c8de7692f18e75ab2b8526fb66dd6728e6e08"
+  },
+  "token_counter": "llama.cpp prompt/usage, offline Qwen3 BPE for tables",
+  "packing": "stage12_pipeline.pack_context_v2, protected design, row pruning, whole-chunk budget check",
+  "scope": "Full L0 prose and figure captions without table wraps, titles, cells or notes.",
+  "benchmarks": {
+    "yun": "Dev-66",
+    "icg": "Dev-54"
+  },
+  "plan": [
+    {
+      "stage": 2,
+      "name": "No-Table",
+      "fmt": "L0",
+      "ranker": null,
+      "budget": null,
+      "effort": "low",
+      "bundle": false
+    }
+  ]
+}

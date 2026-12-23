@@ -1,0 +1,326 @@
+{
+  "lineage": [
+    {
+      "id": "live_20261219T203921_24e69638a5",
+      "sha256": "6f272b3533b12cba3507cef6982e7a6a469a0b118b379fe4d468563feb67bc49",
+      "files": {
+        "config.json": "e7537eea3b59fe02891a4758900bd0f0cf9d5088c0befa199dfcfde075947876",
+        "4_off": "911ff21cd65a5ca2bd9192c10f08d1780fa9695350ee97f3a419b5539e35904b",
+        "4_low": "be49b1871056816d11470fa42e8d12a6fdcd69e1d4daf3efbfbaa91eac354b10",
+        "4_medium": "d7615f504c7fba6385dc317685eea43b5ae4690f389e4428337ae7e9e7e150c7"
+      },
+      "parent": "f31740553d214d453e57eb4fb5e8b9b43d4ef25cfc5e2a3618c38f414823cd31"
+    },
+    {
+      "id": "live_20261219T142914_0a5e1f05c6",
+      "sha256": "f31740553d214d453e57eb4fb5e8b9b43d4ef25cfc5e2a3618c38f414823cd31",
+      "files": {
+        "config.json": "02b660dfa468a44a4501598362a559de76e305a23df9f34c0882d2aced229a7d",
+        "3_budget_2048": "7a09c31faedb434d1d57ab24bc6aac7abe31fa8a3dab058af03f308494a2e455",
+        "3_budget_4096": "beddea724c147e4de86f902156656ae1817a1cbb9d8b40c7e6c4e817f4712322",
+        "3_budget_8192": "54ab62a935f9512ccbe0d6e46bbe5ef7b1124439f0c471f4affd83360f48ec6b"
+      },
+      "parent": "655a80cc2ed2c47441846aaa1c39314672c6076a12add882e392d81166a17c15"
+    },
+    {
+      "id": "live_20261219T103130_3fe83161fa",
+      "sha256": "655a80cc2ed2c47441846aaa1c39314672c6076a12add882e392d81166a17c15",
+      "files": {
+        "config.json": "0be6cc35524b94f830022b78f485d7717cffe2cb0e385de1332086da720d960e",
+        "3_R0": "6a5a53f4d72c8a41bbfc1fb287cb5370e2d5c9dc5d3fb45c0247d5b93155450f",
+        "3_R1": "639f451fe56574c4ea307e75bb66ae3dd76bd73bbe0535bbd79c60a263ae7ca3",
+        "3_R2": "12033b9f343a3afe949b882ecccbbeca1acffd1aafebc4008d855b5996776da7",
+        "3_R3": "bad4d92dbaf0f51931dcc1e394da0ee38529227f9629d3ea6e24236658c3b5a8",
+        "3_R4": "4b526ba22c02a812a8f6d0c6472d627dbe10b0606da2968b551dd3c47ffbdd26"
+      },
+      "parent": "d470f7d589976ec6c7d99efea60a4d47198bff54450cc6c2075fc4a5a095c972"
+    },
+    {
+      "id": "live_20261219T011847_bb5a8a7c3e",
+      "sha256": "d470f7d589976ec6c7d99efea60a4d47198bff54450cc6c2075fc4a5a095c972",
+      "files": {
+        "config.json": "ef9bf797e47dcb8c3ce8153a34d07799d8feb868d16bb55bbb5b050425f06d23",
+        "2_L0": "757d69b2e7edc24301e44dad59f4b44bc6347fbde57b10caac991d858ed5a2bb",
+        "2_L2-L3": "af9c534045e44236c73557dd11c06efd14388e09dc74af4611347493bc6e82b9",
+        "2_L4": "2e9f3ab58559f55aed314aa24f7e5236279dcb1ed40388176a1bc35707760bec",
+        "2_LOO-4": "436180ba53b2df83cf4f0b7f18d40c51b2708f0073d1e08ecdab546e156bf60d",
+        "2_L4-Compact": "c5edb087d69d6256b0c9cf603753b3c89cfac8c7ef69f92da4dbc9d8ba9e7ee3",
+        "2_Coord-Row": "0942a0fdc23c2d04c79c9fcc8cbe617e995b389e002e20309e40b0932600ef8d"
+      },
+      "parent": null
+    }
+  ],
+  "warnings": [
+    "L4 overflow 25/120. Option A: full + common subset, no matched run."
+  ],
+  "full_l4_overflow": 25,
+  "revision": 3,
+  "started": "2026-12-20T00:22:08.741102+00:00",
+  "handoff": {
+    "stage_ranking": {
+      "search": [
+        "3_R3",
+        "3_R4",
+        "3_R2",
+        "3_R1",
+        "3_R0"
+      ],
+      "budget": [
+        "3_budget_8192",
+        "3_budget_4096",
+        "3_budget_2048"
+      ],
+      "effort": [
+        "4_low",
+        "4_medium",
+        "4_off"
+      ],
+      "cross": [
+        "4_cross_R4_medium",
+        "4_cross_R4_low"
+      ]
+    },
+    "source_hashes": {
+      "search": "655a80cc2ed2c47441846aaa1c39314672c6076a12add882e392d81166a17c15",
+      "budget": "f31740553d214d453e57eb4fb5e8b9b43d4ef25cfc5e2a3618c38f414823cd31",
+      "effort": "6f272b3533b12cba3507cef6982e7a6a469a0b118b379fe4d468563feb67bc49",
+      "cross": "f60a6e83a8db6a4f7734c499580e4e15609ed441e08f049747ca2624c9035b99"
+    },
+    "runs": [
+      "live_20261219T103130_3fe83161fa",
+      "live_20261219T142914_0a5e1f05c6",
+      "live_20261219T203921_24e69638a5",
+      "live_20261219T204022_9450587623"
+    ],
+    "exploratory_ranking": [
+      "R3_low",
+      "R4_medium",
+      "R3_medium",
+      "R4_low"
+    ],
+    "summary_sha256": "47d09dbdac9610170cb3a73aa258f8110330ce83f555741e2baa8dcf865f3e3c",
+    "policy": "Best LOW cell by sequence.priority, fixed winning R3 budget",
+    "low_ranking": [
+      "R3_low",
+      "R4_low"
+    ]
+  },
+  "job": {
+    "sequence": "sequence_live_eecd116b9f20",
+    "search": "live_20261219T103130_3fe83161fa",
+    "parent": "live_20261219T011847_bb5a8a7c3e",
+    "pid": 2196,
+    "ctx": 32768,
+    "max_tokens": 4096,
+    "settings": {
+      "F_STAR": "L2-L3",
+      "R_STAR": null,
+      "BUDGET_STAR": null,
+      "THINKING_STAR": "low",
+      "EXP2_INPUT_MODE": "full"
+    },
+    "sequence_hash": "9a6ad3808803ea9dd9a793f8e884dfa0668b271123708f01523bc8548ee60afb",
+    "search_hash": "0be6cc35524b94f830022b78f485d7717cffe2cb0e385de1332086da720d960e",
+    "adapter": {
+      "handoff.py": "60d2255fbf174634bd4a3dd04875e4c4d4ea5f1f944627a6e2b9db06728d104b",
+      "start.py": "ccdca8c21770cd0ea4635a000143fba160b22d8f5cb05934b8c32a5903445e39",
+      "test_stage5.py": "7c4fa5107e66a18e6119a1bd3818e27ad37692d7b856502b657139a3d5411e57",
+      "views.py": "de3178becf7de011c72182a3bfdfbfd28adab21851ce2b200a73f8852e2f29b8"
+    }
+  },
+  "model": "Qwen3.8-27B-UD-IQ4_XS",
+  "data": {
+    "icg_dev_54.json": "dd5ac84d63c7c84e9afa8b1af796e31ed5f96e3780cb5d4404389a87412aaddb",
+    "cases.json": "f2fde95b2db179ffda94339867aa9ba1cf3b7cb3fab59640674242a648b21a09",
+    "yun.jsonl": "1eb9caea8533214ca951d249a9a613c1767ac732990a58500f75970ad1de92bb",
+    "xml": "89fb932e5665cbc32ca108737efc67949209b24b7763f00da2a461744157770f",
+    "tokenizer": "def76fb086971c7867b829c23a26261e38d9d74e02139253b38aeb9df8b4b50a"
+  },
+  "modules": {
+    "attribution-eval-v1/eval_dense_rerank.py": "ee2179908e181653cbde05239391bbb85593760546391de45f6c68b5c21b3544",
+    "attribution-eval-v1/eval_retrieval.py": "aac21a3c31f9811b8039a35d8db2ca22a5c91c8961d287625de315fb95ce785d",
+    "attribution-eval-v1/rag_pipeline.py": "1f65f9441ce5a6c698580d5475aee2deb469717e5be63ff919c2ecab619f702a",
+    "attribution-eval-v1/yun-reproduction/eval_yun66.py": "57438fc774f400ae72f117261d4fab3ca03319381b517ff73518f94b0e821973",
+    "evidence-linker-v1/audit_serialization_reference.py": "8405ee9927cb91a37fdabbe2996c12cfc376d5694a1bd806a21eea58ecb7efd7",
+    "evidence-linker-v1/canonical_normalizer.py": "b5b919701b1ef807f0e742234ab7dab38032da4db597d1fd43ecfd1d8dfee7e6",
+    "evidence-linker-v1/eval_yun656_subtable_3way.py": "0ce4231cefa702337d7c0c1b912999d83886cefe75343207c6b97f24a57cdd06",
+    "evidence-linker-v1/eval_yun66_linked.py": "4d999715636a0202c6dfc80261a182f0c9ad30a1ecf63da519e191e8ecf13ada",
+    "evidence-linker-v1/exp_plan_v8/checks.py": "0b7f5ca024c703f7bc31e9267ae2b346606cc893f31c66fc7fe33d83bf6795ae",
+    "evidence-linker-v1/exp_plan_v8/evidence_adapter.py": "0a0c5c309439b8f9abdc05a4591ebd28eff6966196ae8a1f62f19f75bf5e4b73",
+    "evidence-linker-v1/exp_plan_v8/exp_config.py": "dfd88b1ded4de62b07d8bb272e77e1c5d23a35a5fc61926d21f1549237596cf1",
+    "evidence-linker-v1/exp_plan_v8/inference.py": "354da10eb6230f70ef00c83ae3380e132317bc67b5e9913ca305585880c05790",
+    "evidence-linker-v1/exp_plan_v8/lineage.py": "4496452371d6c759bd46f056dc8ed7f15fb53e75e2b3e90cafb2278eb8595a40",
+    "evidence-linker-v1/exp_plan_v8/metrics.py": "15837405fcd2a83d05c979700ada6ecff047d5f29162e585282f9ae054079039",
+    "evidence-linker-v1/exp_plan_v8/retrieval.py": "266ced72b3dc556bcf7b2db86013499e64686d3e62c44b2df875d69368401470",
+    "evidence-linker-v1/exp_plan_v8/rules.py": "f45ecba0b3744daf52d3dd1962e75ded0e11d0a9740f6d2dc1e30c20e3aed301",
+    "evidence-linker-v1/exp_plan_v8/run.py": "69927716a7608c2f1197e4a31861e53237a339d583ff9fadc2379d0e67b51367",
+    "evidence-linker-v1/exp_plan_v8/sequence.py": "ff8d61001aa30d4843cde3aad379f475db0e937c1a935a6ffbf39c6bd1b927b3",
+    "evidence-linker-v1/exp_plan_v8/sources.py": "6b0fbb009f98385bed6352d317d5e8977f024cad8ab5bdd4cb4b9aaafa8802ee",
+    "evidence-linker-v1/exp_plan_v8/test_plan.py": "2d833a5e6cea6273c50be7b6a1f914a529d89b38bbb81fdf4e5284f7fde27d59",
+    "evidence-linker-v1/grounded_extractor.py": "50168ee0c9c0a49e28a81c794b9c34155a1e5073f4200e00369a0baa42deafc2",
+    "evidence-linker-v1/grounded_guards.py": "381b4cbf10b66d1500ded5eb8754bfcad9149dd87497180090e5e34e908eb3f9",
+    "evidence-linker-v1/icg_v7_adapter.py": "0871753c8faabba4f0e8f9ec56b42d79e52111cfdf6ccc8649bb74a311f3fcb5",
+    "evidence-linker-v1/icg_v7_refinement.py": "962dffbba6c53f7bbd955a9ceec3d5dafd7bb45a98231cdcb628e51f7c7562ad",
+    "evidence-linker-v1/icg_v7_schema.py": "2d2996b4de29cb996f93c196296caa209fd990c8a7c66f685870a4aa8b74ff06",
+    "evidence-linker-v1/icg_v7_scorer.py": "79ff8f6a023beb464d5aa1183c31d47759a4f78956aa9f3f8ed14683e511ea7d",
+    "evidence-linker-v1/quote_repair.py": "a15ce5d78ea0ec7a8d124439562b75a65378f83f86f85051c1a820f8e1eb5ec8",
+    "evidence-linker-v1/refinement_evidence.py": "cf4af67bd72ca0258104e084e50bd4390e0cbb8d58eb1f67a2cd479ced72dd36",
+    "evidence-linker-v1/sd_arithmetic.py": "bb5cbb6173a8e21d3724079e328fb70e70847d61a349435f9080d9222cdeea9a",
+    "evidence-linker-v1/stage12_pipeline.py": "4acb00e59b500a4baca9381669970a113ac52cda572985d5a8eb5d78afe5cedc",
+    "evidence-linker-v1/yun_link_helpers.py": "80fa9f8b89bcf9919d35e94c9cefbc11bf44c08880a639bd995e7c4d011e6383",
+    "model-comparison-v1/retrieval_runner.py": "554b5d42bfefc890256953c7a430203f0736ed1069519b6a777a6b73bf699c8c",
+    "model-comparison-v1/run_pipeline.py": "258e3e49e6fc7870dfc8821e66011ccb8d897fabc00d0227977f4e1927e17126",
+    "yun-2024/upstream/evaluation/evaluate_output.py": "d9ac82a9e6f07c0ebcb2bc7d728c8de7692f18e75ab2b8526fb66dd6728e6e08"
+  },
+  "stage5_modules": {
+    "handoff.py": "60d2255fbf174634bd4a3dd04875e4c4d4ea5f1f944627a6e2b9db06728d104b",
+    "start.py": "ccdca8c21770cd0ea4635a000143fba160b22d8f5cb05934b8c32a5903445e39",
+    "test_stage5.py": "7c4fa5107e66a18e6119a1bd3818e27ad37692d7b856502b657139a3d5411e57",
+    "views.py": "de3178becf7de011c72182a3bfdfbfd28adab21851ce2b200a73f8852e2f29b8"
+  },
+  "ctx_size": 32768,
+  "max_tokens": 4096,
+  "dry_run": false,
+  "server": {
+    "role": "M2_medium_local",
+    "type": "local_gguf",
+    "repo": "local_existing",
+    "revision": "pinned_local_sha256",
+    "recommended_server_args": [
+      "--n-gpu-layers",
+      "999",
+      "--fit",
+      "off",
+      "--flash-attn",
+      "on",
+      "-lv",
+      "4",
+      "-ctk",
+      "q4_0",
+      "-ctv",
+      "q4_0",
+      "-b",
+      "128",
+      "-ub",
+      "64",
+      "--reasoning",
+      "on",
+      "--reasoning-budget",
+      "-1",
+      "--no-context-shift",
+      "--reasoning-format",
+      "deepseek",
+      "--reasoning-effort",
+      "low"
+    ],
+    "files": [
+      {
+        "path": "Qwen3.8-27B-UD-IQ4_XS.gguf",
+        "local_relpath": "../Qwen3.8-27B-UD-IQ4_XS.gguf",
+        "size": 14352911264,
+        "sha256": "4b194b34ecec99fdfb74caef84445ccd01c987de87d96ae8ca50dc434b4b0a38"
+      }
+    ]
+  },
+  "request_options": {
+    "model": "qwen27b",
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false,
+    "chat_template_kwargs": {
+      "enable_thinking": true
+    },
+    "reasoning_effort": "low"
+  },
+  "allow_sd_derivation": false,
+  "effective": {
+    "F_STAR": "L2-L3",
+    "R_STAR": "R3",
+    "BUDGET_STAR": 8192,
+    "THINKING_STAR": "low",
+    "EXP2_INPUT_MODE": "full"
+  },
+  "selected": {
+    "F_STAR": "L2-L3",
+    "R_STAR": "R3",
+    "BUDGET_STAR": 8192,
+    "THINKING_STAR": "low",
+    "EXP2_INPUT_MODE": "full"
+  },
+  "exp2_input_mode": "full",
+  "benchmarks": {
+    "yun": "Dev-66",
+    "icg": "Dev-54"
+  },
+  "plan": [
+    {
+      "stage": 5,
+      "name": "first_pass",
+      "fmt": "L2-L3",
+      "ranker": "R3",
+      "budget": 8192,
+      "effort": "low",
+      "bundle": false
+    },
+    {
+      "stage": 5,
+      "name": "bundle",
+      "fmt": "L2-L3",
+      "ranker": "R3",
+      "budget": 8192,
+      "effort": "low",
+      "bundle": true
+    }
+  ],
+  "views": {
+    "5_first_pass": [
+      "direct fields",
+      "schema-checked raw response"
+    ],
+    "5_B_basic": [
+      "base resolver, cochrane_t",
+      "V2 field and reference cleanup"
+    ],
+    "5_C_before_quote": [
+      "safety and audits without quote repair",
+      "same as B"
+    ],
+    "5_C_after_quote": [
+      "safety and audits with quote repair",
+      "complete V2"
+    ],
+    "5_D_refinement": [
+      "conditional refinements on original evidence",
+      "V2 + conditional V3"
+    ],
+    "5_bundle": [
+      "D plus conditional retrieval of remaining chunks",
+      "same as D"
+    ]
+  },
+  "tokenizer_path": "C:\\Users\\cmkkws\\.cache\\huggingface\\hub\\models--Qwen--Qwen3-Embedding-0.6B\\snapshots\\97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3\\tokenizer.json",
+  "retrieval_versions": {
+    "ncbi/MedCPT-Query-Encoder": "d83a36cc6b8e3a5c5e9d9d6ba156808c1643dcbc",
+    "ncbi/MedCPT-Article-Encoder": "d05a736da4bb84ee4057b7f7999485be6ed85465",
+    "ncbi/MedCPT-Cross-Encoder": "71caf65d4927987813984f54c284405a13fcca49"
+  },
+  "bm25_stub": false,
+  "yun_bundle_options": {
+    "scoped_group_size": true,
+    "strict_group_split": true,
+    "strict_event_percent": true,
+    "audit_conflicts": true,
+    "monotonic_refinement": true,
+    "separate_table_footnotes": true,
+    "hard_evidence_guards": false,
+    "strict_table_source": false,
+    "repair_evidence_quote": true,
+    "audit_denominator_columns": true,
+    "refine_denominator_columns": true,
+    "refine_outcome_scope": true,
+    "effect_only_reretrieve": true
+  },
+  "icg_bundle": "ICG v2 guards and conditional v3",
+  "accounting": "Grouped first and secondary calls. Added costs in incremental. Stage rows are paired views."
+}

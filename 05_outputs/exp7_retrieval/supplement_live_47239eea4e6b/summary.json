@@ -1,0 +1,493 @@
+{
+  "complete": true,
+  "dry": false,
+  "results": {
+    "8192": {
+      "changed": 2,
+      "metrics": {
+        "A": {
+          "strict_em": 6,
+          "practical_em": 8,
+          "numeric_correct": 10,
+          "unit": 10,
+          "caer_error": 4,
+          "mean_prompt": 7874.916666666667
+        },
+        "B": {
+          "strict_em": 6,
+          "practical_em": 8,
+          "numeric_correct": 10,
+          "unit": 10,
+          "caer_error": 4,
+          "mean_prompt": 7928.75
+        },
+        "C": {
+          "strict_em": 7,
+          "practical_em": 9,
+          "numeric_correct": 10,
+          "unit": 11,
+          "caer_error": 3,
+          "mean_prompt": 7961.916666666667
+        },
+        "D": {
+          "strict_em": 7,
+          "practical_em": 9,
+          "numeric_correct": 10,
+          "unit": 11,
+          "caer_error": 3,
+          "mean_prompt": 8015.75
+        },
+        "AB": {
+          "n": 12,
+          "failed": 0,
+          "unit": [
+            10,
+            10
+          ],
+          "unit_gains_losses": [
+            0,
+            0
+          ],
+          "strict_em": [
+            6,
+            6
+          ],
+          "strict_em_gains_losses": [
+            0,
+            0
+          ],
+          "numeric_correct": [
+            10,
+            10
+          ],
+          "numeric_correct_gains_losses": [
+            0,
+            0
+          ],
+          "practical_em": [
+            8,
+            8
+          ],
+          "practical_em_gains_losses": [
+            0,
+            0
+          ],
+          "common_caer": [
+            4,
+            4,
+            10
+          ]
+        },
+        "AC": {
+          "n": 12,
+          "failed": 0,
+          "unit": [
+            10,
+            11
+          ],
+          "unit_gains_losses": [
+            1,
+            0
+          ],
+          "strict_em": [
+            6,
+            7
+          ],
+          "strict_em_gains_losses": [
+            1,
+            0
+          ],
+          "numeric_correct": [
+            10,
+            10
+          ],
+          "numeric_correct_gains_losses": [
+            0,
+            0
+          ],
+          "practical_em": [
+            8,
+            9
+          ],
+          "practical_em_gains_losses": [
+            1,
+            0
+          ],
+          "common_caer": [
+            4,
+            3,
+            10
+          ]
+        },
+        "BD": {
+          "n": 12,
+          "failed": 0,
+          "unit": [
+            10,
+            11
+          ],
+          "unit_gains_losses": [
+            1,
+            0
+          ],
+          "strict_em": [
+            6,
+            7
+          ],
+          "strict_em_gains_losses": [
+            1,
+            0
+          ],
+          "numeric_correct": [
+            10,
+            10
+          ],
+          "numeric_correct_gains_losses": [
+            0,
+            0
+          ],
+          "practical_em": [
+            8,
+            9
+          ],
+          "practical_em_gains_losses": [
+            1,
+            0
+          ],
+          "common_caer": [
+            4,
+            3,
+            10
+          ]
+        },
+        "CD": {
+          "n": 12,
+          "failed": 0,
+          "unit": [
+            11,
+            11
+          ],
+          "unit_gains_losses": [
+            0,
+            0
+          ],
+          "strict_em": [
+            7,
+            7
+          ],
+          "strict_em_gains_losses": [
+            0,
+            0
+          ],
+          "numeric_correct": [
+            10,
+            10
+          ],
+          "numeric_correct_gains_losses": [
+            0,
+            0
+          ],
+          "practical_em": [
+            9,
+            9
+          ],
+          "practical_em_gains_losses": [
+            0,
+            0
+          ],
+          "common_caer": [
+            3,
+            3,
+            10
+          ]
+        },
+        "AD": {
+          "n": 12,
+          "failed": 0,
+          "unit": [
+            10,
+            11
+          ],
+          "unit_gains_losses": [
+            1,
+            0
+          ],
+          "strict_em": [
+            6,
+            7
+          ],
+          "strict_em_gains_losses": [
+            1,
+            0
+          ],
+          "numeric_correct": [
+            10,
+            10
+          ],
+          "numeric_correct_gains_losses": [
+            0,
+            0
+          ],
+          "practical_em": [
+            8,
+            9
+          ],
+          "practical_em_gains_losses": [
+            1,
+            0
+          ],
+          "common_caer": [
+            4,
+            3,
+            10
+          ]
+        }
+      }
+    },
+    "10240": {
+      "changed": 8,
+      "metrics": {
+        "A": {
+          "strict_em": 6,
+          "practical_em": 8,
+          "numeric_correct": 10,
+          "unit": 10,
+          "caer_error": 4,
+          "mean_prompt": 7874.916666666667
+        },
+        "B": {
+          "strict_em": 5,
+          "practical_em": 7,
+          "numeric_correct": 10,
+          "unit": 9,
+          "caer_error": 5,
+          "mean_prompt": 8310.333333333334
+        },
+        "C": {
+          "strict_em": 7,
+          "practical_em": 9,
+          "numeric_correct": 10,
+          "unit": 11,
+          "caer_error": 3,
+          "mean_prompt": 7961.916666666667
+        },
+        "D": {
+          "strict_em": 6,
+          "practical_em": 9,
+          "numeric_correct": 9,
+          "unit": 11,
+          "caer_error": 3,
+          "mean_prompt": 8397.333333333334
+        },
+        "AB": {
+          "n": 12,
+          "failed": 0,
+          "unit": [
+            10,
+            9
+          ],
+          "unit_gains_losses": [
+            0,
+            1
+          ],
+          "strict_em": [
+            6,
+            5
+          ],
+          "strict_em_gains_losses": [
+            0,
+            1
+          ],
+          "numeric_correct": [
+            10,
+            10
+          ],
+          "numeric_correct_gains_losses": [
+            0,
+            0
+          ],
+          "practical_em": [
+            8,
+            7
+          ],
+          "practical_em_gains_losses": [
+            0,
+            1
+          ],
+          "common_caer": [
+            4,
+            5,
+            10
+          ]
+        },
+        "AC": {
+          "n": 12,
+          "failed": 0,
+          "unit": [
+            10,
+            11
+          ],
+          "unit_gains_losses": [
+            1,
+            0
+          ],
+          "strict_em": [
+            6,
+            7
+          ],
+          "strict_em_gains_losses": [
+            1,
+            0
+          ],
+          "numeric_correct": [
+            10,
+            10
+          ],
+          "numeric_correct_gains_losses": [
+            0,
+            0
+          ],
+          "practical_em": [
+            8,
+            9
+          ],
+          "practical_em_gains_losses": [
+            1,
+            0
+          ],
+          "common_caer": [
+            4,
+            3,
+            10
+          ]
+        },
+        "BD": {
+          "n": 12,
+          "failed": 0,
+          "unit": [
+            9,
+            11
+          ],
+          "unit_gains_losses": [
+            2,
+            0
+          ],
+          "strict_em": [
+            5,
+            6
+          ],
+          "strict_em_gains_losses": [
+            1,
+            0
+          ],
+          "numeric_correct": [
+            10,
+            9
+          ],
+          "numeric_correct_gains_losses": [
+            0,
+            1
+          ],
+          "practical_em": [
+            7,
+            9
+          ],
+          "practical_em_gains_losses": [
+            2,
+            0
+          ],
+          "common_caer": [
+            4,
+            3,
+            9
+          ]
+        },
+        "CD": {
+          "n": 12,
+          "failed": 0,
+          "unit": [
+            11,
+            11
+          ],
+          "unit_gains_losses": [
+            0,
+            0
+          ],
+          "strict_em": [
+            7,
+            6
+          ],
+          "strict_em_gains_losses": [
+            0,
+            1
+          ],
+          "numeric_correct": [
+            10,
+            9
+          ],
+          "numeric_correct_gains_losses": [
+            0,
+            1
+          ],
+          "practical_em": [
+            9,
+            9
+          ],
+          "practical_em_gains_losses": [
+            0,
+            0
+          ],
+          "common_caer": [
+            3,
+            3,
+            9
+          ]
+        },
+        "AD": {
+          "n": 12,
+          "failed": 0,
+          "unit": [
+            10,
+            11
+          ],
+          "unit_gains_losses": [
+            1,
+            0
+          ],
+          "strict_em": [
+            6,
+            6
+          ],
+          "strict_em_gains_losses": [
+            0,
+            0
+          ],
+          "numeric_correct": [
+            10,
+            9
+          ],
+          "numeric_correct_gains_losses": [
+            0,
+            1
+          ],
+          "practical_em": [
+            8,
+            9
+          ],
+          "practical_em_gains_losses": [
+            1,
+            0
+          ],
+          "common_caer": [
+            3,
+            3,
+            9
+          ]
+        }
+      }
+    }
+  },
+  "distinct_new": 18,
+  "sent": 18,
+  "failures": 0
+}

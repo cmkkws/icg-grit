@@ -1,0 +1,535 @@
+{
+  "previously_exposed": true,
+  "prior_pool": "Yun 656 / historical267",
+  "sampling": "SHA256(seed+ID), one per paper first, then fill Dev66 task quotas",
+  "seed": "Yun-66-20261221:",
+  "eligible": 267,
+  "excluded_papers": [
+    "115849",
+    "1475568",
+    "2667135",
+    "2836833",
+    "2972614",
+    "3003523",
+    "3169777",
+    "3195393",
+    "3214395",
+    "3278655",
+    "3475525",
+    "3493722",
+    "3496170",
+    "3504298",
+    "3508963",
+    "3577738",
+    "3687098",
+    "3786549",
+    "3877023",
+    "4173437",
+    "4215531",
+    "4230312",
+    "4319071",
+    "4411165",
+    "4467620",
+    "4511433",
+    "4541185",
+    "4550271",
+    "4574984",
+    "4675066",
+    "4678179",
+    "4879328",
+    "4880652",
+    "4928400",
+    "4987981",
+    "5055753",
+    "5056957",
+    "5079604",
+    "5086025",
+    "5122613",
+    "5154016",
+    "5380326",
+    "5419060",
+    "5459456",
+    "5515881",
+    "5539943",
+    "5655920",
+    "5726464",
+    "5773985",
+    "5884950",
+    "5976307"
+  ],
+  "excluded_question_ids": [
+    "B_131",
+    "B_132",
+    "B_14",
+    "B_15",
+    "B_178",
+    "B_270",
+    "B_338",
+    "B_339",
+    "B_340",
+    "B_343",
+    "B_376",
+    "B_378",
+    "B_380",
+    "B_400",
+    "B_42",
+    "B_43",
+    "B_45",
+    "B_46",
+    "B_47",
+    "B_49",
+    "B_495",
+    "B_50",
+    "B_509",
+    "B_535",
+    "B_537",
+    "B_538",
+    "B_621",
+    "B_622",
+    "B_624",
+    "B_626",
+    "B_652",
+    "B_654",
+    "B_86",
+    "B_87",
+    "C_111",
+    "C_112",
+    "C_114",
+    "C_115",
+    "C_136",
+    "C_144",
+    "C_147",
+    "C_157",
+    "C_162",
+    "C_163",
+    "C_167",
+    "C_171",
+    "C_175",
+    "C_181",
+    "C_183",
+    "C_185",
+    "C_202",
+    "C_205",
+    "C_209",
+    "C_215",
+    "C_216",
+    "C_218",
+    "C_220",
+    "C_221",
+    "C_24",
+    "C_25",
+    "C_268",
+    "C_27",
+    "C_271",
+    "C_287",
+    "C_288",
+    "C_29",
+    "C_291",
+    "C_309",
+    "C_311",
+    "C_314",
+    "C_319",
+    "C_321",
+    "C_322",
+    "C_33",
+    "C_34",
+    "C_356",
+    "C_371",
+    "C_374",
+    "C_387",
+    "C_390",
+    "C_392",
+    "C_393",
+    "C_394",
+    "C_395",
+    "C_396",
+    "C_408",
+    "C_411",
+    "C_413",
+    "C_414",
+    "C_420",
+    "C_421",
+    "C_422",
+    "C_423",
+    "C_425",
+    "C_426",
+    "C_44",
+    "C_443",
+    "C_446",
+    "C_449",
+    "C_453",
+    "C_462",
+    "C_464",
+    "C_466",
+    "C_469",
+    "C_470",
+    "C_471",
+    "C_490",
+    "C_519",
+    "C_52",
+    "C_520",
+    "C_522",
+    "C_530",
+    "C_532",
+    "C_560",
+    "C_563",
+    "C_580",
+    "C_596",
+    "C_599",
+    "C_603",
+    "C_607",
+    "C_608",
+    "C_613",
+    "C_640",
+    "C_646",
+    "C_649",
+    "C_657",
+    "C_670",
+    "C_675",
+    "C_676",
+    "C_688",
+    "C_96",
+    "C_97"
+  ],
+  "tasks": {
+    "B": 17,
+    "C": 49
+  },
+  "sources": {
+    "yun.jsonl": "1eb9caea8533214ca951d249a9a613c1767ac732990a58500f75970ad1de92bb",
+    "cases.json": "f2fde95b2db179ffda94339867aa9ba1cf3b7cb3fab59640674242a648b21a09",
+    "cohort.json": "00c024d15ac3809ef2eab2acd8dd732c13bbff5b5e913edf401ec1506d417d5f"
+  },
+  "members": [
+    {
+      "id": "C_404",
+      "pmcid": "5781260",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_326",
+      "pmcid": "5559992",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_634",
+      "pmcid": "5777645",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_277",
+      "pmcid": "3654355",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_618",
+      "pmcid": "1863515",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_71",
+      "pmcid": "3321528",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_693",
+      "pmcid": "5712123",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_515",
+      "pmcid": "4033571",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_567",
+      "pmcid": "5541727",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "B_632",
+      "pmcid": "3936115",
+      "task": "binary_outcomes"
+    },
+    {
+      "id": "C_549",
+      "pmcid": "3263860",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "B_250",
+      "pmcid": "5614421",
+      "task": "binary_outcomes"
+    },
+    {
+      "id": "C_246",
+      "pmcid": "5571493",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_302",
+      "pmcid": "4357072",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_575",
+      "pmcid": "2952311",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_550",
+      "pmcid": "3648394",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "B_384",
+      "pmcid": "2974815",
+      "task": "binary_outcomes"
+    },
+    {
+      "id": "B_194",
+      "pmcid": "5360580",
+      "task": "binary_outcomes"
+    },
+    {
+      "id": "C_9",
+      "pmcid": "2363753",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_679",
+      "pmcid": "5777419",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_100",
+      "pmcid": "4183415",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_472",
+      "pmcid": "3343759",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "B_130",
+      "pmcid": "4493951",
+      "task": "binary_outcomes"
+    },
+    {
+      "id": "B_299",
+      "pmcid": "4355974",
+      "task": "binary_outcomes"
+    },
+    {
+      "id": "C_363",
+      "pmcid": "5976949",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "B_124",
+      "pmcid": "4486927",
+      "task": "binary_outcomes"
+    },
+    {
+      "id": "B_166",
+      "pmcid": "5062234",
+      "task": "binary_outcomes"
+    },
+    {
+      "id": "C_445",
+      "pmcid": "4140238",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "B_691",
+      "pmcid": "4210722",
+      "task": "binary_outcomes"
+    },
+    {
+      "id": "C_79",
+      "pmcid": "3546023",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "B_258",
+      "pmcid": "5711682",
+      "task": "binary_outcomes"
+    },
+    {
+      "id": "C_116",
+      "pmcid": "4323894",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_354",
+      "pmcid": "5874317",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_525",
+      "pmcid": "5325897",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_629",
+      "pmcid": "3510731",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_200",
+      "pmcid": "5380284",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_345",
+      "pmcid": "5686687",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_457",
+      "pmcid": "4483334",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_91",
+      "pmcid": "3912320",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_558",
+      "pmcid": "3136370",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_239",
+      "pmcid": "5534041",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_334",
+      "pmcid": "5617873",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "B_479",
+      "pmcid": "4144850",
+      "task": "binary_outcomes"
+    },
+    {
+      "id": "C_284",
+      "pmcid": "3929816",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_106",
+      "pmcid": "4188762",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_149",
+      "pmcid": "4996097",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "B_266",
+      "pmcid": "2430617",
+      "task": "binary_outcomes"
+    },
+    {
+      "id": "C_637",
+      "pmcid": "4132222",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_401",
+      "pmcid": "5268424",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "B_641",
+      "pmcid": "5830087",
+      "task": "binary_outcomes"
+    },
+    {
+      "id": "C_6",
+      "pmcid": "1574360",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_267",
+      "pmcid": "2596788",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "B_64",
+      "pmcid": "3309311",
+      "task": "binary_outcomes"
+    },
+    {
+      "id": "B_358",
+      "pmcid": "5971365",
+      "task": "binary_outcomes"
+    },
+    {
+      "id": "B_137",
+      "pmcid": "4709985",
+      "task": "binary_outcomes"
+    },
+    {
+      "id": "B_139",
+      "pmcid": "4830045",
+      "task": "binary_outcomes"
+    },
+    {
+      "id": "C_661",
+      "pmcid": "4458006",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_533",
+      "pmcid": "5800236",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_586",
+      "pmcid": "547916",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_278",
+      "pmcid": "3654355",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_402",
+      "pmcid": "5781260",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_681",
+      "pmcid": "5777419",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_684",
+      "pmcid": "5777419",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_483",
+      "pmcid": "3343759",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_366",
+      "pmcid": "5976949",
+      "task": "continuous_outcomes"
+    },
+    {
+      "id": "C_296",
+      "pmcid": "4355974",
+      "task": "continuous_outcomes"
+    }
+  ]
+}

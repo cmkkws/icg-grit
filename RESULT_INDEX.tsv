@@ -1,0 +1,31 @@
+run_path	category	files	size_kb
+05_outputs/exp_plan_v8/live_20261219T011847_bb5a8a7c3e	Exp 2 (L0~Coord-Row)	20	2607.3
+05_outputs/exp_plan_v8/live_20261219T072329_a665c8ea93	Exp 2 (No-Table reuse checkpoint)	2	14.0
+05_outputs/exp_plan_v8/live_20261219T085040_b1f6626087	Exp 2 (No-Table live)	5	659.7
+05_outputs/exp_plan_v8/live_20261219T091356_d5522c37ab	Exp 3 (R0 recovery)	2	15.0
+05_outputs/exp_plan_v8/live_20261219T103130_3fe83161fa	Exp 3 (R0~R4 retrieval)	17	3404.9
+05_outputs/exp_plan_v8/live_20261219T142914_0a5e1f05c6	Exp 3 (Budget 2K/4K/8K)	11	2101.4
+05_outputs/exp_plan_v8/live_20261219T161606_d7dff8ac37	Exp 4 (OFF/LOW/MEDIUM/XHIGH)	8	2406.5
+05_outputs/exp_plan_v8/live_20261219T203921_24e69638a5	Exp 4 (Cross R4)	11	2509.6
+05_outputs/exp_plan_v8/live_20261219T204022_9450587623	Exp 4 (Cross R4 live)	8	1639.5
+05_outputs/exp_plan_v8/live_20261219T232006_f1043fa1a9	Exp 4 (Coord-Row R3 LOW)	5	810.6
+05_outputs/exp_plan_v8/live_20261220T002208_fb2e0a3ce3	Exp 5 (Stage5 full rules bundle)	22	6231.5
+05_outputs/exp_plan_v8/live_20261221T182555_1e56902a35	Exp 5 (Follow-up live)	7	101.6
+05_outputs/exp_plan_v8/recover4_sequence_live_eecd116b9f20	Exp 4 (XHIGH primary4096 status)	3	19.8
+05_outputs/exp_plan_v8/yun_retry_sequence_live_eecd116b9f20	Exp 4 (Yun XHIGH 4096->8192 retry)	6	402.9
+05_outputs/exp_plan_v8/sequence_live_eecd116b9f20	Exp 2-5 sequence status	2	84.0
+05_outputs/exp6_units/live_55bcba119144	Exp 6-1 (Units live)	4	944.2
+05_outputs/exp6_units/live_89e569b2c060	Exp 6-1 (Units live)	4	944.2
+05_outputs/exp6_units/live_ed45d4117847	Exp 6-1 (Units live)	4	947.6
+05_outputs/exp6_units/live_f641e4df86f1	Exp 6-1 (Units live)	4	944.1
+05_outputs/exp6_units/live_faa08cfdb383	Exp 6-1 (Units live)	4	947.5
+05_outputs/exp6_denominator/live_e072e1fb041c	Exp 6-2 (Denominator & shared audit D0-D2)	6	809.2
+05_outputs/exp1_local_dev/live_20261220T211444_888fc2850d	Exp 1 (Local 3 models Dev-54 & Yun Dev-66)	23	4148.1
+05_outputs/exp1_locked_local_v8/frozen_verified	Split Eval (ICG Locked-70 local 3 models Plan A/B/B+)	32	5716.5
+05_outputs/yun_retest66_local/live	Split Eval (Yun extra 66 local 3 models Plan A/B)	14	1647.6
+05_outputs/exp7_retrieval/defs54_live_1b6556822a88	Exp 7 (Dev-54 unit definitions live)	3	454.9
+05_outputs/exp7_retrieval/expanded_live_df7933f6dc17	Exp 7 (Expanded 12-item pilot live)	3	117.7
+05_outputs/exp7_retrieval/pilot_live_746c1d98817e	Exp 7 (Element retrieval pilot live)	4	40.8
+05_outputs/exp7_retrieval/supplement_live_47239eea4e6b	Exp 7 (Supplement x definitions live)	3	597.5
+05_outputs/exp7_retrieval/unit_live_005218c72732	Exp 7 (Unit pilot live)	3	150.7
+05_outputs/dev54_review_freeze_v1_0	Dev-54 post-hoc adjudication ledger	6	34.2

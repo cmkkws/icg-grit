@@ -1,0 +1,22 @@
+# Python & test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local model weights, binaries, and logs
+*.gguf
+*.bin
+*.safetensors
+*.log
+*.err
+llama.cpp/
+
+# Copyrighted full-text articles and local scratch
+02_articles/
+04_references/*.pdf
+.tmp/
+scratch/
+.DS_Store
+Thumbs.db

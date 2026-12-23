@@ -1,0 +1,16 @@
+# Core Python pipeline, parsing, scoring, and statistical verification
+lxml>=5.0.0
+openpyxl>=3.1.0
+numpy>=1.26.0
+scipy>=1.11.0
+pydantic>=2.6.0
+jsonschema>=4.21.0
+PyYAML>=6.0.1
+requests>=2.31.0
+pytest>=8.0.0
+
+# Retrieval & offline unit verification (Exp 3 & Exp 6)
+rank-bm25>=0.2.2
+torch>=2.2.0
+transformers>=4.45.0
+sentence-transformers>=3.0.0

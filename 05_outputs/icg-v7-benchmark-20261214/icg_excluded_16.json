@@ -1,0 +1,150 @@
+{
+  "schema_version": "icg_v7_benchmark_v2",
+  "excluded_count": 16,
+  "records": [
+    {
+      "pmid": "26925905",
+      "pmcid": "PMC4965641",
+      "question_id": "PMID26925905_Q01",
+      "cohort_origin": "dev_60_candidate",
+      "design_ko": "안과 양안 비교",
+      "exclusion_type": "zero_slot_ineligible",
+      "reason": "Question scope, treatment arms, or source anchor needs verification"
+    },
+    {
+      "pmid": "27388249",
+      "pmcid": "PMC5583677",
+      "question_id": "PMID27388249_Q01",
+      "cohort_origin": "dev_60_candidate",
+      "design_ko": "안과 양안 비교",
+      "exclusion_type": "zero_slot_ineligible",
+      "reason": "Study is a cross-sectional comparison of two measurement instruments in a single cohort, not a randomized trial with two treatment arms."
+    },
+    {
+      "pmid": "30687548",
+      "pmcid": "PMC6327274",
+      "question_id": "PMID30687548_Q01",
+      "cohort_origin": "dev_60_candidate",
+      "design_ko": "안과 양안 비교",
+      "exclusion_type": "zero_slot_ineligible",
+      "reason": "Study is a single-arm observational analysis of within-subject changes (ME vs FE) rather than a randomized controlled trial with two distinct treatment arms."
+    },
+    {
+      "pmid": "31951635",
+      "pmcid": "PMC6968842",
+      "question_id": "PMID31951635_Q01",
+      "cohort_origin": "locked_80_candidate",
+      "design_ko": "안과 양안 비교",
+      "exclusion_type": "zero_slot_ineligible",
+      "reason": "No random allocation to distinct treatment arms; study is a within-subject observational design with multiple stimulus intensities."
+    },
+    {
+      "pmid": "35771869",
+      "pmcid": "PMC9246162",
+      "question_id": "PMID35771869_Q01",
+      "cohort_origin": "locked_80_candidate",
+      "design_ko": "안과 양안 비교",
+      "exclusion_type": "zero_slot_ineligible",
+      "reason": "Study is a retrospective observational analysis of biometric data, not a randomized controlled trial with treatment arms."
+    },
+    {
+      "pmid": "36757117",
+      "pmcid": "PMC10188098",
+      "question_id": "PMID36757117_Q01",
+      "cohort_origin": "locked_80_candidate",
+      "design_ko": "안과 양안 비교",
+      "exclusion_type": "zero_slot_ineligible",
+      "reason": "No random allocation to treatment arms; animals were randomized to light/darkness conditions, while all received tafluprost in one eye and placebo in the other (within-subject design)."
+    },
+    {
+      "pmid": "37408057",
+      "pmcid": "PMC10320926",
+      "question_id": "PMID37408057_Q01",
+      "cohort_origin": "dev_60_candidate",
+      "design_ko": "안과 양안 비교",
+      "exclusion_type": "zero_slot_ineligible",
+      "reason": "Study is a case-control design, not a randomized controlled trial; no random allocation of treatment arms."
+    },
+    {
+      "pmid": "41630107",
+      "pmcid": "PMC13353716",
+      "question_id": "PMID41630107_Q01",
+      "cohort_origin": "locked_80_candidate",
+      "design_ko": "안과 양안 비교",
+      "exclusion_type": "zero_slot_ineligible",
+      "reason": "Study is a single-arm safety trial with within-subject control; no two distinct treatment arms."
+    },
+    {
+      "pmid": "40057571",
+      "pmcid": "PMC11890769",
+      "question_id": "PMID40057571_Q01",
+      "cohort_origin": "dev_60_candidate",
+      "design_ko": "치과 평행군",
+      "exclusion_type": "review_excluded_hold",
+      "reason": "The provided source text (PMID40057571:2/1/5/1) mentions significant differences in the glycolysis/gluconeogenesis pathway at 6 weeks but does not provide specific mean, standard deviation, or sample size values for this specific pathway activity in the requested arms. Table 1 provides demographics (age) and analysis N (115 total, 59 test, 56 control) but not pathway-specific statistics. Therefore, all requested statistics are marked as not reported."
+    },
+    {
+      "pmid": "31193352",
+      "pmcid": "PMC6526226",
+      "question_id": "PMID31193352_Q01",
+      "cohort_origin": "locked_80_candidate",
+      "design_ko": "치과 분할구강",
+      "exclusion_type": "review_excluded_hold",
+      "reason": "The source reports weighted means as inequalities (> 13 ng/ml and < 8 ng/ml) rather than exact values, and does not report standard deviations. The sample size of 20 refers to the total number of patients in the split-mouth design, where each patient contributes to both arms."
+    },
+    {
+      "pmid": "27570444",
+      "pmcid": "PMC4986906",
+      "question_id": "PMID27570444_Q01",
+      "cohort_origin": "dev_60_candidate",
+      "design_ko": "안과 평행군",
+      "exclusion_type": "review_excluded_hold",
+      "reason": "[보류/제외] 질문 수정 필요 (치료군·지표 파싱 오류)"
+    },
+    {
+      "pmid": "41584099",
+      "pmcid": "PMC12830199",
+      "question_id": "PMID41584099_Q01",
+      "cohort_origin": "locked_80_candidate",
+      "design_ko": "안과 양안 비교",
+      "exclusion_type": "review_excluded_hold",
+      "reason": "[보류/제외] 해당 시점(1개월)에 해당 집단 실험 미수행"
+    },
+    {
+      "pmid": "36937201",
+      "pmcid": "PMC10020788",
+      "question_id": "PMID36937201_Q01",
+      "cohort_origin": "locked_80_candidate",
+      "design_ko": "안과 양안 비교",
+      "exclusion_type": "review_excluded_hold",
+      "reason": "[보류/제외] 질문 치료군·측정 시점이 원문과 불일치"
+    },
+    {
+      "pmid": "34285467",
+      "pmcid": "PMC8286729",
+      "question_id": "PMID34285467_Q01",
+      "cohort_origin": "locked_80_candidate",
+      "design_ko": "안과 양안 비교",
+      "exclusion_type": "review_excluded_hold",
+      "reason": "[보류/제외] 질문 재생성 필요 (통계열을 치료군으로 오파싱)"
+    },
+    {
+      "pmid": "37846396",
+      "pmcid": "PMC10577815",
+      "question_id": "PMID37846396_Q01",
+      "cohort_origin": "locked_80_candidate",
+      "design_ko": "안과 양안 비교",
+      "exclusion_type": "review_excluded_hold",
+      "reason": "[보류/제외] 질문 수정 필요 (이분형 지표에 평균·SD 질문)"
+    },
+    {
+      "pmid": "40831630",
+      "pmcid": "PMC12359475",
+      "question_id": "PMID40831630_Q01",
+      "cohort_origin": "locked_80_candidate",
+      "design_ko": "안과 양안 비교",
+      "exclusion_type": "review_excluded_hold",
+      "reason": "[보류/제외] 비적격 연구 (동물·말 대상 논문)"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "spec": {
+    "stage": 5,
+    "name": "bundle",
+    "fmt": "L2-L3",
+    "ranker": "R3",
+    "budget": 8192,
+    "effort": "low",
+    "bundle": true
+  },
+  "model": "Qwen3.8-27B-UD-IQ4_XS",
+  "dry": false,
+  "allow_sd_derivation": false,
+  "request_options": {
+    "model": "qwen27b",
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false,
+    "chat_template_kwargs": {
+      "enable_thinking": true
+    },
+    "reasoning_effort": "low"
+  },
+  "ctx": 32768,
+  "baseline": "C:\\Users\\cmkkws\\Desktop\\DL_Visualizing\\research\\icg-clinical-numeric-attribution\\05_outputs\\exp_plan_v8\\live_20261220T002208_fb2e0a3ce3",
+  "pilot": "C:\\Users\\cmkkws\\Desktop\\DL_Visualizing\\research\\icg-clinical-numeric-attribution\\05_outputs\\exp7_retrieval\\unit_live_005218c72732",
+  "hashes": {
+    "C:\\Users\\cmkkws\\Desktop\\DL_Visualizing\\research\\icg-clinical-numeric-attribution\\05_outputs\\exp_plan_v8\\live_20261220T002208_fb2e0a3ce3\\5_first_pass\\predictions.jsonl": "2cc92d8379ff58736befbc78685fb60930125a08cb5ab2ecf8850c7102edb3c0",
+    "C:\\Users\\cmkkws\\Desktop\\DL_Visualizing\\research\\icg-clinical-numeric-attribution\\05_outputs\\exp_plan_v8\\live_20261220T002208_fb2e0a3ce3\\5_bundle\\predictions.jsonl": "896c94b716a6c0b98c145712ffdb3a5d286277a105e57e10d91cf746c08678b8",
+    "C:\\Users\\cmkkws\\Desktop\\DL_Visualizing\\research\\icg-clinical-numeric-attribution\\05_outputs\\exp7_retrieval\\unit_live_005218c72732\\predictions.jsonl": "37c13b7977488f24061d9d5638a48adddf482363c85c606ff83f33fd7e8407da",
+    "C:\\Users\\cmkkws\\Desktop\\DL_Visualizing\\research\\icg-clinical-numeric-attribution\\06_reproductions\\evidence-linker-v1\\exp7_retrieval\\definitions54.py": "c437c0d93920220d880fd5a1cc5ef3f77f883fc13de3f70100bf3e38b7c25135",
+    "C:\\Users\\cmkkws\\Desktop\\DL_Visualizing\\research\\icg-clinical-numeric-attribution\\06_reproductions\\evidence-linker-v1\\exp7_retrieval\\unit_pilot.py": "96e536fcb0f126d2776cd18d4bfce4df865d36f2c44944a6289662fa916863ac"
+  },
+  "policy": "Fixed R3 evidence, definitions outside first input budget, original V3 budget 8192",
+  "definitions": "Aggregation codebook for the reported outcome: patient = a person or a patient-level summary including an average within each patient; eye = an individual study eye; tooth = a natural tooth; site = an implant, periodontal pocket, socket, eyelid or other anatomical site; quadrant = a dental quadrant; other = a restoration, procedure, trainee or another known entity outside these classes. Use unknown if unclear.",
+  "stage5_replay_verified": 54,
+  "pilot_ids": [
+    "PMID42591458_Q01",
+    "PMID42646217_Q01",
+    "PMID42464006_Q01",
+    "PMID41555111_Q01",
+    "PMID42081476_Q01",
+    "PMID37605193_Q01",
+    "PMID28815191_Q01",
+    "PMID37602610_Q01",
+    "PMID27418806_Q01",
+    "PMID16780595_Q01",
+    "PMID22815640_Q01",
+    "PMID25135812_Q01"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "version": "v7.2_dev54_audit_20261217",
+  "updated_at_utc": "2026-12-16T16:39:09.030350+00:00",
+  "locked_70_modified": false,
+  "excel_source_modified": false,
+  "scorer_changes": [
+    "icg_v7_scorer.py: added 'micron'/'microns' -> 'μm' strict SI synonym alias.",
+    "icg_v7_scorer.py: normalized Unicode en-dash ('–') and em-dash ('—') to ASCII '-' in normalize_unit_strict.",
+    "icg_v7_scorer.py: treated measurement_unit 'not_reported' and 'not_applicable' (value=None) as equivalent in Strict and Practical modes (indeterminate remains distinct).",
+    "icg_v7_scorer.py: in scale_tolerant=True (Practical EM), allowed dimensionless GENERIC_SCORE (score/points/scale) <-> dimensionless named scales (VAS/PAR/FDI/FANTES/NRS/etc.) while preserving physical-dimension and bound-conflict guards."
+  ],
+  "dev54_gold_changes": [
+    {
+      "question_id": "PMID30962853_Q01",
+      "field": "arm_1/arm_2.measurement_unit",
+      "before": {
+        "status": "reported",
+        "value": "ISQ"
+      },
+      "after": {
+        "status": "not_reported",
+        "value": null
+      },
+      "reason": "Verbatim XML verification confirmed 'ISQ' appears 0 times in source XML (paper only reports 'radiofrequency values')."
+    },
+    {
+      "question_id": "PMID26903314_Q01",
+      "field": "source_conflict_disclosure (metadata only; Gold values 3.74 / 23.88 retained)",
+      "before": null,
+      "after": "Attached rank-1 primary mention ratio (23.88: 3/4=75%) and alternative source conflict disclosure (22.88: 1/4=25%; 3.73: 4/5=80%; Table 2 header n=3 typo).",
+      "reason": "Preserve transparency for genuine cross-source conflicts in published trial."
+    },
+    {
+      "question_id": "PMID42718940_Q01",
+      "field": "design, design_ko, within_person_paired, arm_1/arm_2.aggregation_unit",
+      "before": {
+        "design": "paired_eye",
+        "design_ko": "안과 양안 비교",
+        "within_person_paired": true,
+        "aggregation_unit": "eye"
+      },
+      "after": {
+        "design": "parallel_ophthalmology",
+        "design_ko": "안과 평행군",
+        "within_person_paired": false,
+        "aggregation_unit": "patient"
+      },
+      "reason": "CONSORT 2017 checklist audit + independent blind Web LLM verification confirmed systemic subcutaneous parallel-group RCT (NCT03815825) selecting 1 study eye per patient ('Only 1 eye per patient was selected as the study eye'); arm denominators (N=106/104/105) match ITT patients (329)."
+    }
+  ],
+  "retained_as_is": [
+    "PMID22815640_Q01: Gold 'Fantes scale' kept verbatim; 'Fantes scale score' credited under Practical EM.",
+    "PMID27239584_Q01: Gold 'score' kept verbatim; 'VAS score' credited under Practical EM (scale_tolerant).",
+    "PMID42464006_Q01: Gold 'not_reported' kept; 'not_applicable' credited in both Strict and Practical EM.",
+    "PMID27418806_Q01 & PMID38863249_Q01: Gold aggregation_unit 'site' retained."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "condition": {
+    "stage": 4,
+    "name": "xhigh",
+    "fmt": "L2-L3",
+    "ranker": "R3",
+    "budget": 8192,
+    "effort": "xhigh",
+    "bundle": false
+  },
+  "benchmark": "yun",
+  "max_tokens": 8192,
+  "request_options": {
+    "model": "qwen27b",
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 8192,
+    "stream": false,
+    "chat_template_kwargs": {
+      "enable_thinking": true
+    },
+    "reasoning_effort": "xhigh"
+  },
+  "source": "29407abf6d5e11603cb66a78584fe95c0d56ae56eb1b57a1e60f68a238823bfb",
+  "selective_retry": true
+}

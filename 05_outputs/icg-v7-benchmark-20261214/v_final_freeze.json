@@ -1,0 +1,41 @@
+{
+  "freeze_id": "V_final_20261217_v7.2",
+  "frozen_at_utc": "2026-12-16T17:15:54.349225+00:00",
+  "winner_architecture": {
+    "name": "V0-Rep + V2 + CONSORT2017-Pure Unit Pass",
+    "mode": "plain_md_matched",
+    "second_pass_enabled": false,
+    "consort_unit_pass": true,
+    "consort_unit_condition": "consort2017_pure",
+    "total_budget": 4096,
+    "slot_ctx_size": 6144,
+    "model_primary": "Qwen3.8-27B-UD-IQ4_XS.gguf",
+    "model_control_light": "Qwen3.5-9B-UD-Q4_K_XL.gguf",
+    "thinking": "low",
+    "reasoning_budget": 384,
+    "max_tokens": 1536,
+    "seed": 42,
+    "temperature": 0.0
+  },
+  "dev54_v7_2_selection_metrics": {
+    "baseline_v0_e2e_strict_em": "20/54 (37.04%)",
+    "v0_rep_v2_strict_em": "24/54 (44.44%)",
+    "v_final_strict_em": "25/54 (46.30%)",
+    "v_final_practical_em": "27/54 (50.00%)",
+    "v_final_caer": "8/33 (24.24%)",
+    "v_final_agg_unit_acc": "46/54 (85.19%)",
+    "v_final_cohens_kappa": 0.7934
+  },
+  "sha256_manifest": {
+    "reproductions/evidence-linker-v1/icg_v7_schema.py": "0a7629d50c4aa5fb1291edc81f7aa2dfa5c4c7019fef36bcbf3c9e7f14966e39",
+    "reproductions/evidence-linker-v1/icg_v7_scorer.py": "79ff8f6a023beb464d5aa1183c31d47759a4f78956aa9f3f8ed14683e511ea7d",
+    "reproductions/evidence-linker-v1/icg_v7_adapter.py": "61749d59a1d199fb544c8398b665eddee9a74aa6a6c1ddee30c44c2634cf1d68",
+    "reproductions/evidence-linker-v1/icg_v7_refinement.py": "49789e89ffa3b200889854653b2ce2faefa4883e6afcc4fe8572d9b62f79d6df",
+    "reproductions/evidence-linker-v1/audit_consort2017_unit.py": "a4d0aa65e765ff7d7dd5982d69731b30b5c4305d0cde6f8d40279c4850a24dd4",
+    "reproductions/evidence-linker-v1/run_icg_v7_eval.py": "73e432d27953f891eea7800428b2b45d7566be2832210dfad7f1bc1a3cf34868",
+    "reproductions/evidence-linker-v1/image_table_context.py": "dc813bfe5af88e3f9ac2d4544da517d3818bd5f7e09159878cd21de820e3535d",
+    "outputs/icg-v7-benchmark-20261214/icg_dev_54.json": "50cb25f8fd079e5f00bab7d17eccce5e5777210d5c5297b79cbab9f478d4573c",
+    "outputs/icg-v7-benchmark-20261214/benchmark_changelog.json": "0a5b8339f35eca1b417263e98ef653d30a8ed7aacd93e30d7ec0708743e94e93"
+  },
+  "bundle_sha256": "0c317087b7d36df432bc7e6d3067bfbfde4e33b8832cc8c42c0bba2f3abebdd5"
+}

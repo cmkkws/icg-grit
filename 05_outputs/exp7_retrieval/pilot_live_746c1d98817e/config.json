@@ -1,0 +1,48 @@
+{
+  "dry": false,
+  "baseline": "C:\\Users\\cmkkws\\Desktop\\DL_Visualizing\\research\\icg-clinical-numeric-attribution\\05_outputs\\exp_plan_v8\\live_20261219T203921_24e69638a5\\4_low\\predictions.jsonl",
+  "sha": "be49b1871056816d11470fa42e8d12a6fdcd69e1d4daf3efbfbaa91eac354b10",
+  "batches": [
+    [
+      "PMID28815191_Q01",
+      "PMID16780595_Q01",
+      "PMID37605193_Q01",
+      "PMID37602610_Q01"
+    ],
+    [
+      "PMID42464006_Q01",
+      "PMID41555111_Q01",
+      "PMID27418806_Q01",
+      "PMID42646217_Q01"
+    ]
+  ],
+  "sample": "Dev35; R3 input >=6500; balanced Strict; SHA pilot-7b-v1",
+  "roles": {
+    "outcome": "outcome results mean SD SE events effect",
+    "denominator": "number analyzed completed available excluded missing dropout follow-up",
+    "unit": "unit of analysis per patient eye tooth site quadrant observations averaged",
+    "design": "randomized allocation paired contralateral split-mouth parallel groups",
+    "time": "assessment visit baseline endpoint follow-up duration"
+  },
+  "retrieval": "MedCPT+CE per role, 20 -> 10",
+  "spec": {
+    "stage": 4,
+    "name": "R7-B",
+    "fmt": "L2-L3",
+    "ranker": "R7-B",
+    "budget": 8192,
+    "effort": "low",
+    "bundle": false
+  },
+  "versions": {
+    "ncbi/MedCPT-Query-Encoder": "d83a36cc6b8e3a5c5e9d9d6ba156808c1643dcbc",
+    "ncbi/MedCPT-Article-Encoder": "d05a736da4bb84ee4057b7f7999485be6ed85465",
+    "ncbi/MedCPT-Cross-Encoder": "71caf65d4927987813984f54c284405a13fcca49"
+  },
+  "code": {
+    "pilot.py": "15bc6786a0448e584107cf949d094ba363381048f64cb1138a5f205366ef4e19",
+    "search.py": "2f3824991db3ac4091e99b93303f3a85f1acd1ce212fc93b4176e7009492d94e",
+    "test_search.py": "d119d6d3cf16881eae271a14d0eefcfa66f888ad4be26003c639fdc7e43d2d92"
+  },
+  "gate": "Strict gains > losses and no new failures; max 2 batches"
+}

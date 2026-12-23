@@ -1,0 +1,1413 @@
+{
+  "schema_version": "c2_oracle_v2",
+  "source_split": "icg_dev_54.json",
+  "source_cohort": "dev_54",
+  "tokenizer_backend": "tiktoken:cl100k_base",
+  "total_budget": 4096,
+  "split_zero_gpu_o0_audit": {
+    "total_questions": 54,
+    "papers_with_unselected_chunks_outside_O0": 53,
+    "questions_with_all_gold_reported_numbers_in_O0": 37,
+    "questions_with_missing_gold_numbers_recoverable_in_xml": 9,
+    "questions_with_missing_gold_numbers_even_in_full_xml": 8
+  },
+  "c2_summary": {
+    "questions": 20,
+    "question_ids": [
+      "PMID24212838_Q01",
+      "PMID25276652_Q01",
+      "PMID25630007_Q01",
+      "PMID26903314_Q01",
+      "PMID26941513_Q01",
+      "PMID28815191_Q01",
+      "PMID29390529_Q01",
+      "PMID32545223_Q01",
+      "PMID32764861_Q01",
+      "PMID33169543_Q01",
+      "PMID37602610_Q01",
+      "PMID37605193_Q01",
+      "PMID37615697_Q01",
+      "PMID38863249_Q01",
+      "PMID40212934_Q01",
+      "PMID41462965_Q01",
+      "PMID41585985_Q01",
+      "PMID42081476_Q01",
+      "PMID42194693_Q01",
+      "PMID42464006_Q01"
+    ],
+    "design_counts": {
+      "안과 평행군": 3,
+      "안과 양안 비교": 6,
+      "치과 분할구강": 7,
+      "치과 평행군": 4
+    },
+    "o1_recoverable_questions": 9,
+    "o1_injected_questions": 9,
+    "o1_recovery_complete_questions": 9,
+    "o2_injected_questions": 20,
+    "max_combined_tokens_by_condition": {
+      "O0": 4095,
+      "O1": 4095,
+      "O1_Ctrl": 4095,
+      "O2": 4078,
+      "O2_Ctrl": 4078,
+      "O3": 1463
+    },
+    "mean_context_tokens_by_condition": {
+      "O0": 3287.8,
+      "O1": 3044.7,
+      "O1_Ctrl": 3044.8,
+      "O2": 3071.8,
+      "O2_Ctrl": 3072.2,
+      "O3": 384.4
+    },
+    "max_abs_o1_placebo_token_delta": 0,
+    "max_abs_o2_placebo_token_delta": 0
+  },
+  "dev54_zero_gpu_o0_audit": {
+    "total_dev54_questions": 54,
+    "papers_with_unselected_chunks_outside_O0": 53,
+    "questions_with_all_gold_reported_numbers_in_O0": 37,
+    "questions_with_missing_gold_numbers_recoverable_in_xml": 9
+  },
+  "c2_dev20_summary": {
+    "questions": 20,
+    "question_ids": [
+      "PMID24212838_Q01",
+      "PMID25276652_Q01",
+      "PMID25630007_Q01",
+      "PMID26903314_Q01",
+      "PMID26941513_Q01",
+      "PMID28815191_Q01",
+      "PMID29390529_Q01",
+      "PMID32545223_Q01",
+      "PMID32764861_Q01",
+      "PMID33169543_Q01",
+      "PMID37602610_Q01",
+      "PMID37605193_Q01",
+      "PMID37615697_Q01",
+      "PMID38863249_Q01",
+      "PMID40212934_Q01",
+      "PMID41462965_Q01",
+      "PMID41585985_Q01",
+      "PMID42081476_Q01",
+      "PMID42194693_Q01",
+      "PMID42464006_Q01"
+    ],
+    "design_counts": {
+      "안과 평행군": 3,
+      "안과 양안 비교": 6,
+      "치과 분할구강": 7,
+      "치과 평행군": 4
+    },
+    "o1_recoverable_questions": 9,
+    "o1_injected_questions": 9,
+    "o1_recovery_complete_questions": 9,
+    "o2_injected_questions": 20,
+    "max_combined_tokens_by_condition": {
+      "O0": 4095,
+      "O1": 4095,
+      "O1_Ctrl": 4095,
+      "O2": 4078,
+      "O2_Ctrl": 4078,
+      "O3": 1463
+    },
+    "mean_context_tokens_by_condition": {
+      "O0": 3287.8,
+      "O1": 3044.7,
+      "O1_Ctrl": 3044.8,
+      "O2": 3071.8,
+      "O2_Ctrl": 3072.2,
+      "O3": 384.4
+    },
+    "max_abs_o1_placebo_token_delta": 0,
+    "max_abs_o2_placebo_token_delta": 0
+  },
+  "questions": [
+    {
+      "question_id": "PMID24212838_Q01",
+      "pmid": "24212838",
+      "design_ko": "안과 평행군",
+      "within_person_paired": false,
+      "total_chunks_in_paper": 37,
+      "unselected_chunks_outside_O0": 26,
+      "gold_reported_values_count": 5,
+      "missing_in_O0_values": [],
+      "recoverable_in_xml_values": [],
+      "o1_injection": {
+        "injected_chunk_ids": [],
+        "dropped_block_ids": [],
+        "injected_tokens": 0,
+        "placebo_chunk_ids": [],
+        "placebo_tokens": 0,
+        "placebo_token_delta": 0,
+        "target_values_survived": [],
+        "target_values_lost_after_truncation": [],
+        "o1_recovery_complete": true
+      },
+      "o2_injection": {
+        "injected_chunk_ids": [
+          "c_3"
+        ],
+        "dropped_block_ids": [
+          "c_30",
+          "c_8",
+          "c_20"
+        ],
+        "injected_tokens": 155,
+        "placebo_chunk_ids": [
+          "c_31",
+          "c_1",
+          "c_26",
+          "c_25",
+          "c_7"
+        ],
+        "placebo_tokens": 155,
+        "placebo_token_delta": 0
+      },
+      "context_tokens_by_condition": {
+        "O0": 3286,
+        "O1": 3286,
+        "O1_Ctrl": 3286,
+        "O2": 3208,
+        "O2_Ctrl": 3208,
+        "O3": 441
+      },
+      "combined_tokens_by_condition": {
+        "O0": 4089,
+        "O1": 4089,
+        "O1_Ctrl": 4089,
+        "O2": 4011,
+        "O2_Ctrl": 4011,
+        "O3": 1244
+      }
+    },
+    {
+      "question_id": "PMID25276652_Q01",
+      "pmid": "25276652",
+      "design_ko": "안과 양안 비교",
+      "within_person_paired": true,
+      "total_chunks_in_paper": 38,
+      "unselected_chunks_outside_O0": 20,
+      "gold_reported_values_count": 3,
+      "missing_in_O0_values": [
+        "19"
+      ],
+      "recoverable_in_xml_values": [
+        "19"
+      ],
+      "o1_injection": {
+        "injected_chunk_ids": [
+          "c_18"
+        ],
+        "dropped_block_ids": [
+          "c_24",
+          "c_fig_3",
+          "c_10"
+        ],
+        "injected_tokens": 267,
+        "placebo_chunk_ids": [
+          "c_25",
+          "c_8",
+          "c_5"
+        ],
+        "placebo_tokens": 267,
+        "placebo_token_delta": 0,
+        "target_values_survived": [
+          "19"
+        ],
+        "target_values_lost_after_truncation": [],
+        "o1_recovery_complete": true
+      },
+      "o2_injection": {
+        "injected_chunk_ids": [
+          "c_fig_7"
+        ],
+        "dropped_block_ids": [],
+        "injected_tokens": 53,
+        "placebo_chunk_ids": [
+          "c_25",
+          "c_8"
+        ],
+        "placebo_tokens": 53,
+        "placebo_token_delta": 0
+      },
+      "context_tokens_by_condition": {
+        "O0": 3287,
+        "O1": 3064,
+        "O1_Ctrl": 3064,
+        "O2": 3117,
+        "O2_Ctrl": 3117,
+        "O3": 317
+      },
+      "combined_tokens_by_condition": {
+        "O0": 4089,
+        "O1": 3866,
+        "O1_Ctrl": 3866,
+        "O2": 3919,
+        "O2_Ctrl": 3919,
+        "O3": 1119
+      }
+    },
+    {
+      "question_id": "PMID25630007_Q01",
+      "pmid": "25630007",
+      "design_ko": "안과 양안 비교",
+      "within_person_paired": true,
+      "total_chunks_in_paper": 29,
+      "unselected_chunks_outside_O0": 16,
+      "gold_reported_values_count": 1,
+      "missing_in_O0_values": [
+        "28"
+      ],
+      "recoverable_in_xml_values": [
+        "28"
+      ],
+      "o1_injection": {
+        "injected_chunk_ids": [
+          "c_2"
+        ],
+        "dropped_block_ids": [
+          "c_20",
+          "c_14",
+          "c_21"
+        ],
+        "injected_tokens": 151,
+        "placebo_chunk_ids": [
+          "c_25",
+          "c_6",
+          "c_24",
+          "c_1"
+        ],
+        "placebo_tokens": 151,
+        "placebo_token_delta": 0,
+        "target_values_survived": [
+          "28"
+        ],
+        "target_values_lost_after_truncation": [],
+        "o1_recovery_complete": true
+      },
+      "o2_injection": {
+        "injected_chunk_ids": [
+          "c_14"
+        ],
+        "dropped_block_ids": [],
+        "injected_tokens": 69,
+        "placebo_chunk_ids": [
+          "c_25",
+          "c_6"
+        ],
+        "placebo_tokens": 69,
+        "placebo_token_delta": 0
+      },
+      "context_tokens_by_condition": {
+        "O0": 3288,
+        "O1": 2955,
+        "O1_Ctrl": 2956,
+        "O2": 3024,
+        "O2_Ctrl": 3024,
+        "O3": 329
+      },
+      "combined_tokens_by_condition": {
+        "O0": 4094,
+        "O1": 3761,
+        "O1_Ctrl": 3762,
+        "O2": 3830,
+        "O2_Ctrl": 3830,
+        "O3": 1135
+      }
+    },
+    {
+      "question_id": "PMID26903314_Q01",
+      "pmid": "26903314",
+      "design_ko": "치과 분할구강",
+      "within_person_paired": true,
+      "total_chunks_in_paper": 42,
+      "unselected_chunks_outside_O0": 35,
+      "gold_reported_values_count": 5,
+      "missing_in_O0_values": [
+        "3.74"
+      ],
+      "recoverable_in_xml_values": [
+        "3.74"
+      ],
+      "o1_injection": {
+        "injected_chunk_ids": [
+          "c_36"
+        ],
+        "dropped_block_ids": [
+          "c_fig_1",
+          "c_24",
+          "c_35"
+        ],
+        "injected_tokens": 697,
+        "placebo_chunk_ids": [
+          "c_13",
+          "c_4",
+          "c_16"
+        ],
+        "placebo_tokens": 697,
+        "placebo_token_delta": 0,
+        "target_values_survived": [
+          "3.74"
+        ],
+        "target_values_lost_after_truncation": [],
+        "o1_recovery_complete": true
+      },
+      "o2_injection": {
+        "injected_chunk_ids": [
+          "c_35"
+        ],
+        "dropped_block_ids": [],
+        "injected_tokens": 474,
+        "placebo_chunk_ids": [
+          "c_13",
+          "c_4"
+        ],
+        "placebo_tokens": 474,
+        "placebo_token_delta": 0
+      },
+      "context_tokens_by_condition": {
+        "O0": 3282,
+        "O1": 1957,
+        "O1_Ctrl": 1957,
+        "O2": 2431,
+        "O2_Ctrl": 2431,
+        "O3": 353
+      },
+      "combined_tokens_by_condition": {
+        "O0": 4094,
+        "O1": 2769,
+        "O1_Ctrl": 2769,
+        "O2": 3243,
+        "O2_Ctrl": 3243,
+        "O3": 1165
+      }
+    },
+    {
+      "question_id": "PMID26941513_Q01",
+      "pmid": "26941513",
+      "design_ko": "치과 평행군",
+      "within_person_paired": false,
+      "total_chunks_in_paper": 32,
+      "unselected_chunks_outside_O0": 18,
+      "gold_reported_values_count": 5,
+      "missing_in_O0_values": [],
+      "recoverable_in_xml_values": [],
+      "o1_injection": {
+        "injected_chunk_ids": [],
+        "dropped_block_ids": [],
+        "injected_tokens": 0,
+        "placebo_chunk_ids": [],
+        "placebo_tokens": 0,
+        "placebo_token_delta": 0,
+        "target_values_survived": [],
+        "target_values_lost_after_truncation": [],
+        "o1_recovery_complete": true
+      },
+      "o2_injection": {
+        "injected_chunk_ids": [
+          "c_6"
+        ],
+        "dropped_block_ids": [
+          "c_24"
+        ],
+        "injected_tokens": 216,
+        "placebo_chunk_ids": [
+          "c_1",
+          "c_19",
+          "c_17",
+          "c_5"
+        ],
+        "placebo_tokens": 216,
+        "placebo_token_delta": 0
+      },
+      "context_tokens_by_condition": {
+        "O0": 3292,
+        "O1": 3292,
+        "O1_Ctrl": 3292,
+        "O2": 3246,
+        "O2_Ctrl": 3247,
+        "O3": 471
+      },
+      "combined_tokens_by_condition": {
+        "O0": 4093,
+        "O1": 4093,
+        "O1_Ctrl": 4093,
+        "O2": 4047,
+        "O2_Ctrl": 4048,
+        "O3": 1272
+      }
+    },
+    {
+      "question_id": "PMID28815191_Q01",
+      "pmid": "28815191",
+      "design_ko": "안과 양안 비교",
+      "within_person_paired": true,
+      "total_chunks_in_paper": 33,
+      "unselected_chunks_outside_O0": 25,
+      "gold_reported_values_count": 5,
+      "missing_in_O0_values": [
+        "3.92",
+        "2.32",
+        "49",
+        "4.86",
+        "2.49"
+      ],
+      "recoverable_in_xml_values": [
+        "3.92",
+        "2.32",
+        "49",
+        "4.86",
+        "2.49"
+      ],
+      "o1_injection": {
+        "injected_chunk_ids": [
+          "c_16",
+          "c_14"
+        ],
+        "dropped_block_ids": [
+          "c_33",
+          "c_13",
+          "c_20"
+        ],
+        "injected_tokens": 348,
+        "placebo_chunk_ids": [
+          "c_30",
+          "c_31",
+          "c_29",
+          "c_1",
+          "c_32",
+          "c_24"
+        ],
+        "placebo_tokens": 348,
+        "placebo_token_delta": 0,
+        "target_values_survived": [
+          "2.32",
+          "2.49",
+          "3.92",
+          "4.86",
+          "49"
+        ],
+        "target_values_lost_after_truncation": [],
+        "o1_recovery_complete": true
+      },
+      "o2_injection": {
+        "injected_chunk_ids": [
+          "c_13"
+        ],
+        "dropped_block_ids": [],
+        "injected_tokens": 279,
+        "placebo_chunk_ids": [
+          "c_33",
+          "c_30",
+          "c_31",
+          "c_29",
+          "c_1",
+          "c_32",
+          "c_24"
+        ],
+        "placebo_tokens": 279,
+        "placebo_token_delta": 0
+      },
+      "context_tokens_by_condition": {
+        "O0": 3295,
+        "O1": 1874,
+        "O1_Ctrl": 1873,
+        "O2": 2153,
+        "O2_Ctrl": 2154,
+        "O3": 520
+      },
+      "combined_tokens_by_condition": {
+        "O0": 4093,
+        "O1": 2672,
+        "O1_Ctrl": 2671,
+        "O2": 2951,
+        "O2_Ctrl": 2952,
+        "O3": 1318
+      }
+    },
+    {
+      "question_id": "PMID29390529_Q01",
+      "pmid": "29390529",
+      "design_ko": "치과 분할구강",
+      "within_person_paired": true,
+      "total_chunks_in_paper": 38,
+      "unselected_chunks_outside_O0": 19,
+      "gold_reported_values_count": 4,
+      "missing_in_O0_values": [
+        "3.55",
+        "0.55",
+        "3.38",
+        "0.7"
+      ],
+      "recoverable_in_xml_values": [],
+      "o1_injection": {
+        "injected_chunk_ids": [],
+        "dropped_block_ids": [],
+        "injected_tokens": 0,
+        "placebo_chunk_ids": [],
+        "placebo_tokens": 0,
+        "placebo_token_delta": 0,
+        "target_values_survived": [],
+        "target_values_lost_after_truncation": [],
+        "o1_recovery_complete": true
+      },
+      "o2_injection": {
+        "injected_chunk_ids": [
+          "c_20"
+        ],
+        "dropped_block_ids": [
+          "c_fig_1",
+          "c_3"
+        ],
+        "injected_tokens": 138,
+        "placebo_chunk_ids": [
+          "c_33"
+        ],
+        "placebo_tokens": 138,
+        "placebo_token_delta": 0
+      },
+      "context_tokens_by_condition": {
+        "O0": 3263,
+        "O1": 3263,
+        "O1_Ctrl": 3263,
+        "O2": 3250,
+        "O2_Ctrl": 3250,
+        "O3": 108
+      },
+      "combined_tokens_by_condition": {
+        "O0": 4091,
+        "O1": 4091,
+        "O1_Ctrl": 4091,
+        "O2": 4078,
+        "O2_Ctrl": 4078,
+        "O3": 936
+      }
+    },
+    {
+      "question_id": "PMID32545223_Q01",
+      "pmid": "32545223",
+      "design_ko": "치과 분할구강",
+      "within_person_paired": true,
+      "total_chunks_in_paper": 29,
+      "unselected_chunks_outside_O0": 22,
+      "gold_reported_values_count": 4,
+      "missing_in_O0_values": [
+        "3.37",
+        "1.57",
+        "3.44",
+        "1.51"
+      ],
+      "recoverable_in_xml_values": [
+        "3.37",
+        "1.57",
+        "3.44",
+        "1.51"
+      ],
+      "o1_injection": {
+        "injected_chunk_ids": [
+          "c_26"
+        ],
+        "dropped_block_ids": [
+          "c_8",
+          "c_16",
+          "c_26"
+        ],
+        "injected_tokens": 530,
+        "placebo_chunk_ids": [
+          "c_24",
+          "c_23",
+          "c_17",
+          "c_2"
+        ],
+        "placebo_tokens": 530,
+        "placebo_token_delta": 0,
+        "target_values_survived": [
+          "1.51",
+          "1.57",
+          "3.37",
+          "3.44"
+        ],
+        "target_values_lost_after_truncation": [],
+        "o1_recovery_complete": true
+      },
+      "o2_injection": {
+        "injected_chunk_ids": [
+          "c_14"
+        ],
+        "dropped_block_ids": [],
+        "injected_tokens": 191,
+        "placebo_chunk_ids": [
+          "c_24",
+          "c_23",
+          "c_17"
+        ],
+        "placebo_tokens": 191,
+        "placebo_token_delta": 0
+      },
+      "context_tokens_by_condition": {
+        "O0": 3289,
+        "O1": 2772,
+        "O1_Ctrl": 2772,
+        "O2": 2963,
+        "O2_Ctrl": 2963,
+        "O3": 355
+      },
+      "combined_tokens_by_condition": {
+        "O0": 4092,
+        "O1": 3575,
+        "O1_Ctrl": 3575,
+        "O2": 3766,
+        "O2_Ctrl": 3766,
+        "O3": 1158
+      }
+    },
+    {
+      "question_id": "PMID32764861_Q01",
+      "pmid": "32764861",
+      "design_ko": "안과 양안 비교",
+      "within_person_paired": true,
+      "total_chunks_in_paper": 30,
+      "unselected_chunks_outside_O0": 16,
+      "gold_reported_values_count": 1,
+      "missing_in_O0_values": [],
+      "recoverable_in_xml_values": [],
+      "o1_injection": {
+        "injected_chunk_ids": [],
+        "dropped_block_ids": [],
+        "injected_tokens": 0,
+        "placebo_chunk_ids": [],
+        "placebo_tokens": 0,
+        "placebo_token_delta": 0,
+        "target_values_survived": [],
+        "target_values_lost_after_truncation": [],
+        "o1_recovery_complete": true
+      },
+      "o2_injection": {
+        "injected_chunk_ids": [
+          "c_3"
+        ],
+        "dropped_block_ids": [
+          "c_11"
+        ],
+        "injected_tokens": 22,
+        "placebo_chunk_ids": [
+          "c_1",
+          "c_28"
+        ],
+        "placebo_tokens": 22,
+        "placebo_token_delta": 0
+      },
+      "context_tokens_by_condition": {
+        "O0": 3298,
+        "O1": 3298,
+        "O1_Ctrl": 3298,
+        "O2": 3275,
+        "O2_Ctrl": 3276,
+        "O3": 316
+      },
+      "combined_tokens_by_condition": {
+        "O0": 4086,
+        "O1": 4086,
+        "O1_Ctrl": 4086,
+        "O2": 4063,
+        "O2_Ctrl": 4064,
+        "O3": 1104
+      }
+    },
+    {
+      "question_id": "PMID33169543_Q01",
+      "pmid": "33169543",
+      "design_ko": "치과 분할구강",
+      "within_person_paired": true,
+      "total_chunks_in_paper": 42,
+      "unselected_chunks_outside_O0": 26,
+      "gold_reported_values_count": 1,
+      "missing_in_O0_values": [
+        "12"
+      ],
+      "recoverable_in_xml_values": [
+        "12"
+      ],
+      "o1_injection": {
+        "injected_chunk_ids": [
+          "c_fig_1"
+        ],
+        "dropped_block_ids": [
+          "c_36",
+          "c_fig_4",
+          "c_23"
+        ],
+        "injected_tokens": 188,
+        "placebo_chunk_ids": [
+          "c_34",
+          "c_5"
+        ],
+        "placebo_tokens": 188,
+        "placebo_token_delta": 0,
+        "target_values_survived": [
+          "12"
+        ],
+        "target_values_lost_after_truncation": [],
+        "o1_recovery_complete": true
+      },
+      "o2_injection": {
+        "injected_chunk_ids": [
+          "c_12"
+        ],
+        "dropped_block_ids": [],
+        "injected_tokens": 257,
+        "placebo_chunk_ids": [
+          "c_34",
+          "c_5"
+        ],
+        "placebo_tokens": 257,
+        "placebo_token_delta": 0
+      },
+      "context_tokens_by_condition": {
+        "O0": 3289,
+        "O1": 2927,
+        "O1_Ctrl": 2927,
+        "O2": 3185,
+        "O2_Ctrl": 3185,
+        "O3": 351
+      },
+      "combined_tokens_by_condition": {
+        "O0": 4087,
+        "O1": 3725,
+        "O1_Ctrl": 3725,
+        "O2": 3983,
+        "O2_Ctrl": 3983,
+        "O3": 1149
+      }
+    },
+    {
+      "question_id": "PMID37602610_Q01",
+      "pmid": "37602610",
+      "design_ko": "안과 양안 비교",
+      "within_person_paired": true,
+      "total_chunks_in_paper": 42,
+      "unselected_chunks_outside_O0": 33,
+      "gold_reported_values_count": 5,
+      "missing_in_O0_values": [
+        "0.1",
+        "0.21",
+        "0.044",
+        "0.073"
+      ],
+      "recoverable_in_xml_values": [
+        "0.1",
+        "0.21",
+        "0.044",
+        "0.073"
+      ],
+      "o1_injection": {
+        "injected_chunk_ids": [
+          "c_17"
+        ],
+        "dropped_block_ids": [
+          "c_34",
+          "c_1",
+          "c_6",
+          "c_37",
+          "c_18"
+        ],
+        "injected_tokens": 260,
+        "placebo_chunk_ids": [
+          "c_39",
+          "c_35",
+          "c_24",
+          "c_28"
+        ],
+        "placebo_tokens": 260,
+        "placebo_token_delta": 0,
+        "target_values_survived": [
+          "0.044",
+          "0.073",
+          "0.1",
+          "0.21"
+        ],
+        "target_values_lost_after_truncation": [],
+        "o1_recovery_complete": true
+      },
+      "o2_injection": {
+        "injected_chunk_ids": [
+          "c_7"
+        ],
+        "dropped_block_ids": [
+          "c_22"
+        ],
+        "injected_tokens": 234,
+        "placebo_chunk_ids": [
+          "c_39",
+          "c_35",
+          "c_34",
+          "c_24",
+          "c_37",
+          "c_28"
+        ],
+        "placebo_tokens": 234,
+        "placebo_token_delta": 0
+      },
+      "context_tokens_by_condition": {
+        "O0": 3297,
+        "O1": 3079,
+        "O1_Ctrl": 3080,
+        "O2": 3088,
+        "O2_Ctrl": 3090,
+        "O3": 449
+      },
+      "combined_tokens_by_condition": {
+        "O0": 4092,
+        "O1": 3874,
+        "O1_Ctrl": 3875,
+        "O2": 3883,
+        "O2_Ctrl": 3885,
+        "O3": 1244
+      }
+    },
+    {
+      "question_id": "PMID37605193_Q01",
+      "pmid": "37605193",
+      "design_ko": "치과 평행군",
+      "within_person_paired": false,
+      "total_chunks_in_paper": 39,
+      "unselected_chunks_outside_O0": 29,
+      "gold_reported_values_count": 3,
+      "missing_in_O0_values": [
+        "694.6",
+        "705.2"
+      ],
+      "recoverable_in_xml_values": [],
+      "o1_injection": {
+        "injected_chunk_ids": [],
+        "dropped_block_ids": [],
+        "injected_tokens": 0,
+        "placebo_chunk_ids": [],
+        "placebo_tokens": 0,
+        "placebo_token_delta": 0,
+        "target_values_survived": [],
+        "target_values_lost_after_truncation": [],
+        "o1_recovery_complete": true
+      },
+      "o2_injection": {
+        "injected_chunk_ids": [
+          "c_16"
+        ],
+        "dropped_block_ids": [
+          "c_fig_1",
+          "c_37",
+          "c_23",
+          "c_9"
+        ],
+        "injected_tokens": 321,
+        "placebo_chunk_ids": [
+          "c_35",
+          "c_29",
+          "c_31"
+        ],
+        "placebo_tokens": 321,
+        "placebo_token_delta": 0
+      },
+      "context_tokens_by_condition": {
+        "O0": 3298,
+        "O1": 3298,
+        "O1_Ctrl": 3298,
+        "O2": 3228,
+        "O2_Ctrl": 3228,
+        "O3": 338
+      },
+      "combined_tokens_by_condition": {
+        "O0": 4092,
+        "O1": 4092,
+        "O1_Ctrl": 4092,
+        "O2": 4022,
+        "O2_Ctrl": 4022,
+        "O3": 1132
+      }
+    },
+    {
+      "question_id": "PMID37615697_Q01",
+      "pmid": "37615697",
+      "design_ko": "안과 평행군",
+      "within_person_paired": false,
+      "total_chunks_in_paper": 48,
+      "unselected_chunks_outside_O0": 37,
+      "gold_reported_values_count": 2,
+      "missing_in_O0_values": [
+        "184",
+        "204"
+      ],
+      "recoverable_in_xml_values": [
+        "184",
+        "204"
+      ],
+      "o1_injection": {
+        "injected_chunk_ids": [
+          "c_3"
+        ],
+        "dropped_block_ids": [
+          "c_33",
+          "c_17"
+        ],
+        "injected_tokens": 297,
+        "placebo_chunk_ids": [
+          "c_37",
+          "c_43"
+        ],
+        "placebo_tokens": 297,
+        "placebo_token_delta": 0,
+        "target_values_survived": [
+          "184",
+          "204"
+        ],
+        "target_values_lost_after_truncation": [],
+        "o1_recovery_complete": true
+      },
+      "o2_injection": {
+        "injected_chunk_ids": [
+          "c_10"
+        ],
+        "dropped_block_ids": [
+          "c_23"
+        ],
+        "injected_tokens": 383,
+        "placebo_chunk_ids": [
+          "c_37",
+          "c_43",
+          "c_1",
+          "c_40"
+        ],
+        "placebo_tokens": 383,
+        "placebo_token_delta": 0
+      },
+      "context_tokens_by_condition": {
+        "O0": 3239,
+        "O1": 2980,
+        "O1_Ctrl": 2980,
+        "O2": 3102,
+        "O2_Ctrl": 3103,
+        "O3": 255
+      },
+      "combined_tokens_by_condition": {
+        "O0": 4070,
+        "O1": 3811,
+        "O1_Ctrl": 3811,
+        "O2": 3933,
+        "O2_Ctrl": 3934,
+        "O3": 1086
+      }
+    },
+    {
+      "question_id": "PMID38863249_Q01",
+      "pmid": "38863249",
+      "design_ko": "치과 평행군",
+      "within_person_paired": false,
+      "total_chunks_in_paper": 42,
+      "unselected_chunks_outside_O0": 36,
+      "gold_reported_values_count": 6,
+      "missing_in_O0_values": [],
+      "recoverable_in_xml_values": [],
+      "o1_injection": {
+        "injected_chunk_ids": [],
+        "dropped_block_ids": [],
+        "injected_tokens": 0,
+        "placebo_chunk_ids": [],
+        "placebo_tokens": 0,
+        "placebo_token_delta": 0,
+        "target_values_survived": [],
+        "target_values_lost_after_truncation": [],
+        "o1_recovery_complete": true
+      },
+      "o2_injection": {
+        "injected_chunk_ids": [
+          "c_2"
+        ],
+        "dropped_block_ids": [
+          "c_34",
+          "c_14"
+        ],
+        "injected_tokens": 106,
+        "placebo_chunk_ids": [
+          "c_35",
+          "c_40",
+          "c_37"
+        ],
+        "placebo_tokens": 106,
+        "placebo_token_delta": 0
+      },
+      "context_tokens_by_condition": {
+        "O0": 3302,
+        "O1": 3302,
+        "O1_Ctrl": 3302,
+        "O2": 3084,
+        "O2_Ctrl": 3084,
+        "O3": 376
+      },
+      "combined_tokens_by_condition": {
+        "O0": 4092,
+        "O1": 4092,
+        "O1_Ctrl": 4092,
+        "O2": 3874,
+        "O2_Ctrl": 3874,
+        "O3": 1166
+      }
+    },
+    {
+      "question_id": "PMID40212934_Q01",
+      "pmid": "40212934",
+      "design_ko": "안과 양안 비교",
+      "within_person_paired": true,
+      "total_chunks_in_paper": 38,
+      "unselected_chunks_outside_O0": 30,
+      "gold_reported_values_count": 3,
+      "missing_in_O0_values": [],
+      "recoverable_in_xml_values": [],
+      "o1_injection": {
+        "injected_chunk_ids": [],
+        "dropped_block_ids": [],
+        "injected_tokens": 0,
+        "placebo_chunk_ids": [],
+        "placebo_tokens": 0,
+        "placebo_token_delta": 0,
+        "target_values_survived": [],
+        "target_values_lost_after_truncation": [],
+        "o1_recovery_complete": true
+      },
+      "o2_injection": {
+        "injected_chunk_ids": [
+          "c_20"
+        ],
+        "dropped_block_ids": [
+          "c_9",
+          "c_30"
+        ],
+        "injected_tokens": 377,
+        "placebo_chunk_ids": [
+          "c_1",
+          "c_32",
+          "c_26"
+        ],
+        "placebo_tokens": 377,
+        "placebo_token_delta": 0
+      },
+      "context_tokens_by_condition": {
+        "O0": 3278,
+        "O1": 3278,
+        "O1_Ctrl": 3278,
+        "O2": 3259,
+        "O2_Ctrl": 3259,
+        "O3": 649
+      },
+      "combined_tokens_by_condition": {
+        "O0": 4092,
+        "O1": 4092,
+        "O1_Ctrl": 4092,
+        "O2": 4073,
+        "O2_Ctrl": 4073,
+        "O3": 1463
+      }
+    },
+    {
+      "question_id": "PMID41462965_Q01",
+      "pmid": "41462965",
+      "design_ko": "안과 평행군",
+      "within_person_paired": false,
+      "total_chunks_in_paper": 42,
+      "unselected_chunks_outside_O0": 28,
+      "gold_reported_values_count": 3,
+      "missing_in_O0_values": [
+        "17.3",
+        "18.6"
+      ],
+      "recoverable_in_xml_values": [],
+      "o1_injection": {
+        "injected_chunk_ids": [],
+        "dropped_block_ids": [],
+        "injected_tokens": 0,
+        "placebo_chunk_ids": [],
+        "placebo_tokens": 0,
+        "placebo_token_delta": 0,
+        "target_values_survived": [],
+        "target_values_lost_after_truncation": [],
+        "o1_recovery_complete": true
+      },
+      "o2_injection": {
+        "injected_chunk_ids": [
+          "c_17"
+        ],
+        "dropped_block_ids": [
+          "c_fig_1",
+          "c_18",
+          "c_26",
+          "c_28"
+        ],
+        "injected_tokens": 194,
+        "placebo_chunk_ids": [
+          "c_32",
+          "c_34",
+          "c_33"
+        ],
+        "placebo_tokens": 194,
+        "placebo_token_delta": 0
+      },
+      "context_tokens_by_condition": {
+        "O0": 3287,
+        "O1": 3287,
+        "O1_Ctrl": 3287,
+        "O2": 2976,
+        "O2_Ctrl": 2977,
+        "O3": 397
+      },
+      "combined_tokens_by_condition": {
+        "O0": 4095,
+        "O1": 4095,
+        "O1_Ctrl": 4095,
+        "O2": 3784,
+        "O2_Ctrl": 3785,
+        "O3": 1205
+      }
+    },
+    {
+      "question_id": "PMID41585985_Q01",
+      "pmid": "41585985",
+      "design_ko": "치과 분할구강",
+      "within_person_paired": true,
+      "total_chunks_in_paper": 31,
+      "unselected_chunks_outside_O0": 20,
+      "gold_reported_values_count": 1,
+      "missing_in_O0_values": [],
+      "recoverable_in_xml_values": [],
+      "o1_injection": {
+        "injected_chunk_ids": [],
+        "dropped_block_ids": [],
+        "injected_tokens": 0,
+        "placebo_chunk_ids": [],
+        "placebo_tokens": 0,
+        "placebo_token_delta": 0,
+        "target_values_survived": [],
+        "target_values_lost_after_truncation": [],
+        "o1_recovery_complete": true
+      },
+      "o2_injection": {
+        "injected_chunk_ids": [
+          "c_7"
+        ],
+        "dropped_block_ids": [
+          "c_fig_1",
+          "c_17"
+        ],
+        "injected_tokens": 88,
+        "placebo_chunk_ids": [
+          "c_18",
+          "c_1"
+        ],
+        "placebo_tokens": 88,
+        "placebo_token_delta": 0
+      },
+      "context_tokens_by_condition": {
+        "O0": 3302,
+        "O1": 3302,
+        "O1_Ctrl": 3302,
+        "O2": 3216,
+        "O2_Ctrl": 3216,
+        "O3": 361
+      },
+      "combined_tokens_by_condition": {
+        "O0": 4094,
+        "O1": 4094,
+        "O1_Ctrl": 4094,
+        "O2": 4008,
+        "O2_Ctrl": 4008,
+        "O3": 1153
+      }
+    },
+    {
+      "question_id": "PMID42081476_Q01",
+      "pmid": "42081476",
+      "design_ko": "치과 평행군",
+      "within_person_paired": false,
+      "total_chunks_in_paper": 61,
+      "unselected_chunks_outside_O0": 52,
+      "gold_reported_values_count": 5,
+      "missing_in_O0_values": [],
+      "recoverable_in_xml_values": [],
+      "o1_injection": {
+        "injected_chunk_ids": [],
+        "dropped_block_ids": [],
+        "injected_tokens": 0,
+        "placebo_chunk_ids": [],
+        "placebo_tokens": 0,
+        "placebo_token_delta": 0,
+        "target_values_survived": [],
+        "target_values_lost_after_truncation": [],
+        "o1_recovery_complete": true
+      },
+      "o2_injection": {
+        "injected_chunk_ids": [
+          "c_25"
+        ],
+        "dropped_block_ids": [
+          "c_34",
+          "c_17"
+        ],
+        "injected_tokens": 179,
+        "placebo_chunk_ids": [
+          "c_1",
+          "c_55",
+          "c_9",
+          "c_2"
+        ],
+        "placebo_tokens": 179,
+        "placebo_token_delta": 0
+      },
+      "context_tokens_by_condition": {
+        "O0": 3299,
+        "O1": 3299,
+        "O1_Ctrl": 3299,
+        "O2": 3280,
+        "O2_Ctrl": 3280,
+        "O3": 576
+      },
+      "combined_tokens_by_condition": {
+        "O0": 4087,
+        "O1": 4087,
+        "O1_Ctrl": 4087,
+        "O2": 4068,
+        "O2_Ctrl": 4068,
+        "O3": 1364
+      }
+    },
+    {
+      "question_id": "PMID42194693_Q01",
+      "pmid": "42194693",
+      "design_ko": "치과 분할구강",
+      "within_person_paired": true,
+      "total_chunks_in_paper": 47,
+      "unselected_chunks_outside_O0": 38,
+      "gold_reported_values_count": 5,
+      "missing_in_O0_values": [
+        "31"
+      ],
+      "recoverable_in_xml_values": [
+        "31"
+      ],
+      "o1_injection": {
+        "injected_chunk_ids": [
+          "c_18"
+        ],
+        "dropped_block_ids": [
+          "c_1",
+          "c_11",
+          "c_24"
+        ],
+        "injected_tokens": 331,
+        "placebo_chunk_ids": [
+          "c_43",
+          "c_5",
+          "c_34"
+        ],
+        "placebo_tokens": 331,
+        "placebo_token_delta": 0,
+        "target_values_survived": [
+          "31"
+        ],
+        "target_values_lost_after_truncation": [],
+        "o1_recovery_complete": true
+      },
+      "o2_injection": {
+        "injected_chunk_ids": [
+          "c_2"
+        ],
+        "dropped_block_ids": [
+          "c_20"
+        ],
+        "injected_tokens": 362,
+        "placebo_chunk_ids": [
+          "c_1",
+          "c_43",
+          "c_5",
+          "c_34"
+        ],
+        "placebo_tokens": 362,
+        "placebo_token_delta": 0
+      },
+      "context_tokens_by_condition": {
+        "O0": 3300,
+        "O1": 3095,
+        "O1_Ctrl": 3095,
+        "O2": 3150,
+        "O2_Ctrl": 3150,
+        "O3": 518
+      },
+      "combined_tokens_by_condition": {
+        "O0": 4089,
+        "O1": 3884,
+        "O1_Ctrl": 3884,
+        "O2": 3939,
+        "O2_Ctrl": 3939,
+        "O3": 1307
+      }
+    },
+    {
+      "question_id": "PMID42464006_Q01",
+      "pmid": "42464006",
+      "design_ko": "치과 분할구강",
+      "within_person_paired": true,
+      "total_chunks_in_paper": 40,
+      "unselected_chunks_outside_O0": 29,
+      "gold_reported_values_count": 1,
+      "missing_in_O0_values": [],
+      "recoverable_in_xml_values": [],
+      "o1_injection": {
+        "injected_chunk_ids": [],
+        "dropped_block_ids": [],
+        "injected_tokens": 0,
+        "placebo_chunk_ids": [],
+        "placebo_tokens": 0,
+        "placebo_token_delta": 0,
+        "target_values_survived": [],
+        "target_values_lost_after_truncation": [],
+        "o1_recovery_complete": true
+      },
+      "o2_injection": {
+        "injected_chunk_ids": [
+          "c_8"
+        ],
+        "dropped_block_ids": [
+          "c_34",
+          "c_21",
+          "c_23"
+        ],
+        "injected_tokens": 209,
+        "placebo_chunk_ids": [
+          "c_33",
+          "c_31",
+          "c_36",
+          "c_35",
+          "c_27",
+          "c_6"
+        ],
+        "placebo_tokens": 209,
+        "placebo_token_delta": 0
+      },
+      "context_tokens_by_condition": {
+        "O0": 3286,
+        "O1": 3286,
+        "O1_Ctrl": 3286,
+        "O2": 3201,
+        "O2_Ctrl": 3202,
+        "O3": 207
+      },
+      "combined_tokens_by_condition": {
+        "O0": 4087,
+        "O1": 4087,
+        "O1_Ctrl": 4087,
+        "O2": 4002,
+        "O2_Ctrl": 4003,
+        "O3": 1008
+      }
+    }
+  ]
+}

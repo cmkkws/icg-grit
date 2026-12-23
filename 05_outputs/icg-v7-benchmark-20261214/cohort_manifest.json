@@ -1,0 +1,202 @@
+{
+  "schema_version": "icg_v7_benchmark_v2",
+  "source_workbook": {
+    "relpath": "outputs/icg-new140-source-slots-20261203/ICG_Benchmark_v7_Final.xlsx",
+    "sha256": "f31075aae545a262b14dd5f018790ff654e668a2744207c431ec3b07b075d5fc",
+    "blinding_caveat": "All 124 valid papers carry review_mode_label='블라인드 독립검수', but column P ('초안 참고 [자동]') is not hidden in the merged master workbook; true blind provenance requires verifying separate blind-distributed copies."
+  },
+  "source_lock_file": {
+    "relpath": "reproductions/evidence-linker-v1/results/quote-repair-offline-v2/icg-evaluation-candidate-lock.json",
+    "sha256": "762f7559bf90297fa82da032d27fd74d71b9d924ac036db594e741996e9adbe8",
+    "original_locked_candidates": 80
+  },
+  "outputs": {
+    "icg_dev_54": {
+      "relpath": "outputs/icg-v7-benchmark-20261214/icg_dev_54.json",
+      "sha256": "4e1cd7e07a2870429e3ebfe3ff4c5fc43bcc7fdbfa946368cf29342a3d59bd84",
+      "records_sha256": "fb64e4668ddd25b7935a55c0d3fc5ff9115e3549cc25f79ca5bd0e2de30cc65b"
+    },
+    "icg_locked_70": {
+      "relpath": "outputs/icg-v7-benchmark-20261214/icg_locked_70.json",
+      "sha256": "395ee5dd20bae7ff8706f549d7da7ef0673fc20a4519ac7292b443a43e098be7",
+      "records_sha256": "aa4e491bac9c6f38564632a2622f12aa0c73884f788b028a21dde9ba8e3a0b03"
+    },
+    "icg_excluded_16": {
+      "relpath": "outputs/icg-v7-benchmark-20261214/icg_excluded_16.json",
+      "sha256": "028dd8ba4cc3e9a3890d3bab5576f40fa739b5ce626ffae3fe5bf41106b6477e"
+    }
+  },
+  "anti_leakage_audit": {
+    "dev54_vs_locked70_pmid_overlap": 0,
+    "dev54_vs_locked70_pmcid_overlap": 0,
+    "locked70_vs_yun699_pmcid_overlap": 0,
+    "dev54_vs_yun699_pmcid_overlap": 0,
+    "locked70_vs_parsed_dev93_pmid_overlap": 0,
+    "dev54_vs_parsed_dev93_pmid_overlap": 23,
+    "detected_shared_trial_registrations_across_all_124": 0,
+    "shared_trial_registrations_across_all_124": 0,
+    "trial_reg_scope_note": "Scanned main XML excluding <ref-list>/<back>; papers without detected registration IDs are disclosed below and remain partially unverified at trial-registry level.",
+    "trial_reg_unreported_papers_disclosed": {
+      "dev_54": 25,
+      "locked_70": 26
+    }
+  },
+  "cohorts": {
+    "dev_54": {
+      "papers": 54,
+      "questions": 54,
+      "slots": 306,
+      "v1_compatible_questions": 42,
+      "design_counts": {
+        "치과 분할구강": 24,
+        "치과 평행군": 4,
+        "안과 양안 비교": 23,
+        "안과 평행군": 3
+      },
+      "within_person_paired_counts": {
+        "True": 47,
+        "False": 7
+      },
+      "statistic_counts": {
+        "mean": 94,
+        "standard_error": 8,
+        "analysis_denominator": 108,
+        "standard_deviation": 82,
+        "events": 12,
+        "proportion_percent": 2
+      },
+      "value_status_counts": {
+        "not_reported": 34,
+        "reported": 262,
+        "not_applicable": 4,
+        "indeterminate": 6
+      },
+      "aggregation_unit_counts": {
+        "patient": 58,
+        "site": 106,
+        "quadrant": 12,
+        "other": 10,
+        "tooth": 6,
+        "eye": 114
+      },
+      "measurement_unit_status_counts": {
+        "reported": 45,
+        "not_reported": 3,
+        "not_applicable": 6
+      },
+      "review_mode_label_counts": {
+        "블라인드 독립검수": 54
+      },
+      "trial_registration_present": 29,
+      "trial_registration_absent": 25,
+      "figure_only_slots": 4,
+      "figure_present_slots": 44
+    },
+    "locked_70": {
+      "papers": 70,
+      "questions": 70,
+      "slots": 426,
+      "v1_compatible_questions": 63,
+      "design_counts": {
+        "치과 분할구강": 31,
+        "치과 평행군": 9,
+        "안과 양안 비교": 20,
+        "안과 평행군": 10
+      },
+      "within_person_paired_counts": {
+        "True": 51,
+        "False": 19
+      },
+      "statistic_counts": {
+        "mean": 128,
+        "standard_deviation": 120,
+        "analysis_denominator": 140,
+        "median": 10,
+        "iqr_lower": 10,
+        "iqr_upper": 10,
+        "standard_error": 6,
+        "events": 2
+      },
+      "value_status_counts": {
+        "reported": 368,
+        "not_reported": 46,
+        "not_applicable": 8,
+        "indeterminate": 4
+      },
+      "aggregation_unit_counts": {
+        "site": 106,
+        "tooth": 86,
+        "patient": 112,
+        "eye": 116,
+        "other": 6
+      },
+      "measurement_unit_status_counts": {
+        "reported": 58,
+        "not_reported": 11,
+        "not_applicable": 1
+      },
+      "review_mode_label_counts": {
+        "블라인드 독립검수": 70
+      },
+      "trial_registration_present": 44,
+      "trial_registration_absent": 26,
+      "figure_only_slots": 0,
+      "figure_present_slots": 73
+    },
+    "excluded_16": {
+      "total": 16,
+      "by_origin_and_type": {
+        "dev_60_candidate:zero_slot_ineligible": 4,
+        "locked_80_candidate:zero_slot_ineligible": 4,
+        "dev_60_candidate:review_excluded_hold": 2,
+        "locked_80_candidate:review_excluded_hold": 6
+      }
+    }
+  },
+  "hygiene_warnings": [
+    {
+      "cohort": "locked_70",
+      "value_id": "PMID39143632_Q01_V01",
+      "warning": "non_reported_has_nonzero_source_flag",
+      "value_status": "not_applicable",
+      "flags": {
+        "text": 1,
+        "table": 0,
+        "figure": 0
+      }
+    },
+    {
+      "cohort": "locked_70",
+      "value_id": "PMID39143632_Q01_V02",
+      "warning": "non_reported_has_nonzero_source_flag",
+      "value_status": "not_applicable",
+      "flags": {
+        "text": 1,
+        "table": 0,
+        "figure": 0
+      }
+    },
+    {
+      "cohort": "locked_70",
+      "value_id": "PMID39143632_Q01_V04",
+      "warning": "non_reported_has_nonzero_source_flag",
+      "value_status": "not_applicable",
+      "flags": {
+        "text": 1,
+        "table": 0,
+        "figure": 0
+      }
+    },
+    {
+      "cohort": "locked_70",
+      "value_id": "PMID39143632_Q01_V05",
+      "warning": "non_reported_has_nonzero_source_flag",
+      "value_status": "not_applicable",
+      "flags": {
+        "text": 1,
+        "table": 0,
+        "figure": 0
+      }
+    }
+  ]
+}

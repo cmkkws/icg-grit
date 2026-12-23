@@ -1,0 +1,243 @@
+{
+  "n": 66,
+  "dry_run": false,
+  "scores": {
+    "official_em": {
+      "correct": 24,
+      "n": 66,
+      "rate": 0.363636
+    },
+    "direct_em": {
+      "correct": 25,
+      "n": 66,
+      "rate": 0.378788
+    }
+  },
+  "context_changes": {},
+  "cost": {
+    "required_input_tokens": {
+      "n": 66,
+      "mean": 5167.758,
+      "median": 4806.0,
+      "p90": 8147,
+      "max": 15831
+    },
+    "sent_input_tokens": {
+      "n": 66,
+      "mean": 5167.758,
+      "median": 4806.0,
+      "p90": 8147,
+      "max": 15831
+    },
+    "standalone_input_tokens": {
+      "n": 66,
+      "mean": 5167.758,
+      "median": 4806.0,
+      "p90": 8147,
+      "max": 15831
+    },
+    "sent_output_tokens": {
+      "n": 66,
+      "mean": 1729.621,
+      "median": 1414.0,
+      "p90": 3028,
+      "max": 4722
+    },
+    "secondary_input_tokens": {
+      "n": 66,
+      "mean": 494.864,
+      "median": 0.0,
+      "p90": 1410,
+      "max": 7810
+    },
+    "secondary_output_tokens": {
+      "n": 66,
+      "mean": 169.818,
+      "median": 0.0,
+      "p90": 915,
+      "max": 2406
+    },
+    "elapsed_per_question": {
+      "n": 66,
+      "mean": 17.127,
+      "median": 14.2345,
+      "p90": 28.547,
+      "max": 45.548
+    },
+    "standalone_elapsed_sec": {
+      "n": 66,
+      "mean": 17.127,
+      "median": 14.2345,
+      "p90": 28.547,
+      "max": 45.548
+    },
+    "actual_calls": {
+      "n": 66,
+      "mean": 1.121,
+      "median": 1.0,
+      "p90": 2,
+      "max": 2
+    },
+    "answer_tokens": {
+      "n": 66,
+      "mean": 353.303,
+      "median": 316.0,
+      "p90": 561,
+      "max": 811
+    },
+    "elapsed_per_call": {
+      "n": 74,
+      "mean": 15.275,
+      "median": 13.2735,
+      "p90": 24.469,
+      "max": 37.375
+    },
+    "actual_call_count": 74,
+    "rules": {
+      "triggered": {
+        "ambiguous_table_xref": 5,
+        "binary_null_recheck": 3
+      },
+      "decisions": {
+        "rejected_no_valid_patch": 7,
+        "admitted": 1
+      },
+      "quote_repairs": 0
+    },
+    "rule_requests": {
+      "ambiguous_table_xref": 5,
+      "binary_null_recheck": 3
+    }
+  },
+  "table_tokens": {
+    "n": 182,
+    "mean": 982.352,
+    "median": 850.0,
+    "p90": 1982,
+    "max": 5184
+  },
+  "table_tokens_per_question": {
+    "n": 66,
+    "mean": 2708.909,
+    "median": 2253.5,
+    "p90": 5970,
+    "max": 6505
+  },
+  "table_l4_ratio_pct": 21.135,
+  "table_saving_pct": 78.865,
+  "input_tokens": {
+    "n": 66,
+    "mean": 4672.894,
+    "median": 4251.0,
+    "p90": 8021,
+    "max": 8180
+  },
+  "total_input_tokens": {
+    "n": 66,
+    "mean": 5167.758,
+    "median": 4806.0,
+    "p90": 8147,
+    "max": 15831
+  },
+  "output_tokens": {
+    "n": 66,
+    "mean": 1729.621,
+    "median": 1414.0,
+    "p90": 3028,
+    "max": 4722
+  },
+  "reasoning_tokens": {
+    "n": 66,
+    "mean": 1376.318,
+    "median": 1058.5,
+    "p90": 2704,
+    "max": 4094
+  },
+  "elapsed_sec": {
+    "n": 66,
+    "mean": 17.127,
+    "median": 14.2345,
+    "p90": 28.547,
+    "max": 45.548
+  },
+  "overflow": 0,
+  "overflow_calls": 0,
+  "secondary_failures": 0,
+  "input_missing": 0,
+  "failures": 1,
+  "truncated": 1,
+  "truncated_calls": 1,
+  "failed_calls": 1,
+  "status_counts": {
+    "ok": 65,
+    "truncated": 1
+  },
+  "paired": {
+    "official_em": {
+      "gains": 8,
+      "losses": 16,
+      "gain_ids": [
+        "C_575",
+        "B_384",
+        "C_100",
+        "C_116",
+        "C_106",
+        "B_266",
+        "B_137",
+        "B_139"
+      ],
+      "loss_ids": [
+        "C_71",
+        "C_693",
+        "C_549",
+        "B_250",
+        "C_550",
+        "C_9",
+        "B_124",
+        "B_166",
+        "B_691",
+        "B_258",
+        "C_149",
+        "C_401",
+        "B_641",
+        "C_267",
+        "B_64",
+        "B_358"
+      ]
+    },
+    "direct_em": {
+      "gains": 9,
+      "losses": 17,
+      "gain_ids": [
+        "C_575",
+        "B_384",
+        "C_100",
+        "C_116",
+        "C_106",
+        "B_266",
+        "B_137",
+        "B_139",
+        "C_296"
+      ],
+      "loss_ids": [
+        "C_71",
+        "C_693",
+        "C_549",
+        "B_250",
+        "C_550",
+        "C_9",
+        "B_124",
+        "B_166",
+        "B_691",
+        "B_258",
+        "C_239",
+        "C_149",
+        "C_401",
+        "B_641",
+        "C_267",
+        "B_64",
+        "B_358"
+      ]
+    }
+  }
+}

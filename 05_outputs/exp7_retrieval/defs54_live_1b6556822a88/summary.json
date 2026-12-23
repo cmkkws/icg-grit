@@ -1,0 +1,146 @@
+{
+  "dry": false,
+  "complete": true,
+  "n": 54,
+  "comparisons": {
+    "5_first_pass": {
+      "n": 54,
+      "failed": 0,
+      "unit": [
+        42,
+        43
+      ],
+      "unit_gains_losses": [
+        3,
+        2
+      ],
+      "strict_em": [
+        30,
+        31
+      ],
+      "strict_em_gains_losses": [
+        3,
+        2
+      ],
+      "numeric_correct": [
+        40,
+        40
+      ],
+      "numeric_correct_gains_losses": [
+        1,
+        1
+      ],
+      "practical_em": [
+        33,
+        33
+      ],
+      "practical_em_gains_losses": [
+        3,
+        3
+      ],
+      "common_caer": [
+        9,
+        9,
+        39
+      ],
+      "caer_counts": [
+        10,
+        9
+      ]
+    },
+    "5_bundle": {
+      "n": 54,
+      "failed": 0,
+      "unit": [
+        43,
+        44
+      ],
+      "unit_gains_losses": [
+        3,
+        2
+      ],
+      "strict_em": [
+        30,
+        30
+      ],
+      "strict_em_gains_losses": [
+        2,
+        2
+      ],
+      "numeric_correct": [
+        39,
+        40
+      ],
+      "numeric_correct_gains_losses": [
+        1,
+        0
+      ],
+      "practical_em": [
+        34,
+        35
+      ],
+      "practical_em_gains_losses": [
+        3,
+        2
+      ],
+      "common_caer": [
+        9,
+        10,
+        39
+      ],
+      "caer_counts": [
+        9,
+        10
+      ]
+    },
+    "rules": {
+      "n": 54,
+      "failed": 0,
+      "unit": [
+        43,
+        44
+      ],
+      "unit_gains_losses": [
+        1,
+        0
+      ],
+      "strict_em": [
+        31,
+        30
+      ],
+      "strict_em_gains_losses": [
+        0,
+        1
+      ],
+      "numeric_correct": [
+        40,
+        40
+      ],
+      "numeric_correct_gains_losses": [
+        1,
+        1
+      ],
+      "practical_em": [
+        33,
+        35
+      ],
+      "practical_em_gains_losses": [
+        2,
+        0
+      ],
+      "common_caer": [
+        9,
+        9,
+        39
+      ]
+    }
+  },
+  "fresh": 55,
+  "reused": 18,
+  "triggers": 21,
+  "fresh_seconds": 2667.628,
+  "statuses": {
+    "ok": 73,
+    "overflow": 2
+  }
+}

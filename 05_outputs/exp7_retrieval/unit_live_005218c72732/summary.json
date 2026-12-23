@@ -1,0 +1,137 @@
+{
+  "complete": true,
+  "dry": false,
+  "expanded": [
+    "D",
+    "C",
+    "B"
+  ],
+  "results": {
+    "D": {
+      "n": 12,
+      "failed": 0,
+      "additional_calls": 12,
+      "unit": [
+        10,
+        11
+      ],
+      "unit_gains_losses": [
+        1,
+        0
+      ],
+      "strict_em": [
+        6,
+        7
+      ],
+      "strict_em_gains_losses": [
+        1,
+        0
+      ],
+      "numeric_correct": [
+        10,
+        10
+      ],
+      "numeric_correct_gains_losses": [
+        0,
+        0
+      ],
+      "practical_em": [
+        8,
+        9
+      ],
+      "practical_em_gains_losses": [
+        1,
+        0
+      ],
+      "common_caer": [
+        4,
+        3,
+        10
+      ]
+    },
+    "C": {
+      "n": 12,
+      "failed": 0,
+      "additional_calls": 12,
+      "unit": [
+        10,
+        12
+      ],
+      "unit_gains_losses": [
+        2,
+        0
+      ],
+      "strict_em": [
+        6,
+        7
+      ],
+      "strict_em_gains_losses": [
+        2,
+        1
+      ],
+      "numeric_correct": [
+        10,
+        9
+      ],
+      "numeric_correct_gains_losses": [
+        0,
+        1
+      ],
+      "practical_em": [
+        8,
+        9
+      ],
+      "practical_em_gains_losses": [
+        2,
+        1
+      ],
+      "common_caer": [
+        3,
+        2,
+        9
+      ]
+    },
+    "B": {
+      "n": 12,
+      "failed": 0,
+      "additional_calls": 12,
+      "unit": [
+        10,
+        11
+      ],
+      "unit_gains_losses": [
+        1,
+        0
+      ],
+      "strict_em": [
+        6,
+        7
+      ],
+      "strict_em_gains_losses": [
+        1,
+        0
+      ],
+      "numeric_correct": [
+        10,
+        10
+      ],
+      "numeric_correct_gains_losses": [
+        0,
+        0
+      ],
+      "practical_em": [
+        8,
+        9
+      ],
+      "practical_em_gains_losses": [
+        1,
+        0
+      ],
+      "common_caer": [
+        4,
+        3,
+        10
+      ]
+    }
+  }
+}

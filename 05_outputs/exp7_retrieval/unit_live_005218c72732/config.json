@@ -1,0 +1,45 @@
+{
+  "baseline": "C:\\Users\\cmkkws\\Desktop\\DL_Visualizing\\research\\icg-clinical-numeric-attribution\\05_outputs\\exp_plan_v8\\live_20261219T203921_24e69638a5\\4_low\\predictions.jsonl",
+  "baseline_sha": "be49b1871056816d11470fa42e8d12a6fdcd69e1d4daf3efbfbaa91eac354b10",
+  "code_sha": "96e536fcb0f126d2776cd18d4bfce4df865d36f2c44944a6289662fa916863ac",
+  "screen": [
+    "PMID42464006_Q01",
+    "PMID27418806_Q01",
+    "PMID41555111_Q01",
+    "PMID42646217_Q01"
+  ],
+  "remaining": [
+    "PMID22815640_Q01",
+    "PMID42591458_Q01",
+    "PMID42081476_Q01",
+    "PMID25135812_Q01",
+    "PMID28815191_Q01",
+    "PMID16780595_Q01",
+    "PMID37605193_Q01",
+    "PMID37602610_Q01"
+  ],
+  "gate": "unit net gain, Strict not down, no failures; remaining eight are retention checks",
+  "definitions": "Aggregation codebook for the reported outcome: patient = a person or a patient-level summary including an average within each patient; eye = an individual study eye; tooth = a natural tooth; site = an implant, periodontal pocket, socket, eyelid or other anatomical site; quadrant = a dental quadrant; other = a restoration, procedure, trainee or another known entity outside these classes. Use unknown if unclear.",
+  "steps": "For each arm, first locate the target outcome and timepoint. Check the table headings, notes and methods to identify what one analyzed observation represents. Distinguish allocation from analysis and patient-level averaging from adjustment for clustering. Check the entity against the denominator. Never infer it solely from a treatment name or a matching number.",
+  "spec": {
+    "stage": 4,
+    "name": "unit_pilot",
+    "fmt": "L2-L3",
+    "ranker": "R3",
+    "budget": 8192,
+    "effort": "low",
+    "bundle": false
+  },
+  "frozen_evidence": true,
+  "additional_instruction_tokens_outside_retrieval_budget": true,
+  "labels": [
+    "patient",
+    "eye",
+    "tooth",
+    "site",
+    "quadrant",
+    "other",
+    "unknown"
+  ],
+  "dry": false
+}

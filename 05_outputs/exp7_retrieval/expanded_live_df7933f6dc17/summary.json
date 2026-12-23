@@ -1,0 +1,52 @@
+{
+  "complete": true,
+  "dry": false,
+  "new": {
+    "n": 8,
+    "gains": 0,
+    "losses": 1,
+    "calls": 8,
+    "failures": 0,
+    "missing_leaders": 0,
+    "strict_em": [
+      4,
+      3
+    ],
+    "numeric_correct": [
+      8,
+      7
+    ],
+    "practical_em": [
+      6,
+      5
+    ],
+    "input_tokens": [
+      63601,
+      58656
+    ]
+  },
+  "diagnostic": {
+    "n": 4,
+    "gains": 0,
+    "losses": 0,
+    "calls": 4,
+    "failures": 0,
+    "missing_leaders": 0,
+    "strict_em": [
+      2,
+      2
+    ],
+    "numeric_correct": [
+      2,
+      2
+    ],
+    "practical_em": [
+      2,
+      2
+    ],
+    "input_tokens": [
+      30898,
+      31252
+    ]
+  }
+}

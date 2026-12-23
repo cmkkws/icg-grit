@@ -1,0 +1,55 @@
+﻿seq,pmid,question_id,status,source,dev44,dev35,pending_fields,gold_changed,expert_confirmed
+1,33169543,PMID33169543_Q01,보류,https://pmc.ncbi.nlm.nih.gov/articles/PMC8019762/,0,0,2,no,no
+2,26903314,PMID26903314_Q01,보류,https://pmc.ncbi.nlm.nih.gov/articles/PMC4763235/,0,0,2,no,no
+3,31531367,PMID31531367_Q01,재심 미대상,https://pmc.ncbi.nlm.nih.gov/articles/PMC6720364/,1,1,0,no,no
+4,42194693,PMID42194693_Q01,유지,https://pmc.ncbi.nlm.nih.gov/articles/PMC13207596/,1,1,0,no,no
+5,41585985,PMID41585985_Q01,수정 제안,https://pmc.ncbi.nlm.nih.gov/articles/PMC12829645/,1,0,0,no,no
+6,42591458,PMID42591458_Q01,재심 미대상,https://pmc.ncbi.nlm.nih.gov/articles/PMC13461904/,1,1,0,no,no
+7,43017259,PMID43017259_Q01,재심 미대상,https://pmc.ncbi.nlm.nih.gov/articles/PMC13754054/,1,1,0,no,no
+8,42646217,PMID42646217_Q01,재심 미대상,https://pmc.ncbi.nlm.nih.gov/articles/PMC13514117/,1,1,0,no,no
+9,29390529,PMID29390529_Q01,보류,https://pmc.ncbi.nlm.nih.gov/articles/PMC5758231/,0,0,4,no,no
+10,36339386,PMID36339386_Q01,재심 미대상,https://pmc.ncbi.nlm.nih.gov/articles/PMC9626786/,1,1,0,no,no
+11,27994310,PMID27994310_Q01,유지,https://pmc.ncbi.nlm.nih.gov/articles/PMC5146764/,1,1,0,no,no
+12,26941513,PMID26941513_Q01,보류,https://pmc.ncbi.nlm.nih.gov/articles/PMC4753707/,0,0,2,no,no
+13,38863249,PMID38863249_Q01,보류,https://pmc.ncbi.nlm.nih.gov/articles/PMC11717969/,0,0,4,no,no
+14,42464006,PMID42464006_Q01,유지,https://pmc.ncbi.nlm.nih.gov/articles/PMC13752649/,1,1,0,no,no
+15,32545223,PMID32545223_Q01,유지,https://pmc.ncbi.nlm.nih.gov/articles/PMC7312923/,1,1,1,no,no
+16,30692744,PMID30692744_Q01,보류,https://pmc.ncbi.nlm.nih.gov/articles/PMC6334552/,0,0,2,no,no
+17,38812655,PMID38812655_Q01,보류,https://pmc.ncbi.nlm.nih.gov/articles/PMC11031176/,0,0,4,no,no
+18,30962853,PMID30962853_Q01,유지,https://pmc.ncbi.nlm.nih.gov/articles/PMC6447333/,1,1,2,no,no
+19,25475143,PMID25475143_Q01,재심 미대상,https://pmc.ncbi.nlm.nih.gov/articles/PMC4266965/,1,1,0,no,no
+20,32040462,PMID32040462_Q01,재심 미대상,https://pmc.ncbi.nlm.nih.gov/articles/PMC7103456/,1,1,0,no,no
+21,30131624,PMID30131624_Q01,유지,https://pmc.ncbi.nlm.nih.gov/articles/PMC6077968/,1,1,0,no,no
+22,32342053,PMID32342053_Q01,재심 미대상,https://pmc.ncbi.nlm.nih.gov/articles/PMC7181350/,1,1,0,no,no
+23,41555111,PMID41555111_Q01,유지,https://pmc.ncbi.nlm.nih.gov/articles/PMC12816496/,1,1,0,no,no
+24,32994868,PMID32994868_Q01,유지,https://pmc.ncbi.nlm.nih.gov/articles/PMC7511046/,1,1,0,no,no
+25,29657529,PMID29657529_Q01,유지,https://pmc.ncbi.nlm.nih.gov/articles/PMC5883481/,1,1,0,no,no
+26,31849400,PMID31849400_Q01,보류,https://pmc.ncbi.nlm.nih.gov/articles/PMC6906898/,0,0,2,no,no
+27,42081476,PMID42081476_Q01,유지,https://pmc.ncbi.nlm.nih.gov/articles/PMC13138670/,1,1,0,no,no
+28,37605193,PMID37605193_Q01,재심 미대상,https://pmc.ncbi.nlm.nih.gov/articles/PMC10440880/,1,1,0,no,no
+29,28815191,PMID28815191_Q01,유지,https://pmc.ncbi.nlm.nih.gov/articles/PMC5554973/,1,1,0,no,no
+30,26869754,PMID26869754_Q01,유지,https://pmc.ncbi.nlm.nih.gov/articles/PMC4734818/,1,1,0,no,no
+31,42412283,PMID42412283_Q01,수정 제안,https://pmc.ncbi.nlm.nih.gov/articles/PMC13342401/,1,0,0,no,no
+32,32764861,PMID32764861_Q01,재심 미대상,https://pmc.ncbi.nlm.nih.gov/articles/PMC7360419/,1,1,0,no,no
+33,37602610,PMID37602610_Q01,재심 미대상,https://pmc.ncbi.nlm.nih.gov/articles/PMC10565913/,1,1,0,no,no
+34,27486301,PMID27486301_Q01,유지,https://pmc.ncbi.nlm.nih.gov/articles/PMC4957678/,1,1,0,no,no
+35,40212934,PMID40212934_Q01,수정 제안,https://pmc.ncbi.nlm.nih.gov/articles/PMC11985041/,1,0,0,no,no
+36,27239584,PMID27239584_Q01,보류,https://pmc.ncbi.nlm.nih.gov/articles/PMC4881241/,0,0,7,no,no
+37,24212838,PMID24212838_Q01,수정 제안,https://pmc.ncbi.nlm.nih.gov/articles/PMC3798551/,1,0,3,no,no
+38,37615697,PMID37615697_Q01,수정 제안,https://pmc.ncbi.nlm.nih.gov/articles/PMC10806046/,1,0,0,no,no
+39,27418806,PMID27418806_Q01,재심 미대상,https://pmc.ncbi.nlm.nih.gov/articles/PMC4935006/,1,1,0,no,no
+40,35468752,PMID35468752_Q01,재심 미대상,https://pmc.ncbi.nlm.nih.gov/articles/PMC9040263/,1,1,0,no,no
+41,25276652,PMID25276652_Q01,재심 미대상,https://pmc.ncbi.nlm.nih.gov/articles/PMC4179364/,1,1,0,no,no
+42,16780595,PMID16780595_Q01,유지,https://pmc.ncbi.nlm.nih.gov/articles/PMC1550259/,1,1,1,no,no
+43,37882099,PMID37882099_Q01,재심 미대상,https://pmc.ncbi.nlm.nih.gov/articles/PMC10878460/,1,1,0,no,no
+44,41362233,PMID41362233_Q01,수정 제안,https://pmc.ncbi.nlm.nih.gov/articles/PMC13099189/,1,0,0,no,no
+45,41334295,PMID41334295_Q01,수정 제안,https://pmc.ncbi.nlm.nih.gov/articles/PMC12668648/,1,0,4,no,no
+46,25999691,PMID25999691_Q01,수정 제안,https://pmc.ncbi.nlm.nih.gov/articles/PMC4435077/,1,0,0,no,no
+47,22815640,PMID22815640_Q01,유지,https://pmc.ncbi.nlm.nih.gov/articles/PMC3399388/,1,1,0,no,no
+48,28299001,PMID28299001_Q01,재심 미대상,https://pmc.ncbi.nlm.nih.gov/articles/PMC5340049/,1,1,0,no,no
+49,33262569,PMID33262569_Q01,재심 미대상,https://pmc.ncbi.nlm.nih.gov/articles/PMC7700000/,1,1,0,no,no
+50,42718940,PMID42718940_Q01,수정 제안,https://pmc.ncbi.nlm.nih.gov/articles/PMC13553563/,1,0,0,no,no
+51,27239583,PMID27239583_Q01,보류,https://pmc.ncbi.nlm.nih.gov/articles/PMC4881233/,0,0,3,no,no
+52,25135812,PMID25135812_Q01,재심 미대상,https://pmc.ncbi.nlm.nih.gov/articles/PMC4108141/,1,1,0,no,no
+53,25630007,PMID25630007_Q01,재심 미대상,https://pmc.ncbi.nlm.nih.gov/articles/PMC4362180/,1,1,0,no,no
+54,41462965,PMID41462965_Q01,유지,https://pmc.ncbi.nlm.nih.gov/articles/PMC12730815/,1,1,0,no,no

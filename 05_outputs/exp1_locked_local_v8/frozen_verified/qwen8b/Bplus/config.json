@@ -1,0 +1,141 @@
+{
+  "source": "B",
+  "policy": {
+    "mode": "E2",
+    "family": "qwen",
+    "scope": "quotes",
+    "threshold": 0.7,
+    "margin": 0.1,
+    "veto": 0.8,
+    "implant": "site",
+    "rules": {
+      "sources": {
+        "P": {
+          "url": "https://doi.org/10.1136/bmj.j2835",
+          "location": "Checklist 6a, 16",
+          "excerpt": "Outcomes should be clearly defined as per site or per person"
+        },
+        "C": {
+          "url": "https://training.cochrane.org/handbook/current/chapter-23",
+          "location": "23.1.1, 23.2.1",
+          "excerpt": "both eyes or to several teeth"
+        },
+        "L": {
+          "url": "https://doi.org/10.1002/sim.3634",
+          "location": "pp. 3470–3472",
+          "excerpt": "quadrants or sextants"
+        },
+        "A": {
+          "url": "https://doi.org/10.1111/opo.12009",
+          "location": "pp. 9–10, Table 3"
+        },
+        "I": {
+          "path": "01_plans/03_집계단위_국제표준_기준.md",
+          "location": "§2, ICG operational mapping"
+        }
+      },
+      "kind": "ICG authored hypotheses, not verbatim source quotations",
+      "implant": "site",
+      "rules": [
+        {
+          "subtype": "participant",
+          "unit": "patient",
+          "basis": "PC",
+          "hypothesis": "The reported outcome uses one observation per participant."
+        },
+        {
+          "subtype": "person_mean",
+          "unit": "patient",
+          "basis": "PCA",
+          "hypothesis": "Measurements were averaged within each patient before group analysis."
+        },
+        {
+          "subtype": "study_eye",
+          "unit": "patient",
+          "basis": "AI",
+          "hypothesis": "In a parallel trial one study eye was selected per participant."
+        },
+        {
+          "subtype": "eye",
+          "unit": "eye",
+          "basis": "PCA",
+          "hypothesis": "Each individual eye contributes one observation to this outcome."
+        },
+        {
+          "subtype": "paired_eyes",
+          "unit": "eye",
+          "basis": "PA",
+          "hypothesis": "Each participant contributes one eye to each treatment arm for this analysis."
+        },
+        {
+          "subtype": "natural_tooth",
+          "unit": "tooth",
+          "basis": "CLI",
+          "hypothesis": "The denominator counts individual natural teeth evaluated for this outcome."
+        },
+        {
+          "subtype": "implant",
+          "unit": "site",
+          "basis": "I",
+          "hypothesis": "The outcome was calculated separately per dental implant."
+        },
+        {
+          "subtype": "periodontal",
+          "unit": "site",
+          "basis": "LI",
+          "hypothesis": "Each periodontal pocket or probing site was counted separately."
+        },
+        {
+          "subtype": "peri_implant",
+          "unit": "site",
+          "basis": "I",
+          "hypothesis": "Individual measurement sites around each implant were counted separately."
+        },
+        {
+          "subtype": "socket",
+          "unit": "site",
+          "basis": "I",
+          "hypothesis": "Healing was evaluated separately for each extraction socket."
+        },
+        {
+          "subtype": "eyelid",
+          "unit": "site",
+          "basis": "I",
+          "hypothesis": "The denominator counts individual eyelids evaluated for this outcome."
+        },
+        {
+          "subtype": "body_site",
+          "unit": "site",
+          "basis": "PI",
+          "hypothesis": "The reported number counts individual anatomical sites or lesions."
+        },
+        {
+          "subtype": "quadrant",
+          "unit": "quadrant",
+          "basis": "LI",
+          "hypothesis": "A single summary outcome was calculated per dental quadrant."
+        },
+        {
+          "subtype": "restoration",
+          "unit": "other",
+          "basis": "I",
+          "hypothesis": "Each dental restoration was evaluated as a separate observation."
+        },
+        {
+          "subtype": "procedure",
+          "unit": "other",
+          "basis": "I",
+          "hypothesis": "Each operation contributes a separate surgical duration measurement."
+        },
+        {
+          "subtype": "trainee",
+          "unit": "other",
+          "basis": "I",
+          "hypothesis": "The denominator counts the trainees assessed individually."
+        }
+      ]
+    },
+    "nli": "fa2804872c3b4bd748f38c0185cc85775361e735"
+  },
+  "allow_sd_derivation": false
+}

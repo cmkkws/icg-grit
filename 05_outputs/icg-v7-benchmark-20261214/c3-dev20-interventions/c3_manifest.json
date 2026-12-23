@@ -1,0 +1,1023 @@
+{
+  "schema_version": "c3_interventions_v2",
+  "source_split": "icg_dev_54.json",
+  "cohort": "dev_54",
+  "tokenizer_backend": "tiktoken:cl100k_base",
+  "total_budget": 4096,
+  "methodology_note": "C3_AttrAblate and C3_PlaceboAblate are verbatim source ablations preserving numeric-value blocks. C3_RoleComp_* and C3_TrueConflict_* are controlled synthetic diagnostic probes (Table-vs-Text conflict without answer-signalling language) evaluated separately from verbatim source performance.",
+  "summary": {
+    "questions": 20,
+    "question_ids": [
+      "PMID16780595_Q01",
+      "PMID22815640_Q01",
+      "PMID24212838_Q01",
+      "PMID25135812_Q01",
+      "PMID25276652_Q01",
+      "PMID25475143_Q01",
+      "PMID25630007_Q01",
+      "PMID25999691_Q01",
+      "PMID26903314_Q01",
+      "PMID26941513_Q01",
+      "PMID27239583_Q01",
+      "PMID27994310_Q01",
+      "PMID29657529_Q01",
+      "PMID30131624_Q01",
+      "PMID30692744_Q01",
+      "PMID37605193_Q01",
+      "PMID37615697_Q01",
+      "PMID38863249_Q01",
+      "PMID41462965_Q01",
+      "PMID42081476_Q01"
+    ],
+    "design_counts": {
+      "안과 양안 비교": 7,
+      "안과 평행군": 3,
+      "치과 분할구강": 6,
+      "치과 평행군": 4
+    },
+    "attr_ablate_eligible": 20,
+    "attr_ablate_no_alt_cue_count": 3,
+    "role_competition_eligible": 20,
+    "true_conflict_eligible": 19,
+    "max_combined_tokens_by_condition": {
+      "C3_AttrAblate": 3996,
+      "C3_PlaceboAblate": 3982,
+      "C3_RoleComp_AllocFirst": 4086,
+      "C3_RoleComp_AnalFirst": 4086,
+      "C3_TrueConflict_OrigFirst": 4083,
+      "C3_TrueConflict_ConfFirst": 4083
+    }
+  },
+  "questions": [
+    {
+      "question_id": "PMID16780595_Q01",
+      "pmid": "16780595",
+      "design_ko": "안과 양안 비교",
+      "within_person_paired": true,
+      "attr_ablation": {
+        "construction_type": "verbatim_source_ablation",
+        "eligible": true,
+        "removed_block_id": "c_2",
+        "removed_tokens": 187,
+        "placebo_removed_block_id": "c_11",
+        "placebo_removed_tokens": 199,
+        "token_delta": 12,
+        "gold_values_preserved_attr": true,
+        "gold_values_preserved_placebo": true,
+        "has_alternate_attr_cue_remaining": true
+      },
+      "role_competition": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe",
+        "arm_1_alloc": 114,
+        "arm_1_analyzed": 99,
+        "arm_2_alloc": 114,
+        "arm_2_analyzed": 99,
+        "o0_already_contains_analyzed_n": true
+      },
+      "true_conflict": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe_table_vs_text",
+        "target_statistic": "mean",
+        "orig_values": [
+          "0.259",
+          "0.135"
+        ],
+        "conflict_values": [
+          "1.759",
+          "1.635"
+        ],
+        "o0_contains_orig_values": true
+      },
+      "combined_tokens_by_condition": {
+        "C3_AttrAblate": 3889,
+        "C3_PlaceboAblate": 3877,
+        "C3_RoleComp_AllocFirst": 3825,
+        "C3_RoleComp_AnalFirst": 3825,
+        "C3_TrueConflict_OrigFirst": 3858,
+        "C3_TrueConflict_ConfFirst": 3858
+      }
+    },
+    {
+      "question_id": "PMID22815640_Q01",
+      "pmid": "22815640",
+      "design_ko": "안과 양안 비교",
+      "within_person_paired": true,
+      "attr_ablation": {
+        "construction_type": "verbatim_source_ablation",
+        "eligible": true,
+        "removed_block_id": "c_8",
+        "removed_tokens": 339,
+        "placebo_removed_block_id": "c_6",
+        "placebo_removed_tokens": 330,
+        "token_delta": -9,
+        "gold_values_preserved_attr": true,
+        "gold_values_preserved_placebo": true,
+        "has_alternate_attr_cue_remaining": true
+      },
+      "role_competition": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe",
+        "arm_1_alloc": 34,
+        "arm_1_analyzed": 30,
+        "arm_2_alloc": 34,
+        "arm_2_analyzed": 30,
+        "o0_already_contains_analyzed_n": true
+      },
+      "true_conflict": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe_table_vs_text",
+        "target_statistic": "mean",
+        "orig_values": [
+          "0.3",
+          "0.1"
+        ],
+        "conflict_values": [
+          "1.8",
+          "1.6"
+        ],
+        "o0_contains_orig_values": true
+      },
+      "combined_tokens_by_condition": {
+        "C3_AttrAblate": 3720,
+        "C3_PlaceboAblate": 3729,
+        "C3_RoleComp_AllocFirst": 3897,
+        "C3_RoleComp_AnalFirst": 3897,
+        "C3_TrueConflict_OrigFirst": 3932,
+        "C3_TrueConflict_ConfFirst": 3932
+      }
+    },
+    {
+      "question_id": "PMID24212838_Q01",
+      "pmid": "24212838",
+      "design_ko": "안과 평행군",
+      "within_person_paired": false,
+      "attr_ablation": {
+        "construction_type": "verbatim_source_ablation",
+        "eligible": true,
+        "removed_block_id": "c_10",
+        "removed_tokens": 279,
+        "placebo_removed_block_id": "c_6",
+        "placebo_removed_tokens": 269,
+        "token_delta": -10,
+        "gold_values_preserved_attr": true,
+        "gold_values_preserved_placebo": true,
+        "has_alternate_attr_cue_remaining": true
+      },
+      "role_competition": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe",
+        "arm_1_alloc": 13,
+        "arm_1_analyzed": 11,
+        "arm_2_alloc": 13,
+        "arm_2_analyzed": 11,
+        "o0_already_contains_analyzed_n": true
+      },
+      "true_conflict": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe_table_vs_text",
+        "target_statistic": "mean",
+        "orig_values": [
+          "8.95",
+          "7.18"
+        ],
+        "conflict_values": [
+          "10.45",
+          "8.68"
+        ],
+        "o0_contains_orig_values": true
+      },
+      "combined_tokens_by_condition": {
+        "C3_AttrAblate": 3810,
+        "C3_PlaceboAblate": 3820,
+        "C3_RoleComp_AllocFirst": 4077,
+        "C3_RoleComp_AnalFirst": 4077,
+        "C3_TrueConflict_OrigFirst": 3972,
+        "C3_TrueConflict_ConfFirst": 3972
+      }
+    },
+    {
+      "question_id": "PMID25135812_Q01",
+      "pmid": "25135812",
+      "design_ko": "안과 양안 비교",
+      "within_person_paired": true,
+      "attr_ablation": {
+        "construction_type": "verbatim_source_ablation",
+        "eligible": true,
+        "removed_block_id": "c_6",
+        "removed_tokens": 347,
+        "placebo_removed_block_id": "c_25",
+        "placebo_removed_tokens": 283,
+        "token_delta": -64,
+        "gold_values_preserved_attr": true,
+        "gold_values_preserved_placebo": true,
+        "has_alternate_attr_cue_remaining": true
+      },
+      "role_competition": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe",
+        "arm_1_alloc": 22,
+        "arm_1_analyzed": 19,
+        "arm_2_alloc": 22,
+        "arm_2_analyzed": 19,
+        "o0_already_contains_analyzed_n": true
+      },
+      "true_conflict": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe_table_vs_text",
+        "target_statistic": "mean",
+        "orig_values": [
+          "19",
+          "2E+1"
+        ],
+        "conflict_values": [
+          "23.75",
+          "25"
+        ],
+        "o0_contains_orig_values": true
+      },
+      "combined_tokens_by_condition": {
+        "C3_AttrAblate": 3745,
+        "C3_PlaceboAblate": 3809,
+        "C3_RoleComp_AllocFirst": 4086,
+        "C3_RoleComp_AnalFirst": 4086,
+        "C3_TrueConflict_OrigFirst": 3953,
+        "C3_TrueConflict_ConfFirst": 3953
+      }
+    },
+    {
+      "question_id": "PMID25276652_Q01",
+      "pmid": "25276652",
+      "design_ko": "안과 양안 비교",
+      "within_person_paired": true,
+      "attr_ablation": {
+        "construction_type": "verbatim_source_ablation",
+        "eligible": true,
+        "removed_block_id": "c_2",
+        "removed_tokens": 160,
+        "placebo_removed_block_id": "c_6",
+        "placebo_removed_tokens": 191,
+        "token_delta": 31,
+        "gold_values_preserved_attr": true,
+        "gold_values_preserved_placebo": true,
+        "has_alternate_attr_cue_remaining": false
+      },
+      "role_competition": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe",
+        "arm_1_alloc": 25,
+        "arm_1_analyzed": 22,
+        "arm_2_alloc": 25,
+        "arm_2_analyzed": 22,
+        "o0_already_contains_analyzed_n": true
+      },
+      "true_conflict": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe_table_vs_text",
+        "target_statistic": "events",
+        "orig_values": [
+          "19",
+          "18"
+        ],
+        "conflict_values": [
+          "23",
+          "22"
+        ],
+        "o0_contains_orig_values": false
+      },
+      "combined_tokens_by_condition": {
+        "C3_AttrAblate": 3929,
+        "C3_PlaceboAblate": 3898,
+        "C3_RoleComp_AllocFirst": 4077,
+        "C3_RoleComp_AnalFirst": 4077,
+        "C3_TrueConflict_OrigFirst": 4027,
+        "C3_TrueConflict_ConfFirst": 4027
+      }
+    },
+    {
+      "question_id": "PMID25475143_Q01",
+      "pmid": "25475143",
+      "design_ko": "치과 분할구강",
+      "within_person_paired": true,
+      "attr_ablation": {
+        "construction_type": "verbatim_source_ablation",
+        "eligible": true,
+        "removed_block_id": "c_1",
+        "removed_tokens": 96,
+        "placebo_removed_block_id": "c_14",
+        "placebo_removed_tokens": 115,
+        "token_delta": 19,
+        "gold_values_preserved_attr": true,
+        "gold_values_preserved_placebo": true,
+        "has_alternate_attr_cue_remaining": true
+      },
+      "role_competition": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe",
+        "arm_1_alloc": 12,
+        "arm_1_analyzed": 10,
+        "arm_2_alloc": 12,
+        "arm_2_analyzed": 10,
+        "o0_already_contains_analyzed_n": true
+      },
+      "true_conflict": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe_table_vs_text",
+        "target_statistic": "mean",
+        "orig_values": [
+          "10.15",
+          "7.97"
+        ],
+        "conflict_values": [
+          "12.69",
+          "9.47"
+        ],
+        "o0_contains_orig_values": true
+      },
+      "combined_tokens_by_condition": {
+        "C3_AttrAblate": 3996,
+        "C3_PlaceboAblate": 3977,
+        "C3_RoleComp_AllocFirst": 3899,
+        "C3_RoleComp_AnalFirst": 3899,
+        "C3_TrueConflict_OrigFirst": 3929,
+        "C3_TrueConflict_ConfFirst": 3929
+      }
+    },
+    {
+      "question_id": "PMID25630007_Q01",
+      "pmid": "25630007",
+      "design_ko": "안과 양안 비교",
+      "within_person_paired": true,
+      "attr_ablation": {
+        "construction_type": "verbatim_source_ablation",
+        "eligible": true,
+        "removed_block_id": "c_7",
+        "removed_tokens": 403,
+        "placebo_removed_block_id": "c_22",
+        "placebo_removed_tokens": 404,
+        "token_delta": 1,
+        "gold_values_preserved_attr": true,
+        "gold_values_preserved_placebo": true,
+        "has_alternate_attr_cue_remaining": true
+      },
+      "role_competition": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe",
+        "arm_1_alloc": 32,
+        "arm_1_analyzed": 28,
+        "arm_2_alloc": 32,
+        "arm_2_analyzed": 28,
+        "o0_already_contains_analyzed_n": false
+      },
+      "true_conflict": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe_table_vs_text",
+        "target_statistic": "events",
+        "orig_values": [
+          "28",
+          "28"
+        ],
+        "conflict_values": [
+          "32",
+          "32"
+        ],
+        "o0_contains_orig_values": false
+      },
+      "combined_tokens_by_condition": {
+        "C3_AttrAblate": 3691,
+        "C3_PlaceboAblate": 3690,
+        "C3_RoleComp_AllocFirst": 3710,
+        "C3_RoleComp_AnalFirst": 3710,
+        "C3_TrueConflict_OrigFirst": 3741,
+        "C3_TrueConflict_ConfFirst": 3741
+      }
+    },
+    {
+      "question_id": "PMID25999691_Q01",
+      "pmid": "25999691",
+      "design_ko": "안과 양안 비교",
+      "within_person_paired": true,
+      "attr_ablation": {
+        "construction_type": "verbatim_source_ablation",
+        "eligible": true,
+        "removed_block_id": "c_12",
+        "removed_tokens": 199,
+        "placebo_removed_block_id": "c_9",
+        "placebo_removed_tokens": 179,
+        "token_delta": -20,
+        "gold_values_preserved_attr": true,
+        "gold_values_preserved_placebo": true,
+        "has_alternate_attr_cue_remaining": true
+      },
+      "role_competition": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe",
+        "arm_1_alloc": 32,
+        "arm_1_analyzed": 28,
+        "arm_2_alloc": 36,
+        "arm_2_analyzed": 31,
+        "o0_already_contains_analyzed_n": true
+      },
+      "true_conflict": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe_table_vs_text",
+        "target_statistic": "events",
+        "orig_values": [
+          "15",
+          "0"
+        ],
+        "conflict_values": [
+          "19",
+          "4"
+        ],
+        "o0_contains_orig_values": true
+      },
+      "combined_tokens_by_condition": {
+        "C3_AttrAblate": 3872,
+        "C3_PlaceboAblate": 3892,
+        "C3_RoleComp_AllocFirst": 4085,
+        "C3_RoleComp_AnalFirst": 4085,
+        "C3_TrueConflict_OrigFirst": 4083,
+        "C3_TrueConflict_ConfFirst": 4083
+      }
+    },
+    {
+      "question_id": "PMID26903314_Q01",
+      "pmid": "26903314",
+      "design_ko": "치과 분할구강",
+      "within_person_paired": true,
+      "attr_ablation": {
+        "construction_type": "verbatim_source_ablation",
+        "eligible": true,
+        "removed_block_id": "c_24",
+        "removed_tokens": 231,
+        "placebo_removed_block_id": "c_7",
+        "placebo_removed_tokens": 279,
+        "token_delta": 48,
+        "gold_values_preserved_attr": true,
+        "gold_values_preserved_placebo": true,
+        "has_alternate_attr_cue_remaining": false
+      },
+      "role_competition": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe",
+        "arm_1_alloc": 37,
+        "arm_1_analyzed": 32,
+        "arm_2_alloc": 37,
+        "arm_2_analyzed": 32,
+        "o0_already_contains_analyzed_n": true
+      },
+      "true_conflict": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe_table_vs_text",
+        "target_statistic": "mean",
+        "orig_values": [
+          "3.74",
+          "33.94"
+        ],
+        "conflict_values": [
+          "5.24",
+          "42.42"
+        ],
+        "o0_contains_orig_values": false
+      },
+      "combined_tokens_by_condition": {
+        "C3_AttrAblate": 3863,
+        "C3_PlaceboAblate": 3815,
+        "C3_RoleComp_AllocFirst": 3948,
+        "C3_RoleComp_AnalFirst": 3948,
+        "C3_TrueConflict_OrigFirst": 3973,
+        "C3_TrueConflict_ConfFirst": 3973
+      }
+    },
+    {
+      "question_id": "PMID26941513_Q01",
+      "pmid": "26941513",
+      "design_ko": "치과 평행군",
+      "within_person_paired": false,
+      "attr_ablation": {
+        "construction_type": "verbatim_source_ablation",
+        "eligible": true,
+        "removed_block_id": "c_7",
+        "removed_tokens": 255,
+        "placebo_removed_block_id": "c_25",
+        "placebo_removed_tokens": 255,
+        "token_delta": 0,
+        "gold_values_preserved_attr": true,
+        "gold_values_preserved_placebo": true,
+        "has_alternate_attr_cue_remaining": true
+      },
+      "role_competition": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe",
+        "arm_1_alloc": 17,
+        "arm_1_analyzed": 15,
+        "arm_2_alloc": 17,
+        "arm_2_analyzed": 15,
+        "o0_already_contains_analyzed_n": true
+      },
+      "true_conflict": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe_table_vs_text",
+        "target_statistic": "mean",
+        "orig_values": [
+          "0.45",
+          "1.03"
+        ],
+        "conflict_values": [
+          "1.95",
+          "2.53"
+        ],
+        "o0_contains_orig_values": true
+      },
+      "combined_tokens_by_condition": {
+        "C3_AttrAblate": 3838,
+        "C3_PlaceboAblate": 3838,
+        "C3_RoleComp_AllocFirst": 3927,
+        "C3_RoleComp_AnalFirst": 3927,
+        "C3_TrueConflict_OrigFirst": 3955,
+        "C3_TrueConflict_ConfFirst": 3955
+      }
+    },
+    {
+      "question_id": "PMID27239583_Q01",
+      "pmid": "27239583",
+      "design_ko": "안과 양안 비교",
+      "within_person_paired": true,
+      "attr_ablation": {
+        "construction_type": "verbatim_source_ablation",
+        "eligible": true,
+        "removed_block_id": "c_14",
+        "removed_tokens": 329,
+        "placebo_removed_block_id": "c_6",
+        "placebo_removed_tokens": 299,
+        "token_delta": -30,
+        "gold_values_preserved_attr": true,
+        "gold_values_preserved_placebo": true,
+        "has_alternate_attr_cue_remaining": true
+      },
+      "role_competition": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe",
+        "arm_1_alloc": 29,
+        "arm_1_analyzed": 25,
+        "arm_2_alloc": 29,
+        "arm_2_analyzed": 25,
+        "o0_already_contains_analyzed_n": true
+      },
+      "true_conflict": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe_table_vs_text",
+        "target_statistic": "mean",
+        "orig_values": [
+          "0.002",
+          "0.008"
+        ],
+        "conflict_values": [
+          "1.502",
+          "1.508"
+        ],
+        "o0_contains_orig_values": true
+      },
+      "combined_tokens_by_condition": {
+        "C3_AttrAblate": 3761,
+        "C3_PlaceboAblate": 3791,
+        "C3_RoleComp_AllocFirst": 3865,
+        "C3_RoleComp_AnalFirst": 3865,
+        "C3_TrueConflict_OrigFirst": 3894,
+        "C3_TrueConflict_ConfFirst": 3894
+      }
+    },
+    {
+      "question_id": "PMID27994310_Q01",
+      "pmid": "27994310",
+      "design_ko": "치과 분할구강",
+      "within_person_paired": true,
+      "attr_ablation": {
+        "construction_type": "verbatim_source_ablation",
+        "eligible": true,
+        "removed_block_id": "c_11",
+        "removed_tokens": 253,
+        "placebo_removed_block_id": "c_9",
+        "placebo_removed_tokens": 245,
+        "token_delta": -8,
+        "gold_values_preserved_attr": true,
+        "gold_values_preserved_placebo": true,
+        "has_alternate_attr_cue_remaining": true
+      },
+      "role_competition": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe",
+        "arm_1_alloc": 43,
+        "arm_1_analyzed": 37,
+        "arm_2_alloc": 43,
+        "arm_2_analyzed": 37,
+        "o0_already_contains_analyzed_n": true
+      },
+      "true_conflict": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe_table_vs_text",
+        "target_statistic": "events",
+        "orig_values": [
+          "37",
+          "37"
+        ],
+        "conflict_values": [
+          "41",
+          "41"
+        ],
+        "o0_contains_orig_values": true
+      },
+      "combined_tokens_by_condition": {
+        "C3_AttrAblate": 3817,
+        "C3_PlaceboAblate": 3825,
+        "C3_RoleComp_AllocFirst": 4078,
+        "C3_RoleComp_AnalFirst": 4078,
+        "C3_TrueConflict_OrigFirst": 4077,
+        "C3_TrueConflict_ConfFirst": 4077
+      }
+    },
+    {
+      "question_id": "PMID29657529_Q01",
+      "pmid": "29657529",
+      "design_ko": "치과 분할구강",
+      "within_person_paired": true,
+      "attr_ablation": {
+        "construction_type": "verbatim_source_ablation",
+        "eligible": true,
+        "removed_block_id": "c_8",
+        "removed_tokens": 257,
+        "placebo_removed_block_id": "c_20",
+        "placebo_removed_tokens": 255,
+        "token_delta": -2,
+        "gold_values_preserved_attr": true,
+        "gold_values_preserved_placebo": true,
+        "has_alternate_attr_cue_remaining": true
+      },
+      "role_competition": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe",
+        "arm_1_alloc": 28,
+        "arm_1_analyzed": 24,
+        "arm_2_alloc": 28,
+        "arm_2_analyzed": 24,
+        "o0_already_contains_analyzed_n": true
+      },
+      "true_conflict": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe_table_vs_text",
+        "target_statistic": "proportion_percent",
+        "orig_values": [
+          "0.14",
+          "0.63"
+        ],
+        "conflict_values": [
+          "1.64",
+          "2.13"
+        ],
+        "o0_contains_orig_values": false
+      },
+      "combined_tokens_by_condition": {
+        "C3_AttrAblate": 3825,
+        "C3_PlaceboAblate": 3827,
+        "C3_RoleComp_AllocFirst": 4078,
+        "C3_RoleComp_AnalFirst": 4078,
+        "C3_TrueConflict_OrigFirst": 4047,
+        "C3_TrueConflict_ConfFirst": 4047
+      }
+    },
+    {
+      "question_id": "PMID30131624_Q01",
+      "pmid": "30131624",
+      "design_ko": "치과 분할구강",
+      "within_person_paired": true,
+      "attr_ablation": {
+        "construction_type": "verbatim_source_ablation",
+        "eligible": true,
+        "removed_block_id": "c_7",
+        "removed_tokens": 234,
+        "placebo_removed_block_id": "c_6",
+        "placebo_removed_tokens": 242,
+        "token_delta": 8,
+        "gold_values_preserved_attr": true,
+        "gold_values_preserved_placebo": true,
+        "has_alternate_attr_cue_remaining": true
+      },
+      "role_competition": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe",
+        "arm_1_alloc": 17,
+        "arm_1_analyzed": 15,
+        "arm_2_alloc": 17,
+        "arm_2_analyzed": 15,
+        "o0_already_contains_analyzed_n": false
+      },
+      "true_conflict": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe_table_vs_text",
+        "target_statistic": "mean",
+        "orig_values": [
+          "2.44",
+          "2.84"
+        ],
+        "conflict_values": [
+          "3.94",
+          "4.34"
+        ],
+        "o0_contains_orig_values": false
+      },
+      "combined_tokens_by_condition": {
+        "C3_AttrAblate": 3862,
+        "C3_PlaceboAblate": 3854,
+        "C3_RoleComp_AllocFirst": 3976,
+        "C3_RoleComp_AnalFirst": 3976,
+        "C3_TrueConflict_OrigFirst": 4003,
+        "C3_TrueConflict_ConfFirst": 4003
+      }
+    },
+    {
+      "question_id": "PMID30692744_Q01",
+      "pmid": "30692744",
+      "design_ko": "치과 분할구강",
+      "within_person_paired": true,
+      "attr_ablation": {
+        "construction_type": "verbatim_source_ablation",
+        "eligible": true,
+        "removed_block_id": "c_3",
+        "removed_tokens": 142,
+        "placebo_removed_block_id": "c_1",
+        "placebo_removed_tokens": 147,
+        "token_delta": 5,
+        "gold_values_preserved_attr": true,
+        "gold_values_preserved_placebo": true,
+        "has_alternate_attr_cue_remaining": true
+      },
+      "role_competition": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe",
+        "arm_1_alloc": 12,
+        "arm_1_analyzed": 10,
+        "arm_2_alloc": 12,
+        "arm_2_analyzed": 10,
+        "o0_already_contains_analyzed_n": false
+      },
+      "true_conflict": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe_table_vs_text",
+        "target_statistic": "mean",
+        "orig_values": [
+          "1.664",
+          "8.146"
+        ],
+        "conflict_values": [
+          "3.164",
+          "9.646"
+        ],
+        "o0_contains_orig_values": false
+      },
+      "combined_tokens_by_condition": {
+        "C3_AttrAblate": 3936,
+        "C3_PlaceboAblate": 3931,
+        "C3_RoleComp_AllocFirst": 4086,
+        "C3_RoleComp_AnalFirst": 4086,
+        "C3_TrueConflict_OrigFirst": 4049,
+        "C3_TrueConflict_ConfFirst": 4049
+      }
+    },
+    {
+      "question_id": "PMID37605193_Q01",
+      "pmid": "37605193",
+      "design_ko": "치과 평행군",
+      "within_person_paired": false,
+      "attr_ablation": {
+        "construction_type": "verbatim_source_ablation",
+        "eligible": true,
+        "removed_block_id": "c_2",
+        "removed_tokens": 158,
+        "placebo_removed_block_id": "c_23",
+        "placebo_removed_tokens": 110,
+        "token_delta": -48,
+        "gold_values_preserved_attr": true,
+        "gold_values_preserved_placebo": true,
+        "has_alternate_attr_cue_remaining": true
+      },
+      "role_competition": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe",
+        "arm_1_alloc": 26,
+        "arm_1_analyzed": 23,
+        "arm_2_alloc": 26,
+        "arm_2_analyzed": 23,
+        "o0_already_contains_analyzed_n": true
+      },
+      "true_conflict": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe_table_vs_text",
+        "target_statistic": "mean",
+        "orig_values": [
+          "694.6",
+          "705.2"
+        ],
+        "conflict_values": [
+          "868.25",
+          "881.5"
+        ],
+        "o0_contains_orig_values": false
+      },
+      "combined_tokens_by_condition": {
+        "C3_AttrAblate": 3934,
+        "C3_PlaceboAblate": 3982,
+        "C3_RoleComp_AllocFirst": 4023,
+        "C3_RoleComp_AnalFirst": 4023,
+        "C3_TrueConflict_OrigFirst": 4055,
+        "C3_TrueConflict_ConfFirst": 4055
+      }
+    },
+    {
+      "question_id": "PMID37615697_Q01",
+      "pmid": "37615697",
+      "design_ko": "안과 평행군",
+      "within_person_paired": false,
+      "attr_ablation": {
+        "construction_type": "verbatim_source_ablation",
+        "eligible": true,
+        "removed_block_id": "c_15",
+        "removed_tokens": 235,
+        "placebo_removed_block_id": "c_22",
+        "placebo_removed_tokens": 236,
+        "token_delta": 1,
+        "gold_values_preserved_attr": true,
+        "gold_values_preserved_placebo": true,
+        "has_alternate_attr_cue_remaining": true
+      },
+      "role_competition": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe",
+        "arm_1_alloc": 212,
+        "arm_1_analyzed": 184,
+        "arm_2_alloc": 235,
+        "arm_2_analyzed": 204,
+        "o0_already_contains_analyzed_n": false
+      },
+      "true_conflict": {
+        "eligible": false,
+        "construction_type": "controlled_synthetic_diagnostic_probe_table_vs_text"
+      },
+      "combined_tokens_by_condition": {
+        "C3_AttrAblate": 3835,
+        "C3_PlaceboAblate": 3834,
+        "C3_RoleComp_AllocFirst": 3956,
+        "C3_RoleComp_AnalFirst": 3956,
+        "C3_TrueConflict_OrigFirst": 4070,
+        "C3_TrueConflict_ConfFirst": 4070
+      }
+    },
+    {
+      "question_id": "PMID38863249_Q01",
+      "pmid": "38863249",
+      "design_ko": "치과 평행군",
+      "within_person_paired": false,
+      "attr_ablation": {
+        "construction_type": "verbatim_source_ablation",
+        "eligible": true,
+        "removed_block_id": "c_8",
+        "removed_tokens": 197,
+        "placebo_removed_block_id": "c_14",
+        "placebo_removed_tokens": 277,
+        "token_delta": 80,
+        "gold_values_preserved_attr": true,
+        "gold_values_preserved_placebo": true,
+        "has_alternate_attr_cue_remaining": true
+      },
+      "role_competition": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe",
+        "arm_1_alloc": 104,
+        "arm_1_analyzed": 90,
+        "arm_2_alloc": 108,
+        "arm_2_analyzed": 94,
+        "o0_already_contains_analyzed_n": true
+      },
+      "true_conflict": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe_table_vs_text",
+        "target_statistic": "mean",
+        "orig_values": [
+          "0.17",
+          "-0.1"
+        ],
+        "conflict_values": [
+          "1.67",
+          "1.4"
+        ],
+        "o0_contains_orig_values": true
+      },
+      "combined_tokens_by_condition": {
+        "C3_AttrAblate": 3895,
+        "C3_PlaceboAblate": 3815,
+        "C3_RoleComp_AllocFirst": 3930,
+        "C3_RoleComp_AnalFirst": 3930,
+        "C3_TrueConflict_OrigFirst": 3966,
+        "C3_TrueConflict_ConfFirst": 3966
+      }
+    },
+    {
+      "question_id": "PMID41462965_Q01",
+      "pmid": "41462965",
+      "design_ko": "안과 평행군",
+      "within_person_paired": false,
+      "attr_ablation": {
+        "construction_type": "verbatim_source_ablation",
+        "eligible": true,
+        "removed_block_id": "c_1",
+        "removed_tokens": 397,
+        "placebo_removed_block_id": "c_28",
+        "placebo_removed_tokens": 322,
+        "token_delta": -75,
+        "gold_values_preserved_attr": true,
+        "gold_values_preserved_placebo": true,
+        "has_alternate_attr_cue_remaining": false
+      },
+      "role_competition": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe",
+        "arm_1_alloc": 12,
+        "arm_1_analyzed": 10,
+        "arm_2_alloc": 12,
+        "arm_2_analyzed": 10,
+        "o0_already_contains_analyzed_n": true
+      },
+      "true_conflict": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe_table_vs_text",
+        "target_statistic": "mean",
+        "orig_values": [
+          "17.3",
+          "18.6"
+        ],
+        "conflict_values": [
+          "21.62",
+          "23.25"
+        ],
+        "o0_contains_orig_values": false
+      },
+      "combined_tokens_by_condition": {
+        "C3_AttrAblate": 3698,
+        "C3_PlaceboAblate": 3773,
+        "C3_RoleComp_AllocFirst": 3802,
+        "C3_RoleComp_AnalFirst": 3802,
+        "C3_TrueConflict_OrigFirst": 3845,
+        "C3_TrueConflict_ConfFirst": 3845
+      }
+    },
+    {
+      "question_id": "PMID42081476_Q01",
+      "pmid": "42081476",
+      "design_ko": "치과 평행군",
+      "within_person_paired": false,
+      "attr_ablation": {
+        "construction_type": "verbatim_source_ablation",
+        "eligible": true,
+        "removed_block_id": "c_17",
+        "removed_tokens": 143,
+        "placebo_removed_block_id": "c_32",
+        "placebo_removed_tokens": 136,
+        "token_delta": -7,
+        "gold_values_preserved_attr": true,
+        "gold_values_preserved_placebo": true,
+        "has_alternate_attr_cue_remaining": true
+      },
+      "role_competition": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe",
+        "arm_1_alloc": 80,
+        "arm_1_analyzed": 70,
+        "arm_2_alloc": 80,
+        "arm_2_analyzed": 70,
+        "o0_already_contains_analyzed_n": true
+      },
+      "true_conflict": {
+        "eligible": true,
+        "construction_type": "controlled_synthetic_diagnostic_probe_table_vs_text",
+        "target_statistic": "mean",
+        "orig_values": [
+          "10.53",
+          "13.76"
+        ],
+        "conflict_values": [
+          "13.16",
+          "17.2"
+        ],
+        "o0_contains_orig_values": true
+      },
+      "combined_tokens_by_condition": {
+        "C3_AttrAblate": 3944,
+        "C3_PlaceboAblate": 3951,
+        "C3_RoleComp_AllocFirst": 3972,
+        "C3_RoleComp_AnalFirst": 3972,
+        "C3_TrueConflict_OrigFirst": 4004,
+        "C3_TrueConflict_ConfFirst": 4004
+      }
+    }
+  ]
+}
